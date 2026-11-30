@@ -28,8 +28,12 @@ import { kamakhyaMeghalayaTourPackageFromBangalorePost } from './kamakhya-meghal
 import { puriJagannathTourPackageFromBangalorePost } from './puri-jagannath-tour-package-from-bangalore-guide';
 import { shirdiWith3JyotirlingaTourPackageFromBangalorePost } from './shirdi-with-3-jyotirlinga-tour-package-from-bangalore-guide';
 import { indoreUjjainOmkareshwarTourPackageFromBangalorePost } from './indore-ujjain-omkareshwar-tour-package-from-bangalore-guide';
+import { jagannathPuriAccommodationStayGuidePost } from './jagannath-puri-accommodation-rooms-stay-near-temple-guide';
+import { puriJagannathMandirDarshanTimingsKonarkTourGuidePost } from './puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide';
 
 export * from './types';
+export { jagannathPuriAccommodationStayGuidePost } from './jagannath-puri-accommodation-rooms-stay-near-temple-guide';
+export { puriJagannathMandirDarshanTimingsKonarkTourGuidePost } from './puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide';
 export { indoreUjjainOmkareshwarTourPackageFromBangalorePost } from './indore-ujjain-omkareshwar-tour-package-from-bangalore-guide';
 export { omkareshwarPlacesToVisitGuidePost } from './omkareshwar-places-to-visit-tourist-attractions-guide';
 export { bestTimeToVisitKedarnathGuidePost } from './best-time-to-visit-kedarnath-weather-temperature-guide';
@@ -61,6 +65,8 @@ export { kashmirParadiseSeasonsGuidePost } from './kashmir-paradise-seasons-guid
 export { templePrasadamRitualsGuidePost } from './temple-prasadam-rituals-guide';
 
 export const BLOG_POSTS: BlogPost[] = [
+  jagannathPuriAccommodationStayGuidePost,
+  puriJagannathMandirDarshanTimingsKonarkTourGuidePost,
   indoreUjjainOmkareshwarTourPackageFromBangalorePost,
   puriJagannathTourPackageFromBangalorePost,
   kamakhyaMeghalayaTourPackageFromBangalorePost,

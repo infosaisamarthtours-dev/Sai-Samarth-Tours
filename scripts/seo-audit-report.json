@@ -1,7 +1,7 @@
 {
   "summary": {
-    "totalHtmlFiles": 324,
-    "indexableRoutes": 227,
+    "totalHtmlFiles": 328,
+    "indexableRoutes": 231,
     "redirectRoutes": 96,
     "missingTitles": 0,
     "missingCanonicals": 0,
@@ -284,6 +284,38 @@
       ]
     },
     {
+      "route": "/blog/jagannath-puri-accommodation-rooms-stay-near-temple-guide",
+      "title": "Jagannath Puri Accommodation Guide: Bhakta Niwas & Stay Near Puri Temple (2026)",
+      "description": "Looking for accommodation near Jagannath Puri Temple? Complete guide to Puri Jagannath Bhakta Niwas booking, rooms near Puri Jagannath Mandir, 3-star AC hotels & Bangalore package stays.",
+      "canonical": "https://saisamarthtours.com/blog/jagannath-puri-accommodation-rooms-stay-near-temple-guide",
+      "h1": "Jagannath Puri Accommodation & Stay Guide: Bhakta Niwas, Roo",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/jagannath-puri-accommodation-rooms-stay-near-temple-guide",
+      "title": "Jagannath Puri Accommodation Guide: Bhakta Niwas & Stay Near Puri Temple (2026)",
+      "description": "Looking for accommodation near Jagannath Puri Temple? Complete guide to Puri Jagannath Bhakta Niwas booking, rooms near Puri Jagannath Mandir, 3-star AC hotels & Bangalore package stays.",
+      "canonical": "https://saisamarthtours.com/blog/jagannath-puri-accommodation-rooms-stay-near-temple-guide",
+      "h1": "Jagannath Puri Accommodation & Stay Guide: Bhakta Niwas, Roo",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
       "route": "/blog/kamakhya-temple-guwahati-tour-package-from-bangalore",
       "title": "Kamakhya Temple Guwahati Tour from Bangalore: Flight, Darshan & Itinerary",
       "description": "Plan your Maa Kamakhya pilgrimage from Bangalore by air. Covers direct flights to Guwahati, VIP darshan coordination, Brahmaputra cruise & 3-star AC hotels.",
@@ -689,6 +721,38 @@
       "description": "Comprehensive travel guide to Odisha’s Golden Triangle: Puri Lord Jagannath Temple, UNESCO Konark Sun Temple chariot, Chandrabhaga beach & Bhubaneswar.",
       "canonical": "https://saisamarthtours.com/blog/puri-jagannath-konark-sun-temple-tour-complete-odisha-travel-guide",
       "h1": "Puri Jagannath & Konark Sun Temple Tour: Complete Odisha Tra",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide",
+      "title": "Puri Jagannath Mandir Darshan Guide: Timings, Rituals & Konark Tour (2026)",
+      "description": "Plan your divine darshan at Puri Jagannath Mandir. Daily temple timings, Mangala Alati, Mahaprasad Ananda Bazar rules, dress code, stay near Puri temple & Konark day trip.",
+      "canonical": "https://saisamarthtours.com/blog/puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide",
+      "h1": "Puri Jagannath Mandir Darshan, Temple Timings, Daily Rituals",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide",
+      "title": "Puri Jagannath Mandir Darshan Guide: Timings, Rituals & Konark Tour (2026)",
+      "description": "Plan your divine darshan at Puri Jagannath Mandir. Daily temple timings, Mangala Alati, Mahaprasad Ananda Bazar rules, dress code, stay near Puri temple & Konark day trip.",
+      "canonical": "https://saisamarthtours.com/blog/puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide",
+      "h1": "Puri Jagannath Mandir Darshan, Temple Timings, Daily Rituals",
       "h1Count": 1,
       "schemas": [
         "TravelAgency",

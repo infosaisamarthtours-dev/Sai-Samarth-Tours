@@ -1313,6 +1313,48 @@ export const PACKAGE_PAGES_SEO: Record<string, PageSEOConfig> = {
 // 4. BLOG POSTS SEO CONFIGURATION (TASK 4)
 // ============================================================================
 export const BLOG_PAGES_SEO: Record<string, PageSEOConfig> = {
+  'jagannath-puri-accommodation-rooms-stay-near-temple-guide': {
+    path: '/blog/jagannath-puri-accommodation-rooms-stay-near-temple-guide',
+    primaryKeyword: 'jagannath puri accommodation',
+    secondaryKeywords: [
+      'stay near puri jagannath temple',
+      'rooms near puri jagannath temple',
+      'jagannath puri bhakta niwas',
+      'accommodation near jagannath puri temple',
+      'jagannath puri stay',
+      'stay at puri jagannath',
+      'puri jagannath mandir'
+    ],
+    title: 'Jagannath Puri Accommodation Guide: Bhakta Niwas & Stay Near Puri Temple (2026)',
+    description: 'Looking for accommodation near Jagannath Puri Temple? Complete guide to Puri Jagannath Bhakta Niwas booking, rooms near Puri Jagannath Mandir, 3-star AC hotels & Bangalore package stays.',
+    canonical: 'https://saisamarthtours.com/blog/jagannath-puri-accommodation-rooms-stay-near-temple-guide',
+    ogTitle: 'Jagannath Puri Accommodation Guide: Bhakta Niwas & Stay Near Puri Temple',
+    ogDescription: 'Discover official Jagannath Puri Bhakta Niwas guest houses, verified rooms near Puri Jagannath Mandir, and why an all-inclusive Bangalore flight tour provides the best stay.',
+    ogImage: '/puri-jagannath-konark-tour-package-from-bangalore-1.webp',
+    ogType: 'article',
+    h1: 'Jagannath Puri Accommodation & Stay Guide: Bhakta Niwas, Rooms & Hotels Near Puri Jagannath Temple'
+  },
+  'puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide': {
+    path: '/blog/puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide',
+    primaryKeyword: 'puri jagannath mandir',
+    secondaryKeywords: [
+      'puri jagannath temple',
+      'puri temple',
+      'jagannath puri',
+      'puri jagannath',
+      'jagannath puri stay',
+      'stay near puri jagannath temple',
+      'rooms near puri jagannath temple'
+    ],
+    title: 'Puri Jagannath Mandir Darshan Guide: Timings, Rituals & Konark Tour (2026)',
+    description: 'Plan your divine darshan at Puri Jagannath Mandir. Daily temple timings, Mangala Alati, Mahaprasad Ananda Bazar rules, dress code, stay near Puri temple & Konark day trip.',
+    canonical: 'https://saisamarthtours.com/blog/puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide',
+    ogTitle: 'Puri Jagannath Mandir Darshan Guide: Timings, Rituals & Konark Tour (2026)',
+    ogDescription: 'A complete spiritual guide to visiting the sacred Shree Jagannath Mandir in Puri. Daily opening hours, aarti rituals, dress code, and UNESCO Konark Sun Temple excursion.',
+    ogImage: '/puri-jagannath-konark-tour-package-from-bangalore-2.webp',
+    ogType: 'article',
+    h1: 'Puri Jagannath Mandir Darshan, Temple Timings, Daily Rituals & Konark Tour Guide (2026)'
+  },
   'puri-jagannath-tour-package-from-bangalore': {
     path: '/blog/puri-jagannath-tour-package-from-bangalore',
     primaryKeyword: 'puri jagannath tour package from bangalore',
