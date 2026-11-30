@@ -9,7 +9,7 @@ import {
   DESTINATION_PAGES_SEO,
   PACKAGE_PAGES_SEO,
   BLOG_PAGES_SEO
-} from '../src/data/seoConfig.ts';
+} from '../src/data/seoConfigData.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
