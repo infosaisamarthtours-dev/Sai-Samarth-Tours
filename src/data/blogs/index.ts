@@ -1,4 +1,6 @@
 import { BlogPost } from './types';
+import { ujjainMahakaleshwarToOmkareshwarDistanceGuidePost } from './ujjain-mahakaleshwar-to-omkareshwar-distance-route-travel-guide';
+import { mahakaleshwarTempleUjjainDarshanTimingsOmkareshwarYatraGuidePost } from './mahakaleshwar-temple-ujjain-darshan-timings-omkareshwar-yatra-guide';
 import { omkareshwarPlacesToVisitGuidePost } from './omkareshwar-places-to-visit-tourist-attractions-guide';
 import { bestTimeToVisitKedarnathGuidePost } from './best-time-to-visit-kedarnath-weather-temperature-guide';
 import { fiveJyotirlingasOfMaharashtraGuidePost } from './5-jyotirlingas-of-maharashtra-names-locations-timings-guide';
@@ -32,6 +34,8 @@ import { jagannathPuriAccommodationStayGuidePost } from './jagannath-puri-accomm
 import { puriJagannathMandirDarshanTimingsKonarkTourGuidePost } from './puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide';
 
 export * from './types';
+export { ujjainMahakaleshwarToOmkareshwarDistanceGuidePost } from './ujjain-mahakaleshwar-to-omkareshwar-distance-route-travel-guide';
+export { mahakaleshwarTempleUjjainDarshanTimingsOmkareshwarYatraGuidePost } from './mahakaleshwar-temple-ujjain-darshan-timings-omkareshwar-yatra-guide';
 export { jagannathPuriAccommodationStayGuidePost } from './jagannath-puri-accommodation-rooms-stay-near-temple-guide';
 export { puriJagannathMandirDarshanTimingsKonarkTourGuidePost } from './puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide';
 export { indoreUjjainOmkareshwarTourPackageFromBangalorePost } from './indore-ujjain-omkareshwar-tour-package-from-bangalore-guide';
@@ -65,6 +69,8 @@ export { kashmirParadiseSeasonsGuidePost } from './kashmir-paradise-seasons-guid
 export { templePrasadamRitualsGuidePost } from './temple-prasadam-rituals-guide';
 
 export const BLOG_POSTS: BlogPost[] = [
+  ujjainMahakaleshwarToOmkareshwarDistanceGuidePost,
+  mahakaleshwarTempleUjjainDarshanTimingsOmkareshwarYatraGuidePost,
   jagannathPuriAccommodationStayGuidePost,
   puriJagannathMandirDarshanTimingsKonarkTourGuidePost,
   indoreUjjainOmkareshwarTourPackageFromBangalorePost,

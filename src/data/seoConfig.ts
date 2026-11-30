@@ -1313,6 +1313,49 @@ export const PACKAGE_PAGES_SEO: Record<string, PageSEOConfig> = {
 // 4. BLOG POSTS SEO CONFIGURATION (TASK 4)
 // ============================================================================
 export const BLOG_PAGES_SEO: Record<string, PageSEOConfig> = {
+  'ujjain-mahakaleshwar-to-omkareshwar-distance-route-travel-guide': {
+    path: '/blog/ujjain-mahakaleshwar-to-omkareshwar-distance-route-travel-guide',
+    primaryKeyword: 'mahakaleshwar ujjain to omkareshwar distance',
+    secondaryKeywords: [
+      'ujjain mahakaleshwar to omkareshwar distance',
+      'omkareshwar temple to ujjain distance',
+      'omkareshwar to ujjain mahakaleshwar',
+      'omkareshwar to ujjain mahakaleshwar distance',
+      'ujjain mahakaleshwar omkareshwar tour package',
+      'ujjain mahakaleshwar omkareshwar itinerary',
+      'mahakaleshwar ujjain to omkareshwar',
+      'ujjain omkareshwar mahakaleshwar'
+    ],
+    title: 'Ujjain Mahakaleshwar to Omkareshwar: Distance, Route & Cab Guide (2026)',
+    description: 'Planning travel from Mahakaleshwar Ujjain to Omkareshwar? Exact distance (140 km), travel time, cab fare, road route via Indore, bus options & 3-day MP Jyotirlinga itinerary.',
+    canonical: 'https://saisamarthtours.com/blog/ujjain-mahakaleshwar-to-omkareshwar-distance-route-travel-guide',
+    ogTitle: 'Ujjain Mahakaleshwar to Omkareshwar: Distance, Route & Cab Guide (2026)',
+    ogDescription: 'Complete road transit guide between Mahakaleshwar Temple Ujjain and Omkareshwar Jyotirlinga with cab fares, highway routes via Indore, and 3-day MP package itinerary.',
+    ogImage: '/indore-ujjain-omkareshwar-tour-package-from-bangalore-1.webp',
+    ogType: 'article',
+    h1: 'Ujjain Mahakaleshwar to Omkareshwar Distance, Route & Travel Guide: Cab Fare, Timing & Itinerary'
+  },
+  'mahakaleshwar-temple-ujjain-darshan-timings-omkareshwar-yatra-guide': {
+    path: '/blog/mahakaleshwar-temple-ujjain-darshan-timings-omkareshwar-yatra-guide',
+    primaryKeyword: 'mahakaleshwar temple ujjain timings',
+    secondaryKeywords: [
+      'mahakaleshwar temple ujjain darshan',
+      'mahakaleshwar temple ujjain',
+      'ujjain to mahakaleshwar temple distance',
+      'ujjain to mahakaleshwar temple',
+      'ujjain omkareshwar mahakaleshwar',
+      'ujjain mahakaleshwar omkareshwar tour package',
+      'ujjain mahakaleshwar to omkareshwar distance'
+    ],
+    title: 'Mahakaleshwar Temple Ujjain: Timings, Darshan & Omkareshwar Yatra (2026)',
+    description: 'Plan your Mahakaleshwar temple Ujjain darshan with latest 2026 temple timings, Bhasma Aarti booking rules, VIP entry, Mahakal Lok & Omkareshwar tour package from Bangalore.',
+    canonical: 'https://saisamarthtours.com/blog/mahakaleshwar-temple-ujjain-darshan-timings-omkareshwar-yatra-guide',
+    ogTitle: 'Mahakaleshwar Temple Ujjain: Timings, Darshan & Omkareshwar Yatra (2026)',
+    ogDescription: 'Complete devotee guide for Mahakaleshwar Temple Ujjain timings, VIP darshan passes, Bhasma Aarti protocol, and Omkareshwar Jyotirlinga tour package from Bangalore.',
+    ogImage: '/indore-ujjain-omkareshwar-tour-package-from-bangalore-2.webp',
+    ogType: 'article',
+    h1: 'Mahakaleshwar Temple Ujjain: Darshan Timings, Bhasma Aarti Protocol & Complete Omkareshwar Yatra Guide'
+  },
   'jagannath-puri-accommodation-rooms-stay-near-temple-guide': {
     path: '/blog/jagannath-puri-accommodation-rooms-stay-near-temple-guide',
     primaryKeyword: 'jagannath puri accommodation',

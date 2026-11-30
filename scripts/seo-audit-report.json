@@ -1,7 +1,7 @@
 {
   "summary": {
-    "totalHtmlFiles": 328,
-    "indexableRoutes": 231,
+    "totalHtmlFiles": 332,
+    "indexableRoutes": 235,
     "redirectRoutes": 96,
     "missingTitles": 0,
     "missingCanonicals": 0,
@@ -604,6 +604,38 @@
       ]
     },
     {
+      "route": "/blog/mahakaleshwar-temple-ujjain-darshan-timings-omkareshwar-yatra-guide",
+      "title": "Mahakaleshwar Temple Ujjain: Timings, Darshan & Omkareshwar Yatra (2026)",
+      "description": "Plan your Mahakaleshwar temple Ujjain darshan with latest 2026 temple timings, Bhasma Aarti booking rules, VIP entry, Mahakal Lok & Omkareshwar tour package from Bangalore.",
+      "canonical": "https://saisamarthtours.com/blog/mahakaleshwar-temple-ujjain-darshan-timings-omkareshwar-yatra-guide",
+      "h1": "Mahakaleshwar Temple Ujjain: Darshan Timings, Bhasma Aarti P",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/mahakaleshwar-temple-ujjain-darshan-timings-omkareshwar-yatra-guide",
+      "title": "Mahakaleshwar Temple Ujjain: Timings, Darshan & Omkareshwar Yatra (2026)",
+      "description": "Plan your Mahakaleshwar temple Ujjain darshan with latest 2026 temple timings, Bhasma Aarti booking rules, VIP entry, Mahakal Lok & Omkareshwar tour package from Bangalore.",
+      "canonical": "https://saisamarthtours.com/blog/mahakaleshwar-temple-ujjain-darshan-timings-omkareshwar-yatra-guide",
+      "h1": "Mahakaleshwar Temple Ujjain: Darshan Timings, Bhasma Aarti P",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
       "route": "/blog/panch-bootha-yatra-tirumala-balaji-bus-tour-bangalore",
       "title": "Panch Bootha Yatra & Tirumala Balaji Bus Tour from Bangalore: 3-Day Guide",
       "description": "Complete 3-day itinerary guide for Panch Bootha Yatra & Tirumala Balaji deluxe bus tour from Bangalore. Covers 5 cosmic Shiva temples & Balaji darshan.",
@@ -1041,6 +1073,38 @@
       "description": "Step-by-step guide to Ujjain Mahakaleshwar Bhasma Aarti booking online and offline. Covers dress code rules, 4:00 AM entry timings, VIP protocol & tips.",
       "canonical": "https://saisamarthtours.com/blog/ujjain-mahakaleshwar-bhasma-aarti-booking-darshan-guide",
       "h1": "Ujjain Mahakaleshwar Bhasma Aarti: Booking, Darshan Rules & ",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/ujjain-mahakaleshwar-to-omkareshwar-distance-route-travel-guide",
+      "title": "Ujjain Mahakaleshwar to Omkareshwar: Distance, Route & Cab Guide (2026)",
+      "description": "Planning travel from Mahakaleshwar Ujjain to Omkareshwar? Exact distance (140 km), travel time, cab fare, road route via Indore, bus options & 3-day MP Jyotirlinga itinerary.",
+      "canonical": "https://saisamarthtours.com/blog/ujjain-mahakaleshwar-to-omkareshwar-distance-route-travel-guide",
+      "h1": "Ujjain Mahakaleshwar to Omkareshwar Distance, Route & Travel",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/ujjain-mahakaleshwar-to-omkareshwar-distance-route-travel-guide",
+      "title": "Ujjain Mahakaleshwar to Omkareshwar: Distance, Route & Cab Guide (2026)",
+      "description": "Planning travel from Mahakaleshwar Ujjain to Omkareshwar? Exact distance (140 km), travel time, cab fare, road route via Indore, bus options & 3-day MP Jyotirlinga itinerary.",
+      "canonical": "https://saisamarthtours.com/blog/ujjain-mahakaleshwar-to-omkareshwar-distance-route-travel-guide",
+      "h1": "Ujjain Mahakaleshwar to Omkareshwar Distance, Route & Travel",
       "h1Count": 1,
       "schemas": [
         "TravelAgency",
