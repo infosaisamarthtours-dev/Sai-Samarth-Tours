@@ -126,7 +126,7 @@ export const ujjainMahakaleshwarToOmkareshwarDistanceGuidePost: BlogPost = {
     role: 'Senior Pilgrimage Travel Specialist',
     avatar: '/sai-samarth-tours-logo.webp'
   },
-  date: 'December 18, 2026',
+  date: 'December 2, 2026',
   readTime: '9 min read',
   image: '/indore-ujjain-omkareshwar-tour-package-from-bangalore-1.webp',
   category: 'Pilgrimage Guide',

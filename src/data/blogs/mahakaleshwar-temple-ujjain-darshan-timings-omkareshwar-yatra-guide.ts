@@ -132,7 +132,7 @@ export const mahakaleshwarTempleUjjainDarshanTimingsOmkareshwarYatraGuidePost: B
     role: 'Senior Pilgrimage Travel Specialist',
     avatar: '/sai-samarth-tours-logo.webp'
   },
-  date: 'December 24, 2026',
+  date: 'December 2, 2026',
   readTime: '10 min read',
   image: '/indore-ujjain-omkareshwar-tour-package-from-bangalore-2.webp',
   category: 'Pilgrimage Guide',

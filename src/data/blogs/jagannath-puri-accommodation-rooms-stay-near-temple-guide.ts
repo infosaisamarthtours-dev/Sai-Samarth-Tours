@@ -123,7 +123,7 @@ export const jagannathPuriAccommodationStayGuidePost: BlogPost = {
     role: 'Senior Pilgrimage Travel Specialist',
     avatar: '/sai-samarth-tours-logo.webp'
   },
-  date: 'December 4, 2026',
+  date: 'December 2, 2026',
   readTime: '9 min read',
   image: '/puri-jagannath-konark-tour-package-from-bangalore-1.webp',
   category: 'Pilgrimage Guide',
