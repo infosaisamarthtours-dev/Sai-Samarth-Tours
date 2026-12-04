@@ -1,4 +1,12 @@
 import { BlogPost } from './types';
+import { kamakhyaTempleVipDarshanPassTimingsBangaloreFlightGuidePost } from './kamakhya-temple-vip-darshan-pass-timings-bangalore-flight-guide';
+import { guwahatiTempleCircuitUmanandaNavagrahaVasisthaGuidePost } from './guwahati-temple-circuit-umananda-peacock-island-navagraha-vasistha-guide';
+import { bangaloreToUjjainOmkareshwarFlightVsTrainCostGuidePost } from './bangalore-to-ujjain-omkareshwar-flight-vs-train-cost-itinerary-guide';
+import { mahakalLokKaalBhairavHarsiddhiUjjainSeniorGuidePost } from './mahakal-lok-corridor-kaal-bhairav-harsiddhi-ujjain-senior-citizen-guide';
+import { kolhapurPandharpurTuljapurAkkalkot3DayTourGuidePost } from './kolhapur-mahalaxmi-tuljapur-akkalkot-pandharpur-3-day-tour-from-bangalore';
+import { kolhapurMahalaxmiPandharpurVitthalTimingsDarshanGuidePost } from './kolhapur-mahalaxmi-pandharpur-vitthal-rukmini-temple-timings-darshan-guide';
+import { bangaloreToShirdiFlightVsTrainBusCostGuidePost } from './bangalore-to-shirdi-flight-vs-train-bus-cost-kakad-aarti-guide';
+import { shirdiSaiBabaTempleTimingsKakadAartiShaniShingnapurGuidePost } from './shirdi-sai-baba-temple-timings-kakad-aarti-shani-shingnapur-yatra-guide';
 import { ujjainMahakaleshwarToOmkareshwarDistanceGuidePost } from './ujjain-mahakaleshwar-to-omkareshwar-distance-route-travel-guide';
 import { mahakaleshwarTempleUjjainDarshanTimingsOmkareshwarYatraGuidePost } from './mahakaleshwar-temple-ujjain-darshan-timings-omkareshwar-yatra-guide';
 import { omkareshwarPlacesToVisitGuidePost } from './omkareshwar-places-to-visit-tourist-attractions-guide';
@@ -34,6 +42,14 @@ import { jagannathPuriAccommodationStayGuidePost } from './jagannath-puri-accomm
 import { puriJagannathMandirDarshanTimingsKonarkTourGuidePost } from './puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide';
 
 export * from './types';
+export { kamakhyaTempleVipDarshanPassTimingsBangaloreFlightGuidePost } from './kamakhya-temple-vip-darshan-pass-timings-bangalore-flight-guide';
+export { guwahatiTempleCircuitUmanandaNavagrahaVasisthaGuidePost } from './guwahati-temple-circuit-umananda-peacock-island-navagraha-vasistha-guide';
+export { bangaloreToUjjainOmkareshwarFlightVsTrainCostGuidePost } from './bangalore-to-ujjain-omkareshwar-flight-vs-train-cost-itinerary-guide';
+export { mahakalLokKaalBhairavHarsiddhiUjjainSeniorGuidePost } from './mahakal-lok-corridor-kaal-bhairav-harsiddhi-ujjain-senior-citizen-guide';
+export { kolhapurPandharpurTuljapurAkkalkot3DayTourGuidePost } from './kolhapur-mahalaxmi-tuljapur-akkalkot-pandharpur-3-day-tour-from-bangalore';
+export { kolhapurMahalaxmiPandharpurVitthalTimingsDarshanGuidePost } from './kolhapur-mahalaxmi-pandharpur-vitthal-rukmini-temple-timings-darshan-guide';
+export { bangaloreToShirdiFlightVsTrainBusCostGuidePost } from './bangalore-to-shirdi-flight-vs-train-bus-cost-kakad-aarti-guide';
+export { shirdiSaiBabaTempleTimingsKakadAartiShaniShingnapurGuidePost } from './shirdi-sai-baba-temple-timings-kakad-aarti-shani-shingnapur-yatra-guide';
 export { ujjainMahakaleshwarToOmkareshwarDistanceGuidePost } from './ujjain-mahakaleshwar-to-omkareshwar-distance-route-travel-guide';
 export { mahakaleshwarTempleUjjainDarshanTimingsOmkareshwarYatraGuidePost } from './mahakaleshwar-temple-ujjain-darshan-timings-omkareshwar-yatra-guide';
 export { jagannathPuriAccommodationStayGuidePost } from './jagannath-puri-accommodation-rooms-stay-near-temple-guide';
@@ -69,6 +85,14 @@ export { kashmirParadiseSeasonsGuidePost } from './kashmir-paradise-seasons-guid
 export { templePrasadamRitualsGuidePost } from './temple-prasadam-rituals-guide';
 
 export const BLOG_POSTS: BlogPost[] = [
+  kamakhyaTempleVipDarshanPassTimingsBangaloreFlightGuidePost,
+  guwahatiTempleCircuitUmanandaNavagrahaVasisthaGuidePost,
+  bangaloreToUjjainOmkareshwarFlightVsTrainCostGuidePost,
+  mahakalLokKaalBhairavHarsiddhiUjjainSeniorGuidePost,
+  kolhapurPandharpurTuljapurAkkalkot3DayTourGuidePost,
+  kolhapurMahalaxmiPandharpurVitthalTimingsDarshanGuidePost,
+  bangaloreToShirdiFlightVsTrainBusCostGuidePost,
+  shirdiSaiBabaTempleTimingsKakadAartiShaniShingnapurGuidePost,
   ujjainMahakaleshwarToOmkareshwarDistanceGuidePost,
   mahakaleshwarTempleUjjainDarshanTimingsOmkareshwarYatraGuidePost,
   jagannathPuriAccommodationStayGuidePost,

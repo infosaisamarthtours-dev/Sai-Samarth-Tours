@@ -1,7 +1,7 @@
 {
   "summary": {
-    "totalHtmlFiles": 332,
-    "indexableRoutes": 235,
+    "totalHtmlFiles": 348,
+    "indexableRoutes": 251,
     "redirectRoutes": 96,
     "missingTitles": 0,
     "missingCanonicals": 0,
@@ -141,6 +141,70 @@
       ]
     },
     {
+      "route": "/blog/bangalore-to-shirdi-flight-vs-train-bus-cost-kakad-aarti-guide",
+      "title": "Bangalore to Shirdi Flight vs Train vs Bus: Cost & Package Guide (2026)",
+      "description": "Compare Bangalore to Shirdi direct flight, train & bus travel time, ticket cost, and 1N/2D all-inclusive Shirdi tour package price (₹19,999/-) with Kakad Aarti & VIP Darshan.",
+      "canonical": "https://saisamarthtours.com/blog/bangalore-to-shirdi-flight-vs-train-bus-cost-kakad-aarti-guide",
+      "h1": "Bangalore to Shirdi Flight vs Train vs Bus: Complete Cost, T",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/bangalore-to-shirdi-flight-vs-train-bus-cost-kakad-aarti-guide",
+      "title": "Bangalore to Shirdi Flight vs Train vs Bus: Cost & Package Guide (2026)",
+      "description": "Compare Bangalore to Shirdi direct flight, train & bus travel time, ticket cost, and 1N/2D all-inclusive Shirdi tour package price (₹19,999/-) with Kakad Aarti & VIP Darshan.",
+      "canonical": "https://saisamarthtours.com/blog/bangalore-to-shirdi-flight-vs-train-bus-cost-kakad-aarti-guide",
+      "h1": "Bangalore to Shirdi Flight vs Train vs Bus: Complete Cost, T",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/bangalore-to-ujjain-omkareshwar-flight-vs-train-cost-itinerary-guide",
+      "title": "Bangalore to Ujjain Omkareshwar: Flight vs Train Cost & Guide (2026)",
+      "description": "Compare Bangalore to Ujjain & Omkareshwar direct flights via Indore (IDR) vs trains. Check travel duration, cab fares, and our all-inclusive 2N/3D package at ₹32,999/-.",
+      "canonical": "https://saisamarthtours.com/blog/bangalore-to-ujjain-omkareshwar-flight-vs-train-cost-itinerary-guide",
+      "h1": "Bangalore to Ujjain & Omkareshwar Flight vs Train: Travel Ti",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/bangalore-to-ujjain-omkareshwar-flight-vs-train-cost-itinerary-guide",
+      "title": "Bangalore to Ujjain Omkareshwar: Flight vs Train Cost & Guide (2026)",
+      "description": "Compare Bangalore to Ujjain & Omkareshwar direct flights via Indore (IDR) vs trains. Check travel duration, cab fares, and our all-inclusive 2N/3D package at ₹32,999/-.",
+      "canonical": "https://saisamarthtours.com/blog/bangalore-to-ujjain-omkareshwar-flight-vs-train-cost-itinerary-guide",
+      "h1": "Bangalore to Ujjain & Omkareshwar Flight vs Train: Travel Ti",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
       "route": "/blog/best-south-india-temple-tour-from-bangalore-guide",
       "title": "Best South India Temple Tours from Bangalore: Circuits, Routes & Guide",
       "description": "Explore the top South Indian temple circuits from Bangalore. Detailed guide covering Madurai Meenakshi, Rameshwaram, Kanyakumari, Tirupati & Thanjavur.",
@@ -226,6 +290,38 @@
       "description": "Essential preparation checklist for Himalayan Char Dham Yatra. Biometric registration steps, medical fitness, clothing advice & helicopter booking tips.",
       "canonical": "https://saisamarthtours.com/blog/chardham-yatra-preparation-guide",
       "h1": "Char Dham Yatra 2026: Comprehensive Preparation, Medical & F",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/guwahati-temple-circuit-umananda-peacock-island-navagraha-vasistha-guide",
+      "title": "Guwahati Temple Circuit: Umananda Island, Navagraha & Vasistha Guide (2026)",
+      "description": "Explore Guwahati’s top temples beyond Kamakhya: Umananda Temple Peacock Island ferry timings, Navagraha Temple, Vasistha Ashram & Balaji Temple on our 2-day Bangalore flight tour.",
+      "canonical": "https://saisamarthtours.com/blog/guwahati-temple-circuit-umananda-peacock-island-navagraha-vasistha-guide",
+      "h1": "Guwahati Sacred Temple Circuit: Umananda Peacock Island, Nav",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/guwahati-temple-circuit-umananda-peacock-island-navagraha-vasistha-guide",
+      "title": "Guwahati Temple Circuit: Umananda Island, Navagraha & Vasistha Guide (2026)",
+      "description": "Explore Guwahati’s top temples beyond Kamakhya: Umananda Temple Peacock Island ferry timings, Navagraha Temple, Vasistha Ashram & Balaji Temple on our 2-day Bangalore flight tour.",
+      "canonical": "https://saisamarthtours.com/blog/guwahati-temple-circuit-umananda-peacock-island-navagraha-vasistha-guide",
+      "h1": "Guwahati Sacred Temple Circuit: Umananda Peacock Island, Nav",
       "h1Count": 1,
       "schemas": [
         "TravelAgency",
@@ -380,6 +476,38 @@
       ]
     },
     {
+      "route": "/blog/kamakhya-temple-vip-darshan-pass-timings-bangalore-flight-guide",
+      "title": "Kamakhya Temple VIP Darshan Pass, Timings & Bangalore Flight Guide (2026)",
+      "description": "Complete 2026 guide to Maa Kamakhya Temple VIP darshan pass, daily opening timings, Nilachal Hill dress code, and 1N/2D Kamakhya tour package from Bangalore (₹31,999/-).",
+      "canonical": "https://saisamarthtours.com/blog/kamakhya-temple-vip-darshan-pass-timings-bangalore-flight-guide",
+      "h1": "Kamakhya Temple VIP Darshan Pass, Timings & Bangalore Direct",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/kamakhya-temple-vip-darshan-pass-timings-bangalore-flight-guide",
+      "title": "Kamakhya Temple VIP Darshan Pass, Timings & Bangalore Flight Guide (2026)",
+      "description": "Complete 2026 guide to Maa Kamakhya Temple VIP darshan pass, daily opening timings, Nilachal Hill dress code, and 1N/2D Kamakhya tour package from Bangalore (₹31,999/-).",
+      "canonical": "https://saisamarthtours.com/blog/kamakhya-temple-vip-darshan-pass-timings-bangalore-flight-guide",
+      "h1": "Kamakhya Temple VIP Darshan Pass, Timings & Bangalore Direct",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
       "route": "/blog/kamakhya-with-meghalaya-tour-package-from-bangalore",
       "title": "Kamakhya with Meghalaya Tour Package from Bangalore: 5-Day Flight & Darshan Guide",
       "description": "Essential guide to Kamakhya with Meghalaya tour package from Bangalore. Covers Guwahati Maa Kamakhya darshan pass rules, Shillong, Cherrapunji falls & Dawki.",
@@ -604,6 +732,102 @@
       ]
     },
     {
+      "route": "/blog/kolhapur-mahalaxmi-pandharpur-vitthal-rukmini-temple-timings-darshan-guide",
+      "title": "Kolhapur Mahalaxmi & Pandharpur Vitthal Temple Timings & Dress Code (2026)",
+      "description": "Updated 2026 darshan timings, aarti schedule, dress code & senior citizen tips for Kolhapur Mahalaxmi, Tulja Bhavani, Akkalkot Swami Samarth & Pandharpur Vitthal-Rukmini Mandir.",
+      "canonical": "https://saisamarthtours.com/blog/kolhapur-mahalaxmi-pandharpur-vitthal-rukmini-temple-timings-darshan-guide",
+      "h1": "Kolhapur Mahalaxmi, Tuljapur, Akkalkot & Pandharpur Vitthal ",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/kolhapur-mahalaxmi-pandharpur-vitthal-rukmini-temple-timings-darshan-guide",
+      "title": "Kolhapur Mahalaxmi & Pandharpur Vitthal Temple Timings & Dress Code (2026)",
+      "description": "Updated 2026 darshan timings, aarti schedule, dress code & senior citizen tips for Kolhapur Mahalaxmi, Tulja Bhavani, Akkalkot Swami Samarth & Pandharpur Vitthal-Rukmini Mandir.",
+      "canonical": "https://saisamarthtours.com/blog/kolhapur-mahalaxmi-pandharpur-vitthal-rukmini-temple-timings-darshan-guide",
+      "h1": "Kolhapur Mahalaxmi, Tuljapur, Akkalkot & Pandharpur Vitthal ",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/kolhapur-mahalaxmi-tuljapur-akkalkot-pandharpur-3-day-tour-from-bangalore",
+      "title": "Kolhapur Pandharpur Tour Package from Bangalore: 3-Day Itinerary (2026)",
+      "description": "Plan your 2N/3D Kolhapur & Pandharpur tour package from Bangalore via Pune flight (₹23,999/-). Covers Mahalaxmi Ambabai, Jyotiba, Tulja Bhavani, Akkalkot Swami Samarth & Vitthal-Rukmini.",
+      "canonical": "https://saisamarthtours.com/blog/kolhapur-mahalaxmi-tuljapur-akkalkot-pandharpur-3-day-tour-from-bangalore",
+      "h1": "Kolhapur Pandharpur Tour Package from Bangalore: 3-Day Fligh",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/kolhapur-mahalaxmi-tuljapur-akkalkot-pandharpur-3-day-tour-from-bangalore",
+      "title": "Kolhapur Pandharpur Tour Package from Bangalore: 3-Day Itinerary (2026)",
+      "description": "Plan your 2N/3D Kolhapur & Pandharpur tour package from Bangalore via Pune flight (₹23,999/-). Covers Mahalaxmi Ambabai, Jyotiba, Tulja Bhavani, Akkalkot Swami Samarth & Vitthal-Rukmini.",
+      "canonical": "https://saisamarthtours.com/blog/kolhapur-mahalaxmi-tuljapur-akkalkot-pandharpur-3-day-tour-from-bangalore",
+      "h1": "Kolhapur Pandharpur Tour Package from Bangalore: 3-Day Fligh",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/mahakal-lok-corridor-kaal-bhairav-harsiddhi-ujjain-senior-citizen-guide",
+      "title": "Mahakal Lok Corridor, Kaal Bhairav & Harsiddhi Ujjain Guide (2026)",
+      "description": "Explore Shri Mahakal Lok Corridor timings, e-cart access for seniors, Kaal Bhairav, Harsiddhi Shakti Peeth, Sandipani Ashram & Pitreshwar Hanuman on our Bangalore Ujjain tour.",
+      "canonical": "https://saisamarthtours.com/blog/mahakal-lok-corridor-kaal-bhairav-harsiddhi-ujjain-senior-citizen-guide",
+      "h1": "Mahakal Lok Corridor, Kaal Bhairav, Harsiddhi Mata & Pitresh",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/mahakal-lok-corridor-kaal-bhairav-harsiddhi-ujjain-senior-citizen-guide",
+      "title": "Mahakal Lok Corridor, Kaal Bhairav & Harsiddhi Ujjain Guide (2026)",
+      "description": "Explore Shri Mahakal Lok Corridor timings, e-cart access for seniors, Kaal Bhairav, Harsiddhi Shakti Peeth, Sandipani Ashram & Pitreshwar Hanuman on our Bangalore Ujjain tour.",
+      "canonical": "https://saisamarthtours.com/blog/mahakal-lok-corridor-kaal-bhairav-harsiddhi-ujjain-senior-citizen-guide",
+      "h1": "Mahakal Lok Corridor, Kaal Bhairav, Harsiddhi Mata & Pitresh",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
       "route": "/blog/mahakaleshwar-temple-ujjain-darshan-timings-omkareshwar-yatra-guide",
       "title": "Mahakaleshwar Temple Ujjain: Timings, Darshan & Omkareshwar Yatra (2026)",
       "description": "Plan your Mahakaleshwar temple Ujjain darshan with latest 2026 temple timings, Bhasma Aarti booking rules, VIP entry, Mahakal Lok & Omkareshwar tour package from Bangalore.",
@@ -817,6 +1041,38 @@
       "description": "Complete guide to booking the best Puri Jagannath tour package from Bangalore by flight. Covers temple dress codes, VIP darshan passes, Konark Sun Temple & costs.",
       "canonical": "https://saisamarthtours.com/blog/puri-jagannath-tour-package-from-bangalore",
       "h1": "Puri Jagannath Tour Package from Bangalore: 3-Day Flight, Da",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/shirdi-sai-baba-temple-timings-kakad-aarti-shani-shingnapur-yatra-guide",
+      "title": "Shirdi Sai Baba Temple Timings, Kakad Aarti & Shani Shingnapur Guide (2026)",
+      "description": "Complete 2026 Shirdi Sai Baba Samadhi Mandir timings, 5:00 AM Kakad Aarti protocol, Dwarakamai, Chavadi, Gurusthan & Shani Shingnapur 2-day yatra from Bangalore.",
+      "canonical": "https://saisamarthtours.com/blog/shirdi-sai-baba-temple-timings-kakad-aarti-shani-shingnapur-yatra-guide",
+      "h1": "Shirdi Sai Baba Temple Timings, 5 AM Kakad Aarti, Dwarakamai",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/shirdi-sai-baba-temple-timings-kakad-aarti-shani-shingnapur-yatra-guide",
+      "title": "Shirdi Sai Baba Temple Timings, Kakad Aarti & Shani Shingnapur Guide (2026)",
+      "description": "Complete 2026 Shirdi Sai Baba Samadhi Mandir timings, 5:00 AM Kakad Aarti protocol, Dwarakamai, Chavadi, Gurusthan & Shani Shingnapur 2-day yatra from Bangalore.",
+      "canonical": "https://saisamarthtours.com/blog/shirdi-sai-baba-temple-timings-kakad-aarti-shani-shingnapur-yatra-guide",
+      "h1": "Shirdi Sai Baba Temple Timings, 5 AM Kakad Aarti, Dwarakamai",
       "h1Count": 1,
       "schemas": [
         "TravelAgency",
