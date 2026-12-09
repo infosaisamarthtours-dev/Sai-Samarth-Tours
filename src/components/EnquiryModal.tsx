@@ -194,7 +194,7 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({ isOpen, initialPacka
                     <input
                       type="text"
                       required
-                      placeholder="Priya Sharma"
+                      placeholder="Enter your full name"
                       value={formData.fullName}
                       onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
                       className="w-full bg-gray-50 border border-gray-200 focus:bg-white focus:border-[#2563EB] focus:ring-2 focus:ring-[#2563EB]/20 rounded-2xl pl-10 pr-4 py-3 text-sm text-gray-800 placeholder-gray-400 font-medium outline-none transition-all"
@@ -211,7 +211,7 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({ isOpen, initialPacka
                     <input
                       type="tel"
                       required
-                      placeholder="98765 43210"
+                      placeholder="Enter 10-digit mobile number"
                       value={formData.phoneNumber}
                       onChange={(e) => setFormData({ ...formData, phoneNumber: e.target.value })}
                       className="w-full bg-gray-50 border border-gray-200 focus:bg-white focus:border-[#2563EB] focus:ring-2 focus:ring-[#2563EB]/20 rounded-2xl pl-10 pr-4 py-3 text-sm text-gray-800 placeholder-gray-400 font-medium outline-none transition-all"
