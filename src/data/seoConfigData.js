@@ -1301,6 +1301,24 @@ export const PACKAGE_PAGES_SEO = {
 // 4. BLOG POSTS SEO CONFIGURATION (TASK 4)
 // ============================================================================
 export const BLOG_PAGES_SEO = {
+  'best-time-to-visit-ujjain-omkareshwar-weather-shravan-mahashivratri-guide': {
+    path: '/blog/best-time-to-visit-ujjain-omkareshwar-weather-shravan-mahashivratri-guide',
+    primaryKeyword: 'best time to visit ujjain and omkareshwar',
+    secondaryKeywords: [
+      'ujjain mahakaleshwar weather by month',
+      'shravan month ujjain mahakaleshwar darshan',
+      'mahashivratri ujjain tour from bangalore',
+      'what to wear in mahakaleshwar temple ujjain'
+    ],
+    title: 'Best Time to Visit Ujjain & Omkareshwar: Weather & Season Guide (2026)',
+    description: 'Planning Ujjain Mahakaleshwar & Omkareshwar from Bangalore? Discover the best season (Oct–Mar), Shravan & Mahashivratri crowd tips, monthly weather & 2N/3D flight package (₹32,999/-).',
+    canonical: 'https://saisamarthtours.com/blog/best-time-to-visit-ujjain-omkareshwar-weather-shravan-mahashivratri-guide',
+    ogTitle: 'Best Time to Visit Ujjain & Omkareshwar: Weather & Season Guide (2026)',
+    ogDescription: 'Month-by-month weather, Shravan & Mahashivratri crowd advice, and packing checklist for your Ujjain Omkareshwar flight tour from Bangalore.',
+    ogImage: '/omkareshwar-jyotirlinga-temple-narmada-river.webp',
+    ogType: 'article',
+    h1: 'Best Time to Visit Ujjain & Omkareshwar from Bangalore: Weather, Shravan, Mahashivratri & Packing Guide'
+  },
   'kamakhya-temple-vip-darshan-pass-timings-bangalore-flight-guide': {
     path: '/blog/kamakhya-temple-vip-darshan-pass-timings-bangalore-flight-guide',
     primaryKeyword: 'kamakhya temple vip darshan pass and timings',

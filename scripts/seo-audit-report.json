@@ -1,7 +1,7 @@
 {
   "summary": {
-    "totalHtmlFiles": 348,
-    "indexableRoutes": 251,
+    "totalHtmlFiles": 350,
+    "indexableRoutes": 253,
     "redirectRoutes": 96,
     "missingTitles": 0,
     "missingCanonicals": 0,
@@ -258,6 +258,38 @@
       "description": "Plan your Kedarnath Yatra: Best time to visit month-by-month, temperature & weather guide, opening dates, helicopter booking & things to do from Bangalore.",
       "canonical": "https://saisamarthtours.com/blog/best-time-to-visit-kedarnath-weather-temperature-things-to-do-guide",
       "h1": "Best Time to Visit Kedarnath - Weather, Temperature & Things",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/best-time-to-visit-ujjain-omkareshwar-weather-shravan-mahashivratri-guide",
+      "title": "Best Time to Visit Ujjain & Omkareshwar: Weather & Season Guide (2026)",
+      "description": "Planning Ujjain Mahakaleshwar & Omkareshwar from Bangalore? Discover the best season (Oct–Mar), Shravan & Mahashivratri crowd tips, monthly weather & 2N/3D flight package (₹32,999/-).",
+      "canonical": "https://saisamarthtours.com/blog/best-time-to-visit-ujjain-omkareshwar-weather-shravan-mahashivratri-guide",
+      "h1": "Best Time to Visit Ujjain & Omkareshwar from Bangalore: Weat",
+      "h1Count": 1,
+      "schemas": [
+        "TravelAgency",
+        "LocalBusiness",
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/best-time-to-visit-ujjain-omkareshwar-weather-shravan-mahashivratri-guide",
+      "title": "Best Time to Visit Ujjain & Omkareshwar: Weather & Season Guide (2026)",
+      "description": "Planning Ujjain Mahakaleshwar & Omkareshwar from Bangalore? Discover the best season (Oct–Mar), Shravan & Mahashivratri crowd tips, monthly weather & 2N/3D flight package (₹32,999/-).",
+      "canonical": "https://saisamarthtours.com/blog/best-time-to-visit-ujjain-omkareshwar-weather-shravan-mahashivratri-guide",
+      "h1": "Best Time to Visit Ujjain & Omkareshwar from Bangalore: Weat",
       "h1Count": 1,
       "schemas": [
         "TravelAgency",

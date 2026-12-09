@@ -1,4 +1,5 @@
 import { BlogPost } from './types';
+import { bestTimeToVisitUjjainOmkareshwarWeatherShravanGuidePost } from './best-time-to-visit-ujjain-omkareshwar-weather-shravan-mahashivratri-guide';
 import { kamakhyaTempleVipDarshanPassTimingsBangaloreFlightGuidePost } from './kamakhya-temple-vip-darshan-pass-timings-bangalore-flight-guide';
 import { guwahatiTempleCircuitUmanandaNavagrahaVasisthaGuidePost } from './guwahati-temple-circuit-umananda-peacock-island-navagraha-vasistha-guide';
 import { bangaloreToUjjainOmkareshwarFlightVsTrainCostGuidePost } from './bangalore-to-ujjain-omkareshwar-flight-vs-train-cost-itinerary-guide';
@@ -42,6 +43,7 @@ import { jagannathPuriAccommodationStayGuidePost } from './jagannath-puri-accomm
 import { puriJagannathMandirDarshanTimingsKonarkTourGuidePost } from './puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide';
 
 export * from './types';
+export { bestTimeToVisitUjjainOmkareshwarWeatherShravanGuidePost } from './best-time-to-visit-ujjain-omkareshwar-weather-shravan-mahashivratri-guide';
 export { kamakhyaTempleVipDarshanPassTimingsBangaloreFlightGuidePost } from './kamakhya-temple-vip-darshan-pass-timings-bangalore-flight-guide';
 export { guwahatiTempleCircuitUmanandaNavagrahaVasisthaGuidePost } from './guwahati-temple-circuit-umananda-peacock-island-navagraha-vasistha-guide';
 export { bangaloreToUjjainOmkareshwarFlightVsTrainCostGuidePost } from './bangalore-to-ujjain-omkareshwar-flight-vs-train-cost-itinerary-guide';
@@ -85,6 +87,7 @@ export { kashmirParadiseSeasonsGuidePost } from './kashmir-paradise-seasons-guid
 export { templePrasadamRitualsGuidePost } from './temple-prasadam-rituals-guide';
 
 export const BLOG_POSTS: BlogPost[] = [
+  bestTimeToVisitUjjainOmkareshwarWeatherShravanGuidePost,
   kamakhyaTempleVipDarshanPassTimingsBangaloreFlightGuidePost,
   guwahatiTempleCircuitUmanandaNavagrahaVasisthaGuidePost,
   bangaloreToUjjainOmkareshwarFlightVsTrainCostGuidePost,
