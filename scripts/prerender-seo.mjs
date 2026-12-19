@@ -963,12 +963,18 @@ console.log(`Prerendering ${blogArticles.length} blog posts with crawlable HTML 
 blogArticles.forEach(blog => {
   const bodyContent = buildBlogBody(blog);
   const absoluteImage = blog.image.startsWith('http') ? blog.image : `https://saisamarthtours.com${blog.image.startsWith('/') ? '' : '/'}${blog.image}`;
+  const seo = getSEOForBlog(blog.slug) || getSEOForBlog(blog.id);
+  const blogTitle = seo ? seo.title : blog.title;
+  const blogDesc = seo ? seo.description : blog.desc.slice(0, 155);
+  const blogKeywords = seo ? [seo.primaryKeyword, ...seo.secondaryKeywords].join(', ') : (blog.keywords || '');
+
   const jsonLd = [
     {
       '@context': 'https://schema.org',
       '@type': 'Article',
       'headline': blog.h1,
-      'description': blog.desc.slice(0, 160),
+      'description': blogDesc.slice(0, 160),
+      'keywords': blogKeywords,
       'image': absoluteImage,
       'author': {
         '@type': 'Person',
@@ -983,7 +989,11 @@ blogArticles.forEach(blog => {
         }
       },
       'datePublished': blog.date,
-      'mainEntityOfPage': `https://saisamarthtours.com/blog/${blog.slug}`
+      'mainEntityOfPage': `https://saisamarthtours.com/blog/${blog.slug}`,
+      'speakable': {
+        '@type': 'SpeakableSpecification',
+        'cssSelector': ['h1', 'article p']
+      }
     },
     {
       '@context': 'https://schema.org',
@@ -995,11 +1005,6 @@ blogArticles.forEach(blog => {
       ]
     }
   ];
-
-  const seo = getSEOForBlog(blog.slug) || getSEOForBlog(blog.id);
-  const blogTitle = seo ? seo.title : blog.title;
-  const blogDesc = seo ? seo.description : blog.desc.slice(0, 155);
-  const blogKeywords = seo ? [seo.primaryKeyword, ...seo.secondaryKeywords].join(', ') : (blog.keywords || '');
 
   const html = generateHtml({
     title: blogTitle,

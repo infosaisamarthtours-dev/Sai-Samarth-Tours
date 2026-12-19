@@ -1,4 +1,6 @@
 import { BlogPost } from './types';
+import { indoreUjjainOmkareshwarBangaloreTaxiBusTrainGuidePost } from './indore-ujjain-omkareshwar-tour-package-bangalore-taxi-bus-train-guide';
+import { babaBaidyanathDhamTourPackage29000GuidePost } from './baba-baidyanath-dham-tour-package-from-bangalore-29000-guide';
 import { bestTimeToVisitUjjainOmkareshwarWeatherShravanGuidePost } from './best-time-to-visit-ujjain-omkareshwar-weather-shravan-mahashivratri-guide';
 import { kamakhyaTempleVipDarshanPassTimingsBangaloreFlightGuidePost } from './kamakhya-temple-vip-darshan-pass-timings-bangalore-flight-guide';
 import { guwahatiTempleCircuitUmanandaNavagrahaVasisthaGuidePost } from './guwahati-temple-circuit-umananda-peacock-island-navagraha-vasistha-guide';
@@ -43,6 +45,8 @@ import { jagannathPuriAccommodationStayGuidePost } from './jagannath-puri-accomm
 import { puriJagannathMandirDarshanTimingsKonarkTourGuidePost } from './puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide';
 
 export * from './types';
+export { indoreUjjainOmkareshwarBangaloreTaxiBusTrainGuidePost } from './indore-ujjain-omkareshwar-tour-package-bangalore-taxi-bus-train-guide';
+export { babaBaidyanathDhamTourPackage29000GuidePost } from './baba-baidyanath-dham-tour-package-from-bangalore-29000-guide';
 export { bestTimeToVisitUjjainOmkareshwarWeatherShravanGuidePost } from './best-time-to-visit-ujjain-omkareshwar-weather-shravan-mahashivratri-guide';
 export { kamakhyaTempleVipDarshanPassTimingsBangaloreFlightGuidePost } from './kamakhya-temple-vip-darshan-pass-timings-bangalore-flight-guide';
 export { guwahatiTempleCircuitUmanandaNavagrahaVasisthaGuidePost } from './guwahati-temple-circuit-umananda-peacock-island-navagraha-vasistha-guide';
@@ -87,6 +91,8 @@ export { kashmirParadiseSeasonsGuidePost } from './kashmir-paradise-seasons-guid
 export { templePrasadamRitualsGuidePost } from './temple-prasadam-rituals-guide';
 
 export const BLOG_POSTS: BlogPost[] = [
+  indoreUjjainOmkareshwarBangaloreTaxiBusTrainGuidePost,
+  babaBaidyanathDhamTourPackage29000GuidePost,
   bestTimeToVisitUjjainOmkareshwarWeatherShravanGuidePost,
   kamakhyaTempleVipDarshanPassTimingsBangaloreFlightGuidePost,
   guwahatiTempleCircuitUmanandaNavagrahaVasisthaGuidePost,

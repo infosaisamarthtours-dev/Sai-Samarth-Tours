@@ -2074,6 +2074,46 @@ export const BLOG_PAGES_SEO = {
     ogImage: '/pilgrimage-packages-category-card.webp',
     ogType: 'article',
     h1: 'Sacred Temple Prasadam & Rituals in India: From Puri Mahaprasad to Tirupati Laddu'
+  },
+  'baba-baidyanath-dham-tour-package-from-bangalore-29000-guide': {
+    path: '/blog/baba-baidyanath-dham-tour-package-from-bangalore-29000-guide',
+    primaryKeyword: 'baba baidyanath dham tour package 29000',
+    secondaryKeywords: [
+      'hotels near baba baidyanath temple',
+      'baidyanath jyotirlinga location',
+      'baba baidyanath dham official website',
+      'baidyanath dham online puja',
+      'baba dham dharamshala',
+      'baidyanath dham peda'
+    ],
+    title: 'Baba Baidyanath Dham Package ₹29,000/- from Bangalore | Hotels, Darshan & Official Guide',
+    description: 'Book the ₹29,000/- Baba Baidyanath Dham Deoghar tour package from Bangalore. Complete guide to Baidyanath Jyotirlinga location, hotels & dharamshala near Baba Baidyanath temple, online darshan booking, online puja & Basukinath itinerary.',
+    canonical: 'https://saisamarthtours.com/blog/baba-baidyanath-dham-tour-package-from-bangalore-29000-guide',
+    ogTitle: 'Baba Baidyanath Dham Tour Package from Bangalore at ₹29,000/-',
+    ogDescription: 'Complete 1N/2D Deoghar Jyotirlinga flight guide covering Baba Baidyanath Dham, hotels near temple, official darshan booking, Basukinath Dham & Tapovan.',
+    ogImage: '/baba-baidyanath-dham-jyotirlinga-deoghar-blog.webp',
+    ogType: 'article',
+    h1: 'Baba Baidyanath Dham Tour Package from Bangalore at ₹29,000/-: Complete Jyotirlinga Flight, Hotel & Darshan Guide'
+  },
+  'indore-ujjain-omkareshwar-tour-package-bangalore-taxi-bus-train-guide': {
+    path: '/blog/indore-ujjain-omkareshwar-tour-package-bangalore-taxi-bus-train-guide',
+    primaryKeyword: 'indore ujjain omkareshwar tour package from bangalore',
+    secondaryKeywords: [
+      'indore to ujjain taxi fare',
+      'indore airport to ujjain taxi',
+      'aictsl indore to ujjain',
+      'skybus indore to ujjain',
+      'indore to ujjain trains',
+      'ujjain to omkareshwar to indore distance'
+    ],
+    title: 'Indore Ujjain Omkareshwar Tour Package from Bangalore | Taxi, Bus & Route Guide',
+    description: 'Complete guide to Indore Ujjain Omkareshwar tour packages from Bangalore (₹32,999/-). Compare Indore to Ujjain taxi fare, airport cab, AICTSL, Skybus, Royal Travels, Baneshwari, local trains, and 3-to-4 day itinerary.',
+    canonical: 'https://saisamarthtours.com/blog/indore-ujjain-omkareshwar-tour-package-bangalore-taxi-bus-train-guide',
+    ogTitle: 'Indore Ujjain Omkareshwar Tour Package from Bangalore: Taxi, Bus & Train Guide',
+    ogDescription: 'Exact distances, Indore Airport to Ujjain Mahakaleshwar cab fares, bus timetables, local trains, and our ₹32,999/- all-inclusive flight package from Bangalore.',
+    ogImage: '/indore-ujjain-omkareshwar-highway-tour-blog.webp',
+    ogType: 'article',
+    h1: 'Indore Ujjain Omkareshwar Tour Package from Bangalore: Distance, Taxi Fare, Bus, Train & 3–4 Day Itinerary'
   }
 };
 

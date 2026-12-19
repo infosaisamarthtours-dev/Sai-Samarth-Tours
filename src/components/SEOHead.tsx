@@ -38,8 +38,13 @@ export function SEOHead({
       tag.setAttribute('content', value);
     };
 
-    // 2. Standard Meta & Robots
+    // 2. Standard Meta, Robots & Local GEO Tags
     setMeta('name', 'description', description);
+    setMeta('name', 'author', 'Sai Samarth Tours');
+    setMeta('name', 'geo.region', 'IN-KA');
+    setMeta('name', 'geo.placename', 'Bengaluru, Karnataka, India');
+    setMeta('name', 'geo.position', '13.0995;77.5873');
+    setMeta('name', 'ICBM', '13.0995, 77.5873');
 
     if (noIndex) {
       setMeta('name', 'robots', 'noindex, nofollow');
