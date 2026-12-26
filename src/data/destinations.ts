@@ -74,7 +74,7 @@ export const DESTINATIONS: Record<string, DestinationData> = {
       'Darshan at the newly consecrated Ram Janmabhoomi Mandir in Ayodhya',
       'Holy Triveni Sangam Snan and Tarpanam Vedic rituals in Prayagraj'
     ],
-    overview: 'Kashi (Varanasi) is the spiritual capital of India. Paired with the divine Ram Janmabhoomi temple in Ayodhya and the sacred confluence of Triveni Sangam in Prayagraj, our curated flight packages from Bangalore allow pilgrims of all ages to complete this sacred yatra in comfort with complete ritual coordination.',
+    overview: 'Kashi (Varanasi) is the spiritual capital of India. Paired with the divine Shri Ram Janmabhoomi Mandir, Kanak Bhawan, and Hanuman Garhi in Ayodhya, the sacred Triveni Sangam (for holy Snan and Prayagraj Asthi Visarjan) in Prayagraj, and Vishnupad Temple in Gaya Dham (renowned for Gaya Pind Daan and Gaya Shradh), our curated Kashi Ayodhya Yatra flight packages from Bangalore allow pilgrims of all ages to complete this sacred circuit in comfort with verified AC rooms and complete ritual coordination.',
     quickFacts: {
       bestTime: 'October to April',
       flightDuration: '2 Hours 30 Minutes (Direct/1-stop from BLR)',
@@ -89,8 +89,8 @@ export const DESTINATIONS: Record<string, DestinationData> = {
         answer: 'We assist with pre-booked Special Darshan passes, utilize battery-operated e-rickshaws through congested temple lanes, and provide personalized guide support to minimize walking.'
       },
       {
-        question: 'Are rituals like Pind Daan, Tarpanam, or Abhishekams arranged?',
-        answer: 'Yes! We arrange trusted local Vedic Purohits at Prayagraj Triveni Sangam and Kashi Manikarnika/Assi Ghats for family rituals, Tarpanam, and sacred Abhishekams.'
+        question: 'Are rituals like Gaya Pind Daan, Prayagraj Asthi Visarjan, Tarpanam, or Abhishekams arranged?',
+        answer: 'Yes! We arrange trusted local Vedic pandits at Gaya Dham (Vishnupad Temple), Prayagraj Triveni Sangam (for Asthi Visarjan and Tarpanam), and Kashi Ghats for family rituals and sacred Abhishekams.'
       }
     ]
   },
@@ -111,7 +111,7 @@ export const DESTINATIONS: Record<string, DestinationData> = {
       'Evening Sarayu River Aarti and holy Snan',
       'Dedicated Tour Manager support throughout the pilgrimage'
     ],
-    overview: 'Witness the glory of Sri Ram Janmabhoomi Mandir in Ayodhya with Sai Samarth Tours. Our Bangalore-to-Ayodhya flight packages feature pre-booked flights, comfortable AC vehicles, verified 3-star accommodations, and senior citizen guidance.',
+    overview: 'Witness the glory of Shri Ram Janmabhoomi Mandir, Ram Darbar, Hanuman Garhi, and Kanak Bhawan in Ayodhya with Sai Samarth Tours. Our Bangalore-to-Ayodhya flight packages and Kashi Ayodhya tours feature pre-booked flights, comfortable AC vehicles, verified 3-star rooms in Ayodhya (near major landmarks and dharamshala circuits), Saryu River Aarti, and senior citizen guidance.',
     quickFacts: {
       bestTime: 'October to March',
       flightDuration: '2 Hours 45 Minutes',

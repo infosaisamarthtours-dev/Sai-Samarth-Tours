@@ -1231,13 +1231,13 @@ export const ALL_PACKAGES: Package[] = [
       '/kashi-ayodhya-prayagraj-bodhgaya-tour-package-from-bangalore-2.webp',
       '/kashi-ayodhya-prayagraj-bodhgaya-tour-package-from-bangalore-3.webp'
     ],
-    description: 'Sacred Bodhgaya, Kashi, Prayagraj & Ayodhya Pilgrimage Yatra: Visit Mahabodhi Temple, Bodhi Tree & Vishnupad Temple in Bodhgaya; Kashi Vishwanath Temple (VIP Darshan), Annapurna Temple, Vishalakshi Temple, Kalabhairava & Evening Ganga Aarti boat ride in Varanasi; Triveni Sangam holy dip & Bada Hanuman Mandir in Prayagraj; and Shri Ram Janmabhoomi, Hanuman Garhi & Sarayu River in Ayodhya.',
+    description: 'Sacred Kashi, Ayodhya, Prayagraj & Gaya Dham Pilgrimage Yatra: Visit Vishnupad Temple (Gaya Pind Daan & Shradh), Bodhi Tree & Mahabodhi Temple in Gaya Bihar; Kashi Vishwanath VIP Darshan, Annapurna Temple, Vishalakshi Temple & Evening Ganga Aarti boat ride in Kashi (Varanasi); Triveni Sangam holy dip & Asthi Visarjan / Boat Pooja in Prayagraj (Allahabad); and Shri Ram Janmabhoomi Mandir, Hanuman Garhi, Kanak Bhawan, Ram Darbar & Saryu River in Ayodhya.',
     highlights: [
-      'Mahabodhi Temple, Bodhi Tree & Vishnupad Temple (Bodhgaya)',
-      'Kashi Vishwanath VIP Darshan & Evening Ganga Aarti Boat Ride',
-      'Triveni Sangam Holy Dip & Boat Pooja (Prayagraj)',
-      'Shri Ram Janmabhoomi Mandir & Hanuman Garhi (Ayodhya)',
-      'Direct Bangalore Round-Trip Flights via Patna/Ranchi & Lucknow'
+      'Gaya Dham: Vishnupad Temple, Bodhi Tree, Mahabodhi Temple & Gaya Pind Daan / Shradh',
+      'Kashi (Varanasi): Kashi Vishwanath VIP Darshan & Evening Ganga Aarti Boat Ride',
+      'Prayagraj (Allahabad): Triveni Sangam Holy Dip, Asthi Visarjan & Boat Pooja',
+      'Ayodhya: Shri Ram Janmabhoomi Mandir, Hanuman Garhi, Kanak Bhawan & Saryu Aarti',
+      'Direct Bangalore Round-Trip Flights via Patna/Ranchi & Lucknow | Verified AC Stays'
     ],
     tourIncludes: {
       hotels: true,
@@ -1326,17 +1326,17 @@ export const ALL_PACKAGES: Package[] = [
       'Standard Check-in time of hotels in India is generally 1:30 PM and Check-out time is 10:00 AM.'
     ],
     detailedContent: {
-      overview: 'Embark on a sacred 4N/5D pilgrimage covering Bodhgaya, Kashi (Varanasi), Prayagraj, and Ayodhya. Experience the divine Mahabodhi Temple and Vishnupad Temple in Bodhgaya, VIP Darshan at Kashi Vishwanath, Ganga boat ride & Evening Aarti, holy dip & boat Pooja at Triveni Sangam in Prayagraj, and Lord Rama birthplace Darshan at Shri Ram Janmabhoomi in Ayodhya.',
-      significance: 'This grand yatra connects Bodhgaya (enlightenment land of Lord Buddha & holy footprint of Lord Vishnu), Varanasi (Lord Shiva\'s Moksha Puri), Prayagraj (Tirthraj confluence of holy rivers), and Ayodhya (sacred birthplace of Lord Rama).',
-      bestTimeToVisit: 'October to March offers pleasant weather for temple visits, river ghat walks, and boat rides.',
+      overview: 'Embark on a sacred 4N/5D pilgrimage covering Gaya Dham (Bodhgaya), Kashi (Varanasi), Prayagraj (Allahabad), and Ayodhya. Experience the divine Mahabodhi Temple, Bodhi Tree, and Vishnupad Temple in Gaya (renowned for Gaya Pind Daan, Gaya Shradh, and Pinda Pradanam), VIP Darshan at Kashi Vishwanath with Ganga boat ride & Evening Aarti, holy dip & Asthi Visarjan / Boat Pooja at Triveni Sangam in Prayagraj, and darshan of Ram Lalla at Shri Ram Janmabhoomi Mandir, Hanuman Garhi, Kanak Bhawan, and Saryu River in Ayodhya.',
+      significance: 'This grand Kashi Ayodhya Yatra connects Gaya Tirth (enlightenment land of Lord Buddha & holy footprint of Lord Vishnu at Vishnupad Gaya), Kashi (Lord Shiva\'s Moksha Puri), Prayagraj (Tirthraj Triveni Sangam confluence of holy rivers), and Ayodhya (sacred birthplace of Lord Rama and Ayodhya Kand of the Ramayana).',
+      bestTimeToVisit: 'October to March offers pleasant weather for temple visits, river ghat walks, Gaya Pind Daan rituals, and boat rides.',
       placesCovered: [
-        'Mahabodhi Temple, Bodhi Tree & Great Buddha Statue (Bodhgaya)',
-        'Vishnupad Temple (Bodhgaya)',
+        'Mahabodhi Temple, Bodhi Tree & Great Buddha Statue (Bodhgaya / Gaya Bihar)',
+        'Vishnupad Temple, Sita Kund & Phalgu River (Gaya Dham)',
         'Kashi Vishwanath Temple (VIP Darshan), Annapurna & Vishalakshi Temple',
-        'Ganga Ghat Bath, Boat Ride & Evening Ganga Aarti (Varanasi)',
+        'Ganga Ghat Bath, Boat Ride & Evening Ganga Aarti (Varanasi / Kashi UP)',
         'Sankat Mochan & Durga Devi Temple (Varanasi)',
-        'Triveni Sangam Boat Pooja, Bada Hanuman & Alopi Devi (Prayagraj)',
-        'Shri Ram Janmabhoomi, Hanuman Garhi, Rama Darbar & Sarayu River (Ayodhya)'
+        'Triveni Sangam Boat Pooja, Asthi Visarjan, Bada Hanuman & Alopi Devi (Prayagraj)',
+        'Shri Ram Janmabhoomi, Hanuman Garhi, Kanak Bhawan, Ram Darbar & Saryu River (Ayodhya)'
       ],
       travelTips: [
         'Mobile phones and electronic items are restricted inside Shri Ram Janmabhoomi & Kashi Vishwanath inner sanctums.',

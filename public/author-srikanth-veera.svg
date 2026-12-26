@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Srikanth Veera">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1E3F" />
+      <stop offset="60%" stop-color="#114088" />
+      <stop offset="100%" stop-color="#1E40AF" />
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#EA580C" />
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="62" fill="url(#bgGrad)" stroke="url(#ringGrad)" stroke-width="4" />
+  <circle cx="64" cy="46" r="18" fill="#FEF3C7" />
+  <path d="M32 104c4-20 18-30 32-30s28 10 32 30" fill="#FEF3C7" />
+  <path d="M46 42c2-11 10-16 18-16s16 5 18 16c-4-4-10-6-18-6s-14 2-18 6z" fill="#0B1E3F" />
+  <circle cx="96" cy="96" r="18" fill="url(#ringGrad)" stroke="#FFFFFF" stroke-width="2.5" />
+  <text x="96" y="101" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">SV</text>
+</svg>

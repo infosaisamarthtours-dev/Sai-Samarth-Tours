@@ -701,15 +701,16 @@ export const PACKAGE_PAGES_SEO = {
   // 7. Kashi Ayodhya Prayagraj and Bodhgaya
   'kashi-ayodhya-prayagraj': {
     path: '/package/kashi-ayodhya-prayagraj-tour-package-from-bangalore',
-    primaryKeyword: 'kashi ayodhya prayagraj tour package from bangalore',
+    primaryKeyword: 'kashi ayodhya prayagraj gaya tour package',
     secondaryKeywords: [
-      'kashi ayodhya prayagraj bodhgaya package',
-      'varanasi ayodhya prayagraj flight package',
-      'triveni sangam kashi ram mandir tour',
-      'kashi yatra from bangalore by flight'
+      'kashi ayodhya prayagraj tour package from bangalore',
+      'gaya pind daan vishnupad temple tour',
+      'prayagraj asthi visarjan triveni sangam',
+      'ayodhya ram mandir kanak bhawan darshan',
+      'kashi ayodhya yatra from bangalore by flight'
     ],
-    title: 'Kashi Ayodhya Prayagraj Tour Package from Bangalore | Complete UP Pilgrimage',
-    description: 'All-inclusive 4-day pilgrimage from Bangalore by flight. Covers Kashi Vishwanath, Ayodhya Ram Mandir, Triveni Sangam boat ride in Prayagraj, and Bodh Gaya with pure veg meals & 3-star AC hotels.',
+    title: 'Kashi Ayodhya Prayagraj Gaya Tour Package | 4N/5D Pilgrimage Yatra',
+    description: 'All-inclusive 4N/5D pilgrimage to Kashi Vishwanath, Ayodhya Ram Mandir, Prayagraj Triveni Sangam (Asthi Visarjan & Snan), and Gaya Dham (Vishnupad Temple & Bodhi Tree) with pure veg meals & verified AC hotels.',
     canonical: 'https://saisamarthtours.com/package/kashi-ayodhya-prayagraj-tour-package-from-bangalore',
     ogTitle: 'Kashi Ayodhya Prayagraj Tour Package from Bangalore | Complete UP Pilgrimage',
     ogDescription: 'Comprehensive 3N/4D spiritual circuit covering Kashi Vishwanath, Ayodhya Ram Janmabhoomi, Prayagraj Triveni Sangam, and Bodhgaya with round-trip flights.',
@@ -2114,6 +2115,86 @@ export const BLOG_PAGES_SEO = {
     ogImage: '/indore-ujjain-omkareshwar-highway-tour-blog.webp',
     ogType: 'article',
     h1: 'Indore Ujjain Omkareshwar Tour Package from Bangalore: Distance, Taxi Fare, Bus, Train & 3–4 Day Itinerary'
+  },
+  'gaya-pind-daan-shradh-prayagraj-asthi-visarjan-kashi-yatra-guide': {
+    path: '/blog/gaya-pind-daan-shradh-prayagraj-asthi-visarjan-kashi-yatra-guide',
+    primaryKeyword: 'gaya pind daan',
+    secondaryKeywords: [
+      'pind daan in gaya',
+      'bharat sevashram sangha gaya pind daan cost',
+      'best pandit in gaya',
+      'dharamshala in gaya',
+      'asthi visarjan in prayagraj',
+      'vishnupad gaya'
+    ],
+    title: 'Gaya Pind Daan, Shradh & Prayagraj Asthi Visarjan Guide: Rituals, Pandit, Cost & Stays',
+    description: 'Complete SEO guide to Gaya Pind Daan, Vishnupad Temple, Bharat Sevashram Sangha Gaya Pind Daan cost, best pandit in Gaya, Gaya dharamshala, and Prayagraj Asthi Visarjan on the Kashi Ayodhya Prayagraj Gaya Yatra.',
+    canonical: 'https://saisamarthtours.com/blog/gaya-pind-daan-shradh-prayagraj-asthi-visarjan-kashi-yatra-guide',
+    ogTitle: 'Gaya Pind Daan, Shradh & Prayagraj Asthi Visarjan | Cost, Pandit & Stays Guide',
+    ogDescription: 'Plan Gaya Pind Daan at Vishnupad Temple, Bharat Sevashram Sangha rituals, Gaya dharamshalas & Prayagraj Triveni Sangam Asthi Visarjan with Sai Samarth Tours.',
+    ogImage: '/kashi-ayodhya-prayagraj-bodhgaya-tour-package-from-bangalore-1.webp',
+    ogType: 'article',
+    h1: 'Gaya Pind Daan, Shradh & Prayagraj Asthi Visarjan Guide: Rituals, Pandit, Cost & Stays'
+  },
+  'ayodhya-ram-mandir-darshan-rooms-dharamshala-kashi-yatra-guide': {
+    path: '/blog/ayodhya-ram-mandir-darshan-rooms-dharamshala-kashi-yatra-guide',
+    primaryKeyword: 'ayodhya ram mandir',
+    secondaryKeywords: [
+      'rooms in ayodhya',
+      'kanak bhawan ayodhya',
+      'hanuman garhi ayodhya',
+      'janki mahal ayodhya',
+      'oyo rooms in ayodhya',
+      'kashi ayodhya tours'
+    ],
+    title: 'Ayodhya Ram Mandir Darshan, Rooms, Dharamshala & Kashi Ayodhya Yatra Complete Guide',
+    description: 'Complete guide to Shri Ram Janmabhoomi Ayodhya Ram Mandir darshan, Hanuman Garhi, Kanak Bhawan, rooms in Ayodhya (Janki Mahal, Manas Bhawan, Birla Bhavan, OYO, Palace hotels), Ramayana Ayodhya Kand & Kashi Ayodhya tours.',
+    canonical: 'https://saisamarthtours.com/blog/ayodhya-ram-mandir-darshan-rooms-dharamshala-kashi-yatra-guide',
+    ogTitle: 'Ayodhya Ram Mandir Darshan, Rooms, Dharamshala & Kashi Yatra Guide',
+    ogDescription: 'Complete Ayodhya Ram Mandir darshan, Saryu Aarti, Kanak Bhawan, rooms & dharamshala guide plus 4N/5D Kashi Ayodhya Prayagraj Gaya pilgrimage.',
+    ogImage: '/kashi-ayodhya-tour-package-from-bangalore-2.webp',
+    ogType: 'article',
+    h1: 'Ayodhya Ram Mandir Darshan, Rooms, Dharamshala & Kashi Ayodhya Yatra Complete Guide'
+  },
+  'kashi-vishwanath-darshan-ganga-aarti-shopping-kashi-ayodhya-yatra-guide': {
+    path: '/blog/kashi-vishwanath-darshan-ganga-aarti-shopping-kashi-ayodhya-yatra-guide',
+    primaryKeyword: 'kashi',
+    secondaryKeywords: [
+      'kashi ayodhya yatra',
+      'kashi shopping',
+      'kashi online',
+      'ayodhya kashi vishwanath',
+      'gaya kashi',
+      'kashi ayodhya tours'
+    ],
+    title: 'Kashi Vishwanath Darshan, Ganga Aarti, Shopping & Kashi Ayodhya Yatra Guide',
+    description: 'Complete Kashi (Varanasi) travel guide: Kashi Vishwanath Corridor darshan, Ganga Aarti boat ride, Kashi shopping, Kashi online passes, Gaya Kashi & Ayodhya Kashi Vishwanath 4N/5D pilgrimage.',
+    canonical: 'https://saisamarthtours.com/blog/kashi-vishwanath-darshan-ganga-aarti-shopping-kashi-ayodhya-yatra-guide',
+    ogTitle: 'Kashi Vishwanath Darshan, Ganga Aarti, Shopping & Kashi Ayodhya Yatra Guide',
+    ogDescription: 'Explore Kashi Vishwanath Corridor, Dashashwamedh Ganga Aarti, Kashi shopping & our 4N/5D Kashi Ayodhya Prayagraj Gaya tour.',
+    ogImage: '/kashi-ayodhya-tour-package-from-bangalore-1.webp',
+    ogType: 'article',
+    h1: 'Kashi Vishwanath Darshan, Ganga Aarti, Shopping & Kashi Ayodhya Yatra Guide'
+  },
+  'prayagraj-triveni-sangam-ayodhya-ramayana-heritage-travel-guide': {
+    path: '/blog/prayagraj-triveni-sangam-ayodhya-ramayana-heritage-travel-guide',
+    primaryKeyword: 'prayagraj',
+    secondaryKeywords: [
+      'allahabad prayagraj',
+      'location of prayagraj',
+      'asthi visarjan in prayagraj',
+      'ayodhya by road',
+      'valmiki ramayana ayodhya kand',
+      'ayodhya 3d wall painting'
+    ],
+    title: 'Prayagraj Triveni Sangam & Ayodhya Ramayana Heritage | Route & Travel Guide',
+    description: 'Complete guide to Prayagraj (Allahabad) location, Triveni Sangam Snan, Asthi Visarjan, Arya Samaj Mandir Prayagraj, and Ayodhya Ramayana heritage (Ayodhya Kand, Ayodhya by road, railway, lighting & Sri Lanka Ramayana trail).',
+    canonical: 'https://saisamarthtours.com/blog/prayagraj-triveni-sangam-ayodhya-ramayana-heritage-travel-guide',
+    ogTitle: 'Prayagraj Triveni Sangam & Ayodhya Ramayana Heritage: Route, Rituals & Travel Guide',
+    ogDescription: 'Discover Prayagraj Triveni Sangam, Asthi Visarjan, and Ayodhya Ramayana heritage with road, rail, and flight planning tips.',
+    ogImage: '/kashi-ayodhya-prayagraj-tour-package-from-bangalore.webp',
+    ogType: 'article',
+    h1: 'Prayagraj Triveni Sangam & Ayodhya Ramayana Heritage: Route, Rituals & Travel Guide'
   }
 };
 

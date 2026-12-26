@@ -11,6 +11,7 @@ import { Package } from '../types';
 import { getWhatsAppUrl } from '../utils/whatsapp';
 import { SEOHead } from '../components/SEOHead';
 import { getSEOForRoute } from '../data/seoConfig';
+import { useBlogViewCounts, formatViewCount } from '../utils/blogViews';
 
 interface BlogPageProps {
   onOpenEnquiry?: (packageTitle?: string) => void;
@@ -19,10 +20,13 @@ interface BlogPageProps {
 export function BlogPage({ onOpenEnquiry }: BlogPageProps) {
   const navigate = useNavigate();
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
+  const [selectedMonth, setSelectedMonth] = useState<string>('All');
+  const [dateSortOrder, setDateSortOrder] = useState<'newest' | 'oldest'>('newest');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [bookmarkedIds, setBookmarkedIds] = useState<string[]>([]);
   const [newsletterEmail, setNewsletterEmail] = useState<string>('');
   const [newsletterSuccess, setNewsletterSuccess] = useState<boolean>(false);
+  const viewCounts = useBlogViewCounts();
 
   // Categories list
   const categories = [
@@ -34,10 +38,42 @@ export function BlogPage({ onOpenEnquiry }: BlogPageProps) {
     'Food & Rituals'
   ];
 
-  // Filter posts based on category and search query
+  // Available Month-Year options derived from blog publication dates
+  const availableMonths = useMemo(() => {
+    const monthMap = new Map<string, number>();
+    for (const post of BLOG_POSTS) {
+      const parsed = Date.parse(post.date);
+      if (!Number.isNaN(parsed)) {
+        const d = new Date(parsed);
+        const label = d.toLocaleString('en-US', { month: 'long', year: 'numeric' });
+        const sortVal = d.getFullYear() * 12 + d.getMonth();
+        if (!monthMap.has(label)) {
+          monthMap.set(label, sortVal);
+        }
+      }
+    }
+    return Array.from(monthMap.entries())
+      .sort((a, b) => b[1] - a[1])
+      .map(([label]) => label);
+  }, []);
+
+  // Filter posts based on category, month/year, search query, and sort by date
   const filteredPosts = useMemo(() => {
-    return BLOG_POSTS.filter(post => {
+    const filtered = BLOG_POSTS.filter(post => {
       const matchesCategory = selectedCategory === 'All' || post.category === selectedCategory;
+
+      let matchesMonth = true;
+      if (selectedMonth !== 'All') {
+        const parsed = Date.parse(post.date);
+        if (!Number.isNaN(parsed)) {
+          const d = new Date(parsed);
+          const label = d.toLocaleString('en-US', { month: 'long', year: 'numeric' });
+          matchesMonth = label === selectedMonth;
+        } else {
+          matchesMonth = false;
+        }
+      }
+
       const q = searchQuery.toLowerCase().trim();
       const matchesSearch = !q || (
         post.title.toLowerCase().includes(q) ||
@@ -46,9 +82,15 @@ export function BlogPage({ onOpenEnquiry }: BlogPageProps) {
         post.author.name.toLowerCase().includes(q) ||
         post.category.toLowerCase().includes(q)
       );
-      return matchesCategory && matchesSearch;
+      return matchesCategory && matchesMonth && matchesSearch;
     });
-  }, [selectedCategory, searchQuery]);
+
+    return [...filtered].sort((a, b) => {
+      const timeA = Date.parse(a.date) || 0;
+      const timeB = Date.parse(b.date) || 0;
+      return dateSortOrder === 'newest' ? timeB - timeA : timeA - timeB;
+    });
+  }, [selectedCategory, selectedMonth, dateSortOrder, searchQuery]);
 
   // Top tour packages to display as cards (Main priority packages)
   const featuredPackages: Package[] = useMemo(() => {
@@ -187,9 +229,38 @@ export function BlogPage({ onOpenEnquiry }: BlogPageProps) {
                 Explore in-depth spiritual guides, itineraries, and vacation insights
               </p>
             </div>
-            <span className="text-xs font-semibold text-gray-500 bg-white px-3 py-1.5 rounded-lg border border-gray-200 shadow-sm self-start sm:self-auto">
-              Showing {filteredPosts.length} of {BLOG_POSTS.length} posts
-            </span>
+            <div className="flex flex-wrap items-center gap-2 self-start sm:self-auto">
+              <div className="flex items-center gap-1.5 bg-white px-2.5 py-1.5 rounded-lg border border-gray-200 shadow-sm">
+                <Calendar className="w-3.5 h-3.5 text-[#114088]" />
+                <select
+                  aria-label="Filter articles by month"
+                  value={selectedMonth}
+                  onChange={(e) => setSelectedMonth(e.target.value)}
+                  className="text-xs font-semibold text-gray-700 bg-transparent focus:outline-none cursor-pointer"
+                >
+                  <option value="All">All Dates</option>
+                  {availableMonths.map((month) => (
+                    <option key={month} value={month}>
+                      {month}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <select
+                aria-label="Sort articles by date"
+                value={dateSortOrder}
+                onChange={(e) => setDateSortOrder(e.target.value as 'newest' | 'oldest')}
+                className="text-xs font-semibold text-gray-700 bg-white px-2.5 py-1.5 rounded-lg border border-gray-200 shadow-sm focus:outline-none cursor-pointer"
+              >
+                <option value="newest">Newest First</option>
+                <option value="oldest">Oldest First</option>
+              </select>
+
+              <span className="text-xs font-semibold text-gray-500 bg-white px-3 py-1.5 rounded-lg border border-gray-200 shadow-sm">
+                Showing {filteredPosts.length} of {BLOG_POSTS.length} posts
+              </span>
+            </div>
           </div>
 
           {filteredPosts.length === 0 ? (
@@ -200,7 +271,7 @@ export function BlogPage({ onOpenEnquiry }: BlogPageProps) {
                 Try searching for different terms like "Shirdi", "Kashi", "Singapore", or reset your category filter.
               </p>
               <button
-                onClick={() => { setSelectedCategory('All'); setSearchQuery(''); }}
+                onClick={() => { setSelectedCategory('All'); setSelectedMonth('All'); setDateSortOrder('newest'); setSearchQuery(''); }}
                 className="bg-[#114088] text-white text-xs font-bold px-5 py-2.5 rounded-xl hover:bg-[#0B1E3F] transition-colors"
               >
                 Reset All Filters
@@ -249,12 +320,18 @@ export function BlogPage({ onOpenEnquiry }: BlogPageProps) {
                         <Bookmark className={`w-3.5 h-3.5 ${isBookmarked ? 'fill-current' : ''}`} />
                       </button>
 
-                      <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between text-white text-xs font-medium">
-                        <span className="flex items-center gap-1 bg-black/50 backdrop-blur-sm px-2.5 py-1 rounded-md">
-                          <Clock className="w-3 h-3 text-[#F59E0B]" />
-                          {post.readTime}
-                        </span>
-                        <span className="bg-black/50 backdrop-blur-sm px-2.5 py-1 rounded-md">
+                      <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between gap-2 text-white text-xs font-medium">
+                        <div className="flex items-center gap-1.5 flex-wrap">
+                          <span className="flex items-center gap-1 bg-black/50 backdrop-blur-sm px-2.5 py-1 rounded-md">
+                            <Clock className="w-3 h-3 text-[#F59E0B]" />
+                            {post.readTime}
+                          </span>
+                          <span className="flex items-center gap-1 bg-black/50 backdrop-blur-sm px-2.5 py-1 rounded-md" aria-label="Blog views">
+                            <Eye className="w-3 h-3 text-amber-300" />
+                            {formatViewCount(viewCounts[post.id])}
+                          </span>
+                        </div>
+                        <span className="bg-black/50 backdrop-blur-sm px-2.5 py-1 rounded-md shrink-0">
                           {post.date}
                         </span>
                       </div>

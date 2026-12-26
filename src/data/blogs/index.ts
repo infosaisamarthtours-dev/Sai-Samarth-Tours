@@ -1,4 +1,8 @@
 import { BlogPost } from './types';
+import { kashiVishwanathDarshanGangaAartiShoppingGuidePost } from './kashi-vishwanath-darshan-ganga-aarti-shopping-kashi-ayodhya-yatra-guide';
+import { prayagrajTriveniSangamAyodhyaRamayanaGuidePost } from './prayagraj-triveni-sangam-ayodhya-ramayana-heritage-travel-guide';
+import { gayaPindDaanShradhPrayagrajAsthiVisarjanGuidePost } from './gaya-pind-daan-shradh-prayagraj-asthi-visarjan-kashi-yatra-guide';
+import { ayodhyaRamMandirDarshanRoomsDharamshalaGuidePost } from './ayodhya-ram-mandir-darshan-rooms-dharamshala-kashi-yatra-guide';
 import { indoreUjjainOmkareshwarBangaloreTaxiBusTrainGuidePost } from './indore-ujjain-omkareshwar-tour-package-bangalore-taxi-bus-train-guide';
 import { babaBaidyanathDhamTourPackage29000GuidePost } from './baba-baidyanath-dham-tour-package-from-bangalore-29000-guide';
 import { bestTimeToVisitUjjainOmkareshwarWeatherShravanGuidePost } from './best-time-to-visit-ujjain-omkareshwar-weather-shravan-mahashivratri-guide';
@@ -45,6 +49,10 @@ import { jagannathPuriAccommodationStayGuidePost } from './jagannath-puri-accomm
 import { puriJagannathMandirDarshanTimingsKonarkTourGuidePost } from './puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide';
 
 export * from './types';
+export { kashiVishwanathDarshanGangaAartiShoppingGuidePost } from './kashi-vishwanath-darshan-ganga-aarti-shopping-kashi-ayodhya-yatra-guide';
+export { prayagrajTriveniSangamAyodhyaRamayanaGuidePost } from './prayagraj-triveni-sangam-ayodhya-ramayana-heritage-travel-guide';
+export { gayaPindDaanShradhPrayagrajAsthiVisarjanGuidePost } from './gaya-pind-daan-shradh-prayagraj-asthi-visarjan-kashi-yatra-guide';
+export { ayodhyaRamMandirDarshanRoomsDharamshalaGuidePost } from './ayodhya-ram-mandir-darshan-rooms-dharamshala-kashi-yatra-guide';
 export { indoreUjjainOmkareshwarBangaloreTaxiBusTrainGuidePost } from './indore-ujjain-omkareshwar-tour-package-bangalore-taxi-bus-train-guide';
 export { babaBaidyanathDhamTourPackage29000GuidePost } from './baba-baidyanath-dham-tour-package-from-bangalore-29000-guide';
 export { bestTimeToVisitUjjainOmkareshwarWeatherShravanGuidePost } from './best-time-to-visit-ujjain-omkareshwar-weather-shravan-mahashivratri-guide';
@@ -91,6 +99,10 @@ export { kashmirParadiseSeasonsGuidePost } from './kashmir-paradise-seasons-guid
 export { templePrasadamRitualsGuidePost } from './temple-prasadam-rituals-guide';
 
 export const BLOG_POSTS: BlogPost[] = [
+  kashiVishwanathDarshanGangaAartiShoppingGuidePost,
+  prayagrajTriveniSangamAyodhyaRamayanaGuidePost,
+  gayaPindDaanShradhPrayagrajAsthiVisarjanGuidePost,
+  ayodhyaRamMandirDarshanRoomsDharamshalaGuidePost,
   indoreUjjainOmkareshwarBangaloreTaxiBusTrainGuidePost,
   babaBaidyanathDhamTourPackage29000GuidePost,
   bestTimeToVisitUjjainOmkareshwarWeatherShravanGuidePost,

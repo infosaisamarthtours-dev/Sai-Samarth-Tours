@@ -1,20 +1,23 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Calendar, Clock, ArrowRight, Bookmark, Sparkles, CheckCircle2, User } from 'lucide-react';
+import { Calendar, Clock, ArrowRight, Bookmark, Sparkles, CheckCircle2, User, Eye } from 'lucide-react';
 import { BlogPost } from '../data/blogs/types';
+import { formatViewCount } from '../utils/blogViews';
 
 interface BlogCardProps {
   post: BlogPost;
   isBookmarked?: boolean;
   onToggleBookmark?: (id: string, e: React.MouseEvent) => void;
   featured?: boolean;
+  viewCount?: number;
 }
 
 export const BlogCard: React.FC<BlogCardProps> = ({
   post,
   isBookmarked = false,
   onToggleBookmark,
-  featured = false
+  featured = false,
+  viewCount = 0
 }) => {
   const categoryColors: Record<string, { bg: string; text: string; border: string }> = {
     'Pilgrimage Guide': { bg: 'bg-amber-50', text: 'text-[#EA580C]', border: 'border-amber-200' },
@@ -70,12 +73,18 @@ export const BlogCard: React.FC<BlogCardProps> = ({
             </button>
           )}
 
-          <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-white text-xs font-semibold">
-            <span className="flex items-center gap-1.5 bg-black/50 backdrop-blur-sm px-3 py-1 rounded-full border border-white/10">
-              <Clock className="w-3.5 h-3.5 text-[#F59E0B]" />
-              {post.readTime}
-            </span>
-            <span className="flex items-center gap-1.5 bg-black/50 backdrop-blur-sm px-3 py-1 rounded-full border border-white/10">
+          <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-2 text-white text-xs font-semibold">
+            <div className="flex items-center gap-1.5 flex-wrap">
+              <span className="flex items-center gap-1.5 bg-black/50 backdrop-blur-sm px-3 py-1 rounded-full border border-white/10">
+                <Clock className="w-3.5 h-3.5 text-[#F59E0B]" />
+                {post.readTime}
+              </span>
+              <span className="flex items-center gap-1.5 bg-black/50 backdrop-blur-sm px-3 py-1 rounded-full border border-white/10" aria-label="Blog views">
+                <Eye className="w-3.5 h-3.5 text-amber-300" />
+                {formatViewCount(viewCount)}
+              </span>
+            </div>
+            <span className="flex items-center gap-1.5 bg-black/50 backdrop-blur-sm px-3 py-1 rounded-full border border-white/10 shrink-0">
               <Calendar className="w-3.5 h-3.5 text-blue-300" />
               {post.date}
             </span>
@@ -182,12 +191,18 @@ export const BlogCard: React.FC<BlogCardProps> = ({
           </button>
         )}
 
-        <div className="absolute bottom-2.5 left-3.5 right-3.5 flex items-center justify-between text-white text-[11px] font-semibold">
-          <span className="flex items-center gap-1 bg-black/50 backdrop-blur-sm px-2.5 py-0.5 rounded-full border border-white/10">
-            <Clock className="w-3 h-3 text-[#F59E0B]" />
-            {post.readTime}
-          </span>
-          <span className="bg-black/50 backdrop-blur-sm px-2.5 py-0.5 rounded-full border border-white/10">
+        <div className="absolute bottom-2.5 left-3.5 right-3.5 flex items-center justify-between gap-2 text-white text-[11px] font-semibold">
+          <div className="flex items-center gap-1.5 flex-wrap">
+            <span className="flex items-center gap-1 bg-black/50 backdrop-blur-sm px-2.5 py-0.5 rounded-full border border-white/10">
+              <Clock className="w-3 h-3 text-[#F59E0B]" />
+              {post.readTime}
+            </span>
+            <span className="flex items-center gap-1 bg-black/50 backdrop-blur-sm px-2.5 py-0.5 rounded-full border border-white/10" aria-label="Blog views">
+              <Eye className="w-3 h-3 text-amber-300" />
+              {formatViewCount(viewCount)}
+            </span>
+          </div>
+          <span className="bg-black/50 backdrop-blur-sm px-2.5 py-0.5 rounded-full border border-white/10 shrink-0">
             {post.date}
           </span>
         </div>
