@@ -79,7 +79,7 @@ export const kashiVishwanathDarshanGangaAartiShoppingGuidePost: BlogPost = {
         ['Ayodhya, Prayagraj & Gaya Link', '4N / 5D Circuit', 'Ram Mandir Ayodhya, Triveni Sangam Prayagraj, Vishnupad Gaya', 'Yes (All-inclusive Flight Package)']
       ]
     },
-    conclusion: 'Whether it is your first **Kashi** darshan or a lifelong dream to complete the **Ayodhya Kashi Vishwanath** and **Gaya Kashi** circuit, travelling with an experienced tour manager turns complex logistics into pure devotion. Book your **4N/5D Kashi • Ayodhya • Prayagraj • Gaya** seat at the **₹43,000/- Early Bird Offer** for the **Feb 12** departure with [Sai Samarth Tours](/package/kashi-ayodhya-prayagraj-tour-package-from-bangalore).',
+    conclusion: 'Whether it is your first **Kashi** darshan or a lifelong dream to complete the **Ayodhya Kashi Vishwanath** and **Gaya Kashi** circuit, travelling with an experienced tour manager turns complex logistics into pure devotion. Explore our [Ayodhya Ram Mandir & Rooms Guide](/blog/ayodhya-ram-mandir-darshan-rooms-dharamshala-kashi-yatra-guide), [Gaya Pind Daan & Shradh Guide](/blog/gaya-pind-daan-shradh-prayagraj-asthi-visarjan-kashi-yatra-guide), and [Prayagraj & Ayodhya Ramayana Guide](/blog/prayagraj-triveni-sangam-ayodhya-ramayana-heritage-travel-guide), or book your **4N/5D Kashi • Ayodhya • Prayagraj • Gaya** seat at the **₹43,000/- Early Bird Offer** for the **Feb 12** departure with [Sai Samarth Tours](/package/kashi-ayodhya-prayagraj-tour-package-from-bangalore).',
     keyTakeaways: [
       'Book Kashi online darshan slots early or travel with a guided group for smooth Kashi Vishwanath Corridor entry.',
       'Experience both sunrise Ganga ghats and sunset Dashashwamedh Ganga Aarti from a private boat.',

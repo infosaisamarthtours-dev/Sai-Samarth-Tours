@@ -80,6 +80,7 @@ Allow: /
 
 # Disallow sensitive, internal or temporary system directories
 User-agent: *
+Disallow: /api/
 Disallow: /tmp/
 Disallow: /admin/
 Disallow: /private/

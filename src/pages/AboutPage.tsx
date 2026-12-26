@@ -380,7 +380,7 @@ export function AboutPage() {
                 <span>View Office on Maps</span>
               </a>
               <a 
-                href="https://search.google.com/local/reviews?placeid=ChIJ"
+                href="https://share.google/cC7nj14Q1CJ4Lvwl1"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-white hover:bg-gray-50 text-[#114088] border border-gray-300 px-5 py-2.5 rounded-full font-bold text-xs uppercase tracking-wider shadow-sm transition-all flex items-center gap-2"

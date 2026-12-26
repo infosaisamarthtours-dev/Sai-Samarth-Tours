@@ -27,31 +27,74 @@ export function PromoAndReviews() {
 
   const testimonials = [
     {
-      name: "Priya Sharma",
-      location: "Bangalore",
-      packageTag: "Direct Shirdi Flight Yatra",
-      avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150&h=150",
-      text: "Amazing experience! The Shirdi flight package was perfectly organized from Bangalore. VIP Darshan at Sai Baba Samadhi Mandir was fast, and the tour manager took great care of my senior citizen parents.",
+      name: "Haniya Kk",
+      location: "Google Review • 1 Review • 4 Photos",
+      packageTag: "Mumbai & Shirdi Tour",
+      avatar: "https://ui-avatars.com/api/?name=Haniya+Kk&background=114088&color=F59E0B&bold=true",
+      text: "An unforgettable journey – a lifetime of beautiful memories! From the beginning to the end, everything was simply outstanding: arrangements, hospitality, hotel accommodation, transportation, and overall management. Every meal was delicious, and our tour guide was so friendly, caring, knowledgeable, and professional. If anyone is planning a Mumbai–Shirdi trip, I would wholeheartedly recommend Sai Samarth Tours!",
       rating: 5,
-      date: "Verified Yatra • Feb 2026"
+      date: "Verified Google Review",
+      reviewUrl: "https://www.google.com/maps/contrib/106131693364929491783/reviews?hl=en-GB"
     },
     {
-      name: "Rajesh Kumar",
-      location: "Bangalore",
-      packageTag: "Kashi, Ayodhya & Prayagraj Sangam",
-      avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=150&h=150",
-      text: "Excellent service and great support throughout our trip to Kashi & Ayodhya. Accommodations were top-class, flights were perfectly timed, and meals were 100% pure vegetarian. Will definitely book again!",
+      name: "Yashaswini Yashu",
+      location: "Google Review • 1 Review",
+      packageTag: "All-Inclusive Yatra",
+      avatar: "https://ui-avatars.com/api/?name=Yashaswini+Yashu&background=0B1E3F&color=F59E0B&bold=true",
+      text: "Smooth planning from start to finish — great hotels, delicious food, on-time pickups, and zero stress. Would definitely book again. Thank you so much for organizing such a wonderful trip.",
       rating: 5,
-      date: "Verified Yatra • Jan 2026"
+      date: "Verified Google Review",
+      reviewUrl: "https://www.google.com/maps/contrib/113696188720915365734/reviews?hl=en-GB"
     },
     {
-      name: "Amit Patel",
-      location: "Ahmedabad",
-      packageTag: "Shirdi with 3 Jyothirlinga Tour",
-      avatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=150&h=150",
-      text: "Visiting Bhimashankar, Trimbakeshwar and Grishneshwar in 3 days was a dream come true. Seamless AC coach transfers and zero hassle at temple gates. Thank you Sai Samarth for making it so special!",
+      name: "Vishwa Moni",
+      location: "Google Review • 3 Reviews • 3 Photos",
+      packageTag: "Kamakhya Package",
+      avatar: "https://ui-avatars.com/api/?name=Vishwa+Moni&background=114088&color=F59E0B&bold=true",
+      text: "I recently traveled Kamakhya package — it was very well organised and Sparsha darshan was amazing. Our family enjoyed the trip, everyone was well treated and taken care of. Food was very tasty and healthy. Highly recommend Sai Samarth Tours, super service given by Swathi!",
       rating: 5,
-      date: "Verified Yatra • Feb 2026"
+      date: "Verified Google Review",
+      reviewUrl: "https://www.google.com/maps/contrib/114475340435287058091/reviews?hl=en-GB"
+    },
+    {
+      name: "Manjunath M",
+      location: "Local Guide • 56 Reviews • 364 Photos",
+      packageTag: "Verified Pilgrim Tour",
+      avatar: "https://ui-avatars.com/api/?name=Manjunath+M&background=0B1E3F&color=F59E0B&bold=true",
+      text: "Had an absolutely amazing experience with Sai Samarth Tours! From start to finish, everything was perfectly organised and well planned. The best part was the importance they gave to passenger safety, proper arrangements, and quality food throughout the trip. Highly recommended to everyone looking for a safe, well-organised, and memorable travel experience.",
+      rating: 5,
+      date: "Verified Google Review",
+      reviewUrl: "https://www.google.com/maps/contrib/102915173986218727677/reviews?hl=en-GB"
+    },
+    {
+      name: "Swathi Reddy Swathi",
+      location: "Google Review • 5 Reviews",
+      packageTag: "Kamakhya Devi Darshan",
+      avatar: "https://ui-avatars.com/api/?name=Swathi+Reddy&background=114088&color=F59E0B&bold=true",
+      text: "Kamakhya Devi darshan trip was organised very well. My dream to visit this place was successfully completed through Sai Samarth Tours. Naveen's coordination was very responsive. Thank you team.",
+      rating: 5,
+      date: "Verified Google Review",
+      reviewUrl: "https://www.google.com/maps/contrib/116650648381477577171/reviews?hl=en-GB"
+    },
+    {
+      name: "Niveditha S",
+      location: "Google Review • 9 Reviews • 8 Photos",
+      packageTag: "Shirdi with 2 Jyotirlinga",
+      avatar: "https://ui-avatars.com/api/?name=Niveditha+S&background=0B1E3F&color=F59E0B&bold=true",
+      text: "Very well organised tour package of Shirdi with 2 Jyotirlinga. The arrangements were top notch, the food for all 3 times was so good, and the stay hygiene was great. Our tour manager Naveen was so interactive, responsive, and well organised. Thank you Sai Samarth Tours, looking forward to travel more trips!",
+      rating: 5,
+      date: "Verified Google Review",
+      reviewUrl: "https://www.google.com/maps/contrib/100619457334979347228/reviews?hl=en-GB"
+    },
+    {
+      name: "Nagendra Kumar",
+      location: "Google Review • 9 Reviews • 3 Photos",
+      packageTag: "Pilgrimage Tour",
+      avatar: "https://ui-avatars.com/api/?name=Nagendra+Kumar&background=114088&color=F59E0B&bold=true",
+      text: "Very good experience. Enjoyed a lot.",
+      rating: 5,
+      date: "Verified Google Review",
+      reviewUrl: "https://share.google/cC7nj14Q1CJ4Lvwl1"
     }
   ];
 
@@ -219,8 +262,19 @@ export function PromoAndReviews() {
                     />
                     <div>
                       <h4 className="font-bold text-[#114088] text-xs sm:text-sm flex items-center gap-1">
-                        {test.name}
-                        <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500 fill-emerald-100" />
+                        {test.reviewUrl ? (
+                          <a
+                            href={test.reviewUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="hover:underline"
+                          >
+                            {test.name}
+                          </a>
+                        ) : (
+                          test.name
+                        )}
+                        <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500 fill-emerald-100 shrink-0" />
                       </h4>
                       <p className="text-[10px] text-gray-400 font-medium">
                         {test.location}
@@ -258,7 +312,7 @@ export function PromoAndReviews() {
 
             <div className="flex items-center gap-3 shrink-0">
               <a
-                href="https://maps.google.com/?q=Sai+Samarth+Tours+Yelahanka+New+Town+Bangalore"
+                href="https://share.google/cC7nj14Q1CJ4Lvwl1"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-[#114088] hover:bg-[#0B1E3F] text-white px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all shadow-md"
