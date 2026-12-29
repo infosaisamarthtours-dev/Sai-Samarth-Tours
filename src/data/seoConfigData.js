@@ -2134,7 +2134,7 @@ export const BLOG_PAGES_SEO = {
     description: 'Complete guide to Indore to Ujjain taxi fare, Indore Airport to Ujjain Mahakaleshwar Temple distance, prepaid taxi, Ola cab fare, one-way cab, private car booking & Indore–Ujjain–Omkareshwar circuit.',
     canonical: 'https://saisamarthtours.com/blog/indore-airport-to-ujjain-taxi-fare-cab-booking-distance-guide',
     ogTitle: 'Indore Airport to Ujjain Taxi Fare, Cab Booking & Distance Guide',
-    ogDescription: 'Exact Indore Airport to Ujjain Mahakaleshwar distance, prepaid taxi charges, Ola cab fare, and our ₹31,999/- 2N/3D Indore–Ujjain flight package.',
+    ogDescription: 'Exact Indore Airport to Ujjain Mahakaleshwar distance, prepaid taxi charges, Ola cab fare, and our ₹32,999/- 2N/3D Indore–Ujjain flight package.',
     ogImage: '/indore-ujjain-omkareshwar-highway-tour-blog.webp',
     ogType: 'article',
     h1: 'Indore Airport to Ujjain Taxi Fare, Cab Booking, Distance & Omkareshwar Route Guide'
@@ -2154,7 +2154,7 @@ export const BLOG_PAGES_SEO = {
     description: 'Complete guide to buses from Indore to Ujjain & Ujjain to Indore: AICTSL, Skybus timing, Chartered bus, Royal Travels timetable, Baneshwari Travels, Sutra Seva, Redbus, local trains & ticket price.',
     canonical: 'https://saisamarthtours.com/blog/indore-to-ujjain-bus-aictsl-skybus-chartered-local-train-timetable-guide',
     ogTitle: 'Indore to Ujjain Bus (AICTSL, Skybus, Chartered) & Local Trains Guide',
-    ogDescription: 'Compare AICTSL, Skybus, Chartered, Royal Travels, Baneshwari, Sutra Seva, Redbus & Indore to Ujjain local trains plus our ₹31,999/- 2N/3D flight package.',
+    ogDescription: 'Compare AICTSL, Skybus, Chartered, Royal Travels, Baneshwari, Sutra Seva, Redbus & Indore to Ujjain local trains plus our ₹32,999/- 2N/3D flight package.',
     ogImage: '/indore-ujjain-omkareshwar-tour-package-from-bangalore-1.webp',
     ogType: 'article',
     h1: 'Indore to Ujjain Bus (AICTSL, Skybus, Chartered, Royal, Baneshwari) & Local Trains Guide'

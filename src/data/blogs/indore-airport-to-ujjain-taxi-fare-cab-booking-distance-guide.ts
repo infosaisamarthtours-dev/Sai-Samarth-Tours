@@ -6,9 +6,9 @@ export const indoreAirportToUjjainTaxiFareCabGuidePost: BlogPost = {
   slug: 'indore-airport-to-ujjain-taxi-fare-cab-booking-distance-guide',
   seoTitle: 'Indore Airport to Ujjain Taxi Fare, Cab Booking & Distance to Mahakaleshwar',
   seoDescription: 'Complete guide to Indore to Ujjain taxi fare, Indore Airport to Ujjain Mahakaleshwar Temple distance, prepaid taxi, Ola cab fare, one-way cab, private car booking & Indore–Ujjain–Omkareshwar circuit.',
-  excerpt: 'Compare Indore to Ujjain taxi fare, Indore Airport prepaid taxi charges, Ola cab fare, private car booking, and exact distance to Mahakaleshwar Temple—plus our 2N/3D Indore–Ujjain–Omkareshwar flight package from ₹31,999/-.',
+  excerpt: 'Compare Indore to Ujjain taxi fare, Indore Airport prepaid taxi charges, Ola cab fare, private car booking, and exact distance to Mahakaleshwar Temple—plus our 2N/3D Indore–Ujjain–Omkareshwar flight package from ₹32,999/-.',
   content: {
-    intro: 'Planning a trip between **Indore and Ujjain** (**Indore se Ujjain** / **Ujjain se Indore**) starts with choosing the right **Indore to Ujjain taxi** or **Indore to Ujjain cab**—especially if you are landing at Devi Ahilyabai Holkar Airport (**Indore Airport to Ujjain**). Knowing the exact **Indore to Ujjain distance**, **Indore Airport to Ujjain Mahakaleshwar Temple distance**, **Indore Airport to Ujjain prepaid taxi fare**, and **Ola fare from Indore to Ujjain** helps families and senior citizens avoid surge pricing at the terminal. For devotees travelling from Bangalore who want flights, AC transport, hotels, meals, and guided darshan bundled together, explore [Sai Samarth Tours’ Indore Ujjain Omkareshwar Tour Package](/package/indore-ujjain-omkareshwar-tour-package-from-bangalore) starting at **₹31,999/- per person (2N/3D)**.',
+    intro: 'Planning a trip between **Indore and Ujjain** (**Indore se Ujjain** / **Ujjain se Indore**) starts with choosing the right **Indore to Ujjain taxi** or **Indore to Ujjain cab**—especially if you are landing at Devi Ahilyabai Holkar Airport (**Indore Airport to Ujjain**). Knowing the exact **Indore to Ujjain distance**, **Indore Airport to Ujjain Mahakaleshwar Temple distance**, **Indore Airport to Ujjain prepaid taxi fare**, and **Ola fare from Indore to Ujjain** helps families and senior citizens avoid surge pricing at the terminal. For devotees travelling from Bangalore who want flights, AC transport, hotels, meals, and guided darshan bundled together, explore [Sai Samarth Tours’ Indore Ujjain Omkareshwar Tour Package](/package/indore-ujjain-omkareshwar-tour-package-from-bangalore) starting at **₹32,999/- per person (2N/3D)**.',
     sections: [
       {
         heading: '1. Indore Airport to Ujjain Mahakaleshwar Temple Distance & Road Route',
@@ -59,9 +59,9 @@ export const indoreAirportToUjjainTaxiFareCabGuidePost: BlogPost = {
         ]
       },
       {
-        heading: '5. All-Inclusive 2N/3D Indore • Ujjain Package from Bangalore (₹31,999/-)',
+        heading: '5. All-Inclusive 2N/3D Indore • Ujjain Package from Bangalore (₹32,999/-)',
         subheading: 'Flights, 3-Star Hotel, Pure Veg Meals, AC Transport & Tour Manager',
-        body: 'Instead of piecing together **taxi from Indore Airport to Ujjain**, **taxi for Indore to Ujjain** sightseeing, hotel rooms, and darshan queues separately, Sai Samarth Tours offers a complete **2 Night / 3 Days Indore • Ujjain Package** at **₹31,999/- per person** (covering Mahakaleshwar and Omkareshwar Jyotirlinga darshan, Bangalore–Indore flights, hotel stay, meals, AC transport, and Tour Manager assistance).',
+        body: 'Instead of piecing together **taxi from Indore Airport to Ujjain**, **taxi for Indore to Ujjain** sightseeing, hotel rooms, and darshan queues separately, Sai Samarth Tours offers a complete **2 Night / 3 Days Indore • Ujjain Package** at **₹32,999/- per person** (covering Mahakaleshwar and Omkareshwar Jyotirlinga darshan, Bangalore–Indore flights, hotel stay, meals, AC transport, and Tour Manager assistance).',
         image: '/mahakal-lok-corridor-ujjain-night.webp',
         imageCaption: 'Illuminated Mahakal Lok Corridor in Ujjain — included in Sai Samarth Tours’ 2N/3D Indore Ujjain Package',
         bulletPoints: [
@@ -80,16 +80,16 @@ export const indoreAirportToUjjainTaxiFareCabGuidePost: BlogPost = {
         ['Indore to Ujjain SUV / Innova Crysta', '~55–60 km (1h 20m)', '₹2,000 – ₹2,800 (One-way)', 'Families & senior citizen groups'],
         ['Ola Cab Indore to Ujjain (Outstation)', '~55–60 km (1h 25m)', '₹1,300 – ₹1,900 + tolls', 'Daytime app-based rides'],
         ['Same-Day Return Ujjain to Indore Cab', '~115 km round-trip', '₹2,200 – ₹3,800 (with wait)', 'Single-day Mahakal darshan'],
-        ['Sai Samarth 2N/3D Flight + AC Tour Package', 'BLR ➔ IDR ➔ Ujjain ➔ Omkareshwar', '₹31,999/- per person (All-inclusive)', 'Hassle-free guided Jyotirlinga yatra']
+        ['Sai Samarth 2N/3D Flight + AC Tour Package', 'BLR ➔ IDR ➔ Ujjain ➔ Omkareshwar', '₹32,999/- per person (All-inclusive)', 'Hassle-free guided Jyotirlinga yatra']
       ]
     },
-    conclusion: 'Whether you book an **Indore Airport to Ujjain taxi**, compare **Ola cab Indore to Ujjain** rates, or hire a private car for the **Indore to Ujjain to Omkareshwar** loop, knowing exact distances and fares keeps your yatra smooth. For a completely stress-free pilgrimage from Bangalore with flights, hotel, meals, and Tour Manager included at **₹31,999/- per person**, book [Sai Samarth Tours’ Indore Ujjain Package](/package/indore-ujjain-omkareshwar-tour-package-from-bangalore) or call **+91 91877 11649**.',
+    conclusion: 'Whether you book an **Indore Airport to Ujjain taxi**, compare **Ola cab Indore to Ujjain** rates, or hire a private car for the **Indore to Ujjain to Omkareshwar** loop, knowing exact distances and fares keeps your yatra smooth. For a completely stress-free pilgrimage from Bangalore with flights, hotel, meals, and Tour Manager included at **₹32,999/- per person**, book [Sai Samarth Tours’ Indore Ujjain Package](/package/indore-ujjain-omkareshwar-tour-package-from-bangalore) or call **+91 91877 11649**.',
     keyTakeaways: [
       'Indore Airport to Ujjain Mahakaleshwar Temple distance is ~56–60 km (about 75–100 minutes by cab).',
       'One-way Indore to Ujjain taxi fare ranges from ₹1,100–₹1,800 for sedans and ₹2,000–₹2,800 for SUVs.',
       'Pre-booked private cabs are more reliable than app cabs for early-morning Bhasma Aarti or late-night returns.',
       'The triangular loop (Indore ➔ Ujjain ➔ Omkareshwar ➔ Indore Airport) saves driving time on 2-Jyotirlinga trips.',
-      'Sai Samarth Tours offers an all-inclusive 2N/3D Indore–Ujjain flight package from Bangalore at ₹31,999/- per person.'
+      'Sai Samarth Tours offers an all-inclusive 2N/3D Indore–Ujjain flight package from Bangalore at ₹32,999/- per person.'
     ],
     faqs: [
       {
@@ -105,7 +105,7 @@ export const indoreAirportToUjjainTaxiFareCabGuidePost: BlogPost = {
         answer: 'Ola Outstation cabs are available during daytime hours (approx. ₹1,300–₹1,900 plus tolls), though availability can be limited late at night or during peak festival days—making pre-booked private cabs safer for flight departures.'
       },
       {
-        question: 'What is included in Sai Samarth Tours’ ₹31,999/- Indore Ujjain Package?',
+        question: 'What is included in Sai Samarth Tours’ ₹32,999/- Indore Ujjain Package?',
         answer: 'Our 2 Night / 3 Days package from Bangalore includes return flights to Indore, AC transport, 3-star hotel stay, pure vegetarian meals, guided Mahakaleshwar & Omkareshwar Jyotirlinga darshan, and Tour Manager support.'
       }
     ]

@@ -6,9 +6,9 @@ export const indoreToUjjainBusAictslSkybusTrainGuidePost: BlogPost = {
   slug: 'indore-to-ujjain-bus-aictsl-skybus-chartered-local-train-timetable-guide',
   seoTitle: 'Indore to Ujjain Bus (AICTSL, Skybus, Chartered, Royal) & Local Trains Timetable',
   seoDescription: 'Complete guide to buses from Indore to Ujjain & Ujjain to Indore: AICTSL, Skybus timing, Chartered bus, Royal Travels timetable, Baneshwari Travels, Sutra Seva, Redbus, local trains & ticket price.',
-  excerpt: 'Compare all Indore to Ujjain travel options: AICTSL, Skybus timetable, Chartered, Royal Travels, Baneshwari Travels, Sutra Seva, Redbus, and Indore to Ujjain local trains—plus our ₹31,999/- 2N/3D Indore–Ujjain flight package.',
+  excerpt: 'Compare all Indore to Ujjain travel options: AICTSL, Skybus timetable, Chartered, Royal Travels, Baneshwari Travels, Sutra Seva, Redbus, and Indore to Ujjain local trains—plus our ₹32,999/- 2N/3D Indore–Ujjain flight package.',
   content: {
-    intro: 'Every day, thousands of pilgrims travel between **Indore and Ujjain** (**Indore se Ujjain** / **Ujjain se Indore**) to seek Lord Shiva’s blessings at Mahakaleshwar Jyotirlinga. Beyond private cabs, there are frequent **Indore to Ujjain travel options** including **AICTSL Indore to Ujjain**, **Skybus Indore to Ujjain**, **Chartered Indore to Ujjain**, **Royal Travels Indore to Ujjain**, **Baneshwari Travels Indore to Ujjain**, **Sutra Seva Indore to Ujjain**, and **Indore to Ujjain local trains**. Knowing exact boarding points, **Indore to Ujjain ticket price**, and **Skybus Ujjain to Indore timetable** helps you pick the best ride—or skip local transit entirely with [Sai Samarth Tours’ 2N/3D Indore • Ujjain Package](/package/indore-ujjain-omkareshwar-tour-package-from-bangalore) at **₹31,999/- per person**.',
+    intro: 'Every day, thousands of pilgrims travel between **Indore and Ujjain** (**Indore se Ujjain** / **Ujjain se Indore**) to seek Lord Shiva’s blessings at Mahakaleshwar Jyotirlinga. Beyond private cabs, there are frequent **Indore to Ujjain travel options** including **AICTSL Indore to Ujjain**, **Skybus Indore to Ujjain**, **Chartered Indore to Ujjain**, **Royal Travels Indore to Ujjain**, **Baneshwari Travels Indore to Ujjain**, **Sutra Seva Indore to Ujjain**, and **Indore to Ujjain local trains**. Knowing exact boarding points, **Indore to Ujjain ticket price**, and **Skybus Ujjain to Indore timetable** helps you pick the best ride—or skip local transit entirely with [Sai Samarth Tours’ 2N/3D Indore • Ujjain Package](/package/indore-ujjain-omkareshwar-tour-package-from-bangalore) at **₹32,999/- per person**.',
     sections: [
       {
         heading: '1. AICTSL, Chartered & Sutra Seva Buses from Indore to Ujjain',
@@ -55,17 +55,17 @@ export const indoreToUjjainBusAictslSkybusTrainGuidePost: BlogPost = {
         bulletPoints: [
           '**Best for Solo Budget Travellers:** **Indore to Ujjain local trains** (₹20–₹45) or **AICTSL / Sutra Seva / Skybus** (₹70–₹200).',
           '**Best for Airport Arrivals:** Pre-booked **Indore Airport to Ujjain cab** or all-inclusive package transfer (no need to carry luggage into city bus stands).',
-          '**Best for Families & Senior Citizens from Bangalore:** **Sai Samarth Tours’ 2 Night / 3 Days Indore • Ujjain Package** at **₹31,999/- per person**—covering Bangalore ➔ Indore flights, AC transport, 3-star hotel stay, all meals, Mahakaleshwar & Omkareshwar Jyotirlinga darshan, and dedicated Tour Manager.'
+          '**Best for Families & Senior Citizens from Bangalore:** **Sai Samarth Tours’ 2 Night / 3 Days Indore • Ujjain Package** at **₹32,999/- per person**—covering Bangalore ➔ Indore flights, AC transport, 3-star hotel stay, all meals, Mahakaleshwar & Omkareshwar Jyotirlinga darshan, and dedicated Tour Manager.'
         ]
       },
       {
-        heading: '5. Book Your 2N/3D Indore • Ujjain Jyotirlinga Package (₹31,999/-)',
+        heading: '5. Book Your 2N/3D Indore • Ujjain Jyotirlinga Package (₹32,999/-)',
         subheading: 'Bangalore to Indore Flight | Mahakaleshwar & Omkareshwar | Tour Manager Included',
         body: 'Skip the hassle of checking **Skybus Ujjain to Indore timetable**, local train delays, or hotel bookings. Sai Samarth Tours’ curated **Indore Ujjain Omkareshwar** package gives devotees from Bangalore a seamless 2N/3D spiritual yatra with confirmed flights, AC sightseeing transport, hygienic hotel stays, and guided Jyotirlinga darshan.',
         image: '/indore-ujjain-omkareshwar-tour-package-from-bangalore-3.webp',
         imageCaption: 'Complete 2-Jyotirlinga yatra covering Ujjain Mahakaleshwar & Omkareshwar with Sai Samarth Tours',
         bulletPoints: [
-          '**Package Highlight:** **2 Night / 3 Days Indore • Ujjain Package** starting at **₹31,999/- per person** (limited slots available).',
+          '**Package Highlight:** **2 Night / 3 Days Indore • Ujjain Package** starting at **₹32,999/- per person** (limited slots available).',
           '**Sacred Shrines Covered:** Shri Mahakaleshwar Jyotirlinga, Mahakal Lok Corridor, Harsiddhi Shaktipeeth, Kaal Bhairav (Ujjain) + Shri Omkareshwar & Mamleshwar Jyotirlingas.',
           '**Call / WhatsApp Now:** **+91 91877 11649** or explore [Indore Ujjain Omkareshwar Tour Package](/package/indore-ujjain-omkareshwar-tour-package-from-bangalore).'
         ]
@@ -79,16 +79,16 @@ export const indoreToUjjainBusAictslSkybusTrainGuidePost: BlogPost = {
         ['Skybus / Chartered Bus', 'Skybus Indore to Ujjain, Chartered AC', '₹120 – ₹250', '1h 20m – 1h 40m • Online booking available'],
         ['Royal / Baneshwari Travels', 'Royal Travels, Baneshwari, Redbus', '₹100 – ₹250', '1h 25m – 1h 45m • Multiple city pickups'],
         ['Local & Express Trains', 'Indore Jn (INDB) ➔ Ujjain Jn (UJN)', '₹20 – ₹550', '1h 10m – 1h 40m • Drops 2 km from temple'],
-        ['Sai Samarth 2N/3D Package', 'BLR ➔ Indore Flight + AC Transport + Hotel', '₹31,999/- per person', 'All-inclusive Mahakaleshwar & Omkareshwar']
+        ['Sai Samarth 2N/3D Package', 'BLR ➔ Indore Flight + AC Transport + Hotel', '₹32,999/- per person', 'All-inclusive Mahakaleshwar & Omkareshwar']
       ]
     },
-    conclusion: 'From **AICTSL Indore to Ujjain** and **Skybus** coaches to **Indore to Ujjain local trains**, reaching Mahakaleshwar Nagari is easy once you know the schedules and fares. For families and senior citizens travelling from Bangalore who want flights, hotel stay, meals, AC transport, and Tour Manager guidance all included at **₹31,999/- per person**, book [Sai Samarth Tours’ 2N/3D Indore • Ujjain Package](/package/indore-ujjain-omkareshwar-tour-package-from-bangalore) or call **+91 91877 11649**.',
+    conclusion: 'From **AICTSL Indore to Ujjain** and **Skybus** coaches to **Indore to Ujjain local trains**, reaching Mahakaleshwar Nagari is easy once you know the schedules and fares. For families and senior citizens travelling from Bangalore who want flights, hotel stay, meals, AC transport, and Tour Manager guidance all included at **₹32,999/- per person**, book [Sai Samarth Tours’ 2N/3D Indore • Ujjain Package](/package/indore-ujjain-omkareshwar-tour-package-from-bangalore) or call **+91 91877 11649**.',
     keyTakeaways: [
       'AICTSL, Chartered, Skybus, Royal Travels, Baneshwari Travels, and Sutra Seva run frequent daily buses between Indore and Ujjain.',
       'Indore to Ujjain bus ticket prices typically range from ₹70 to ₹250, taking 80 to 105 minutes.',
       'Indore to Ujjain local trains cost ₹20–₹45 and drop passengers at Ujjain Junction just ~2 km from Mahakaleshwar Temple.',
       'Compare Skybus Ujjain to Indore timetable or Redbus slots in advance during Shravan and Mahashivratri.',
-      'Sai Samarth Tours’ 2N/3D Indore–Ujjain flight package from Bangalore starts at ₹31,999/- per person with Tour Manager support.'
+      'Sai Samarth Tours’ 2N/3D Indore–Ujjain flight package from Bangalore starts at ₹32,999/- per person with Tour Manager support.'
     ],
     faqs: [
       {
@@ -104,7 +104,7 @@ export const indoreToUjjainBusAictslSkybusTrainGuidePost: BlogPost = {
         answer: 'Indore to Ujjain local trains and express trains take approximately 1 hour 10 minutes to 1 hour 40 minutes, arriving at Ujjain Junction (UJN) about 2 km from Mahakaleshwar Temple.'
       },
       {
-        question: 'Does Sai Samarth Tours include Indore–Ujjain transport in the ₹31,999/- package?',
+        question: 'Does Sai Samarth Tours include Indore–Ujjain transport in the ₹32,999/- package?',
         answer: 'Yes! Our 2N/3D Indore–Ujjain Package from Bangalore includes round-trip flights to Indore, all AC ground transport between Indore, Ujjain, and Omkareshwar, 3-star hotel stay, meals, and Tour Manager support.'
       }
     ]

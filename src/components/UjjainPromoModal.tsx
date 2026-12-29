@@ -29,7 +29,7 @@ export const UjjainPromoModal: React.FC<UjjainPromoModalProps> = ({
     const msg = [
       'Namaste Sai Samarth Tours 🙏',
       '',
-      'I want to book the *2 Night / 3 Days Indore • Ujjain Package (₹31,999/- per person)*:',
+      'I want to book the *2 Night / 3 Days Indore • Ujjain Package (₹32,999/- per person)*:',
       `👤 *Name:* ${guestName.trim()}`,
       `📞 *Phone:* ${guestPhone.trim()}`,
       `👥 *How Many Members:* ${guestCount.trim() || '1'}`,
@@ -54,14 +54,14 @@ export const UjjainPromoModal: React.FC<UjjainPromoModalProps> = ({
       await sendLeadToTeleCRM({
         name: name.trim() || 'Traveler',
         phone: phone.trim(),
-        message: `2N/3D Indore Ujjain Package (₹31,999/-) | Members: ${seats || '1'}`
+        message: `2N/3D Indore Ujjain Package (₹32,999/-) | Members: ${seats || '1'}`
       });
     } catch {
       // Non-blocking TeleCRM sync
     }
 
     trackLead({
-      content_name: 'Indore Ujjain 2N/3D Promo (₹31,999)'
+      content_name: 'Indore Ujjain 2N/3D Promo (₹32,999)'
     });
 
     confetti({
@@ -101,7 +101,7 @@ export const UjjainPromoModal: React.FC<UjjainPromoModalProps> = ({
           </h2>
 
           <div className="mt-2 flex items-baseline gap-2">
-            <span className="text-2xl sm:text-3xl font-black text-[#F59E0B]">₹31,999/-</span>
+            <span className="text-2xl sm:text-3xl font-black text-[#F59E0B]">₹32,999/-</span>
             <span className="text-xs font-semibold text-amber-100 uppercase tracking-wide">Per Person</span>
           </div>
 
