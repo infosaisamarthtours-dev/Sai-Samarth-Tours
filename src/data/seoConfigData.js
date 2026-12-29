@@ -88,25 +88,6 @@ export const CORE_PAGES_SEO = {
     ogType: 'website',
     h1: 'Shirdi Tour Packages from Bangalore'
   },
-  '/bus-packages': {
-    path: '/bus-packages',
-    primaryKeyword: 'bus tour packages from bangalore',
-    secondaryKeywords: [
-      'deluxe bus yatra from bangalore',
-      'panch bootha yatra bus tour',
-      'shirdi kolhapur bus package from bangalore',
-      'luxury ac coach temple tours bangalore',
-      'weekend bus tours from bangalore'
-    ],
-    title: 'Bus Tour Packages from Bangalore | Deluxe AC Coach Yatras | Sai Samarth Tours',
-    description: 'Book all-inclusive Deluxe A/C Pushback Bus tour packages from Bangalore. Flagship Panch Bootha Yatra & Shirdi Kolhapur bus yatras with Tour Manager and 3-star AC stays.',
-    canonical: 'https://saisamarthtours.com/bus-packages',
-    ogTitle: 'Bus Tour Packages from Bangalore | Deluxe AC Coach Yatras',
-    ogDescription: 'Experience stress-free pilgrimage road journeys in pushback 2+2 AC coaches departing from Bangalore with pure veg meals and senior citizen care.',
-    ogImage: '/panch-bootha-bus-yatra-1.webp',
-    ogType: 'website',
-    h1: 'Deluxe Bus Tour Packages from Bangalore'
-  },
   '/domestic-tour-packages': {
     path: '/domestic-tour-packages',
     primaryKeyword: 'domestic tour packages from bangalore',
@@ -817,64 +798,6 @@ export const PACKAGE_PAGES_SEO = {
     ogImage: '/shirdi-packages-category-card.webp',
     ogType: 'product',
     h1: 'Kolhapur Pandharpur Tour Package from Bangalore'
-  },
-
-  // Deluxe Bus Tour Packages
-  'panch-bootha-balaji-bus-tour': {
-    path: '/package/panch-bootha-yatra-tirumala-balaji-bus-tour-from-bangalore',
-    primaryKeyword: 'panch bootha yatra bus tour from bangalore',
-    secondaryKeywords: [
-      'tirumala balaji bus tour from bangalore',
-      'pancha bootha sthalam tour from bangalore',
-      'bangalore to tirupati chidambaram bus package',
-      '5 shiva temples bus yatra'
-    ],
-    title: 'Panch Bootha Yatra & Tirumala Balaji Bus Tour from Bangalore | 2N/3D Luxury Coach',
-    description: 'Flagship 2N/3D deluxe pushback AC bus tour from Bangalore for ₹16,999/- all-inclusive. Covers Tirumala Balaji ₹300 VIP darshan and 5 sacred Shiva element temples.',
-    canonical: 'https://saisamarthtours.com/package/panch-bootha-yatra-tirumala-balaji-bus-tour-from-bangalore',
-    ogTitle: 'Panch Bootha Yatra & Tirumala Balaji Bus Tour from Bangalore | 2N/3D Luxury Coach',
-    ogDescription: 'All-inclusive weekend luxury bus yatra covering Tirumala Balaji, Srikalahasti, Kanchipuram, Tiruvannamalai, Chidambaram, and Trichy Jambukeswarar.',
-    ogImage: '/panch-bootha-bus-yatra-1.webp',
-    ogType: 'product',
-    h1: 'Panch Bootha Yatra & Tirumala Balaji Bus Tour from Bangalore'
-  },
-
-  'shirdi-saptashrungi-kolhapur-bus-tour': {
-    path: '/package/shirdi-saptha-shrungi-kolhapur-bus-tour-from-bangalore',
-    primaryKeyword: 'shirdi kolhapur bus tour from bangalore',
-    secondaryKeywords: [
-      'shirdi saptashrungi bus package from bangalore',
-      'bangalore to shirdi bus yatra',
-      'kolhapur mahalakshmi shirdi bus tour',
-      'maharashtra temple bus tour bangalore'
-    ],
-    title: 'Shirdi Saptashrungi Kolhapur Bus Tour from Bangalore | 4N/5D Deluxe AC Coach',
-    description: 'Book 4N/5D Deluxe AC bus tour from Bangalore covering Shirdi Sai Baba, Vani Saptashrungi Shaktipeeth, Shani Shingnapur & Kolhapur Mahalakshmi for ₹18,999/-.',
-    canonical: 'https://saisamarthtours.com/package/shirdi-saptha-shrungi-kolhapur-bus-tour-from-bangalore',
-    ogTitle: 'Shirdi Saptashrungi Kolhapur Bus Tour from Bangalore | 4N/5D Deluxe AC Coach',
-    ogDescription: 'Comfortable road yatra across Maharashtra holy shrines with pushback AC coach seating, verified 3-star AC hotel stays, and on-board tour manager.',
-    ogImage: '/shirdi-flight-tour-package-from-bangalore-2.webp',
-    ogType: 'product',
-    h1: 'Shirdi Saptashrungi Kolhapur Deluxe Bus Tour from Bangalore'
-  },
-
-  'south-india-yatra-bus-tour': {
-    path: '/package/south-india-yatra-bus-tour-from-bangalore',
-    primaryKeyword: 'south india temple bus tour from bangalore',
-    secondaryKeywords: [
-      'rameshwaram madurai bus tour from bangalore',
-      'kanyakumari padmanabhaswamy bus yatra',
-      'tamil nadu kerala temple tour from bangalore',
-      'deluxe bus south india pilgrimage'
-    ],
-    title: 'South India Yatra Deluxe Bus Tour from Bangalore | 6N/7D Tamil Nadu & Kerala',
-    description: 'Comprehensive 6N/7D luxury bus pilgrimage from Bangalore covering Madurai Meenakshi, Rameshwaram Ramanathaswamy, Kanyakumari & Trivandrum Padmanabhaswamy for ₹24,999/-.',
-    canonical: 'https://saisamarthtours.com/package/south-india-yatra-bus-tour-from-bangalore',
-    ogTitle: 'South India Yatra Deluxe Bus Tour from Bangalore | 6N/7D Tamil Nadu & Kerala',
-    ogDescription: 'Grand temple circuit of South India in a luxury AC coach with 3-star stays, pure vegetarian South Indian meals, and senior citizen assistance.',
-    ogImage: '/domestic-tours-hero-banner-desktop.webp',
-    ogType: 'product',
-    h1: 'South India Yatra Deluxe Bus Tour from Bangalore'
   },
 
   // Other Pilgrimage & Domestic Packages
@@ -2195,6 +2118,46 @@ export const BLOG_PAGES_SEO = {
     ogImage: '/kashi-ayodhya-prayagraj-tour-package-from-bangalore.webp',
     ogType: 'article',
     h1: 'Prayagraj Triveni Sangam & Ayodhya Ramayana Heritage: Route, Rituals & Travel Guide'
+  },
+  'indore-airport-to-ujjain-taxi-fare-cab-booking-distance-guide': {
+    path: '/blog/indore-airport-to-ujjain-taxi-fare-cab-booking-distance-guide',
+    primaryKeyword: 'indore to ujjain taxi',
+    secondaryKeywords: [
+      'indore airport to ujjain taxi fare',
+      'indore to ujjain cab',
+      'indore to ujjain distance',
+      'ola cab indore to ujjain',
+      'ujjain to indore airport taxi fare',
+      'indore to ujjain to omkareshwar'
+    ],
+    title: 'Indore Airport to Ujjain Taxi Fare, Cab Booking & Distance to Mahakaleshwar',
+    description: 'Complete guide to Indore to Ujjain taxi fare, Indore Airport to Ujjain Mahakaleshwar Temple distance, prepaid taxi, Ola cab fare, one-way cab, private car booking & Indore–Ujjain–Omkareshwar circuit.',
+    canonical: 'https://saisamarthtours.com/blog/indore-airport-to-ujjain-taxi-fare-cab-booking-distance-guide',
+    ogTitle: 'Indore Airport to Ujjain Taxi Fare, Cab Booking & Distance Guide',
+    ogDescription: 'Exact Indore Airport to Ujjain Mahakaleshwar distance, prepaid taxi charges, Ola cab fare, and our ₹31,999/- 2N/3D Indore–Ujjain flight package.',
+    ogImage: '/indore-ujjain-omkareshwar-highway-tour-blog.webp',
+    ogType: 'article',
+    h1: 'Indore Airport to Ujjain Taxi Fare, Cab Booking, Distance & Omkareshwar Route Guide'
+  },
+  'indore-to-ujjain-bus-aictsl-skybus-chartered-local-train-timetable-guide': {
+    path: '/blog/indore-to-ujjain-bus-aictsl-skybus-chartered-local-train-timetable-guide',
+    primaryKeyword: 'indore ujjain',
+    secondaryKeywords: [
+      'aictsl indore to ujjain',
+      'skybus indore to ujjain',
+      'chartered indore to ujjain',
+      'royal travels indore to ujjain',
+      'baneshwari travels indore to ujjain',
+      'indore to ujjain local trains'
+    ],
+    title: 'Indore to Ujjain Bus (AICTSL, Skybus, Chartered, Royal) & Local Trains Timetable',
+    description: 'Complete guide to buses from Indore to Ujjain & Ujjain to Indore: AICTSL, Skybus timing, Chartered bus, Royal Travels timetable, Baneshwari Travels, Sutra Seva, Redbus, local trains & ticket price.',
+    canonical: 'https://saisamarthtours.com/blog/indore-to-ujjain-bus-aictsl-skybus-chartered-local-train-timetable-guide',
+    ogTitle: 'Indore to Ujjain Bus (AICTSL, Skybus, Chartered) & Local Trains Guide',
+    ogDescription: 'Compare AICTSL, Skybus, Chartered, Royal Travels, Baneshwari, Sutra Seva, Redbus & Indore to Ujjain local trains plus our ₹31,999/- 2N/3D flight package.',
+    ogImage: '/indore-ujjain-omkareshwar-tour-package-from-bangalore-1.webp',
+    ogType: 'article',
+    h1: 'Indore to Ujjain Bus (AICTSL, Skybus, Chartered, Royal, Baneshwari) & Local Trains Guide'
   }
 };
 

@@ -21,8 +21,6 @@ export const FeaturedYatras: React.FC<FeaturedYatrasProps> = ({ onSelectPackage,
     'shirdi-3-jyothirlinga',
     'kashi-ayodhya',
     'baidyanath',
-    'south-india-yatra-bus-tour',
-    'panch-bootha-balaji-bus-tour',
     'vaishnodevi',
     'shirdi-via-mumbai'
   ];

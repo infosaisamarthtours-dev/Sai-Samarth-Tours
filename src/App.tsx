@@ -1,4 +1,4 @@
-import React, { useState, useEffect, lazy, Suspense } from 'react';
+import React, { useState, useEffect, useRef, lazy, Suspense } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
@@ -10,7 +10,6 @@ import { HomePage } from './pages/HomePage';
 const AboutPage = lazy(() => import('./pages/AboutPage').then(m => ({ default: m.AboutPage })));
 const PackageDetailsPage = lazy(() => import('./pages/PackageDetailsPage').then(m => ({ default: m.PackageDetailsPage })));
 const PilgrimagePackagesPage = lazy(() => import('./pages/PilgrimagePackagesPage').then(m => ({ default: m.PilgrimagePackagesPage })));
-const BusPackagesPage = lazy(() => import('./pages/BusPackagesPage').then(m => ({ default: m.BusPackagesPage })));
 const ShirdiPackagesPage = lazy(() => import('./pages/ShirdiPackagesPage').then(m => ({ default: m.ShirdiPackagesPage })));
 const DomesticPackagesPage = lazy(() => import('./pages/DomesticPackagesPage').then(m => ({ default: m.DomesticPackagesPage })));
 const InternationalPackagesPage = lazy(() => import('./pages/InternationalPackagesPage').then(m => ({ default: m.InternationalPackagesPage })));
@@ -30,11 +29,11 @@ const FamilyPackagesPage = lazy(() => import('./pages/FamilyPackagesPage').then(
 const GroupPackagesPage = lazy(() => import('./pages/GroupPackagesPage').then(m => ({ default: m.GroupPackagesPage })));
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage').then(m => ({ default: m.NotFoundPage })));
 
-// Lazy-load modal to avoid blocking initial render with confetti library
+// Lazy-load modals to avoid blocking initial render with confetti library
 const EnquiryModal = lazy(() => import('./components/EnquiryModal').then(m => ({ default: m.EnquiryModal })));
+const UjjainPromoModal = lazy(() => import('./components/UjjainPromoModal').then(m => ({ default: m.UjjainPromoModal })));
 
-import { useLocation, Link } from 'react-router-dom';
-import { Bus } from 'lucide-react';
+import { useLocation } from 'react-router-dom';
 import { getWhatsAppUrl } from './utils/whatsapp';
 import { trackContact } from './utils/pixel';
 
@@ -44,19 +43,6 @@ function FloatingButtons() {
 
   return (
     <div className="hidden md:flex fixed bottom-6 right-6 flex-col gap-3 z-50 items-end">
-      {/* Floating Bus Tour Button */}
-      <Link
-        to="/bus-packages"
-        className="group flex items-center bg-gradient-to-r from-[#EA580C] to-[#C2410C] hover:from-[#C2410C] hover:to-[#9A3412] text-white p-3 rounded-full shadow-2xl hover:shadow-orange-500/40 transition-all hover:-translate-y-1 border-2 border-white/90"
-        aria-label="Bus Tour Packages from Bangalore"
-        title="Bus Tour Packages"
-      >
-        <Bus className="w-6 h-6 text-white group-hover:scale-110 transition-transform" />
-        <span className="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-300 ease-in-out font-bold text-xs pl-0 group-hover:pl-2 group-hover:pr-1">
-          Bus Tours (From ₹15,999)
-        </span>
-      </Link>
-
       <a 
         href="tel:+919187711649" 
         onClick={() => trackContact({ content_name: 'Desktop Floating - Call' })}
@@ -82,6 +68,9 @@ function FloatingButtons() {
 export function App() {
   const [isEnquiryOpen, setIsEnquiryOpen] = useState(false);
   const [enquiryPackageTitle, setEnquiryPackageTitle] = useState('');
+  const [isUjjainPromoOpen, setIsUjjainPromoOpen] = useState(false);
+  const [hasSubmittedUjjainPromo, setHasSubmittedUjjainPromo] = useState(false);
+  const hasEnquiryBeenShownRef = useRef(false);
 
   // Auto-show Enquiry Popup when visitor opens or refreshes website (after 2 seconds)
   useEffect(() => {
@@ -90,6 +79,25 @@ export function App() {
     }, 2000);
     return () => clearTimeout(timer);
   }, []);
+
+  // Show the Indore-Ujjain ₹31,999/- promo popup 2 seconds after EnquiryModal closes,
+  // and re-show every 2 seconds after being closed until booked
+  useEffect(() => {
+    let promoTimer: ReturnType<typeof setTimeout> | undefined;
+
+    if (isEnquiryOpen) {
+      hasEnquiryBeenShownRef.current = true;
+      setIsUjjainPromoOpen(false);
+    } else if (hasEnquiryBeenShownRef.current && !isUjjainPromoOpen && !hasSubmittedUjjainPromo) {
+      promoTimer = setTimeout(() => {
+        setIsUjjainPromoOpen(true);
+      }, 2000);
+    }
+
+    return () => {
+      if (promoTimer) clearTimeout(promoTimer);
+    };
+  }, [isEnquiryOpen, isUjjainPromoOpen, hasSubmittedUjjainPromo]);
 
   const handleOpenEnquiry = (packageTitle?: string) => {
     if (packageTitle) {
@@ -121,12 +129,6 @@ export function App() {
             <Route path="/pilgrimage-packages" element={<PilgrimagePackagesPage />} />
             <Route path="/pilgrimage-tour-packages" element={<PilgrimagePackagesPage />} />
             <Route path="/pilgrimage-tours-from-bangalore" element={<PilgrimagePackagesPage />} />
-            
-            {/* Dedicated Bus Tours Hub */}
-            <Route path="/bus-packages" element={<BusPackagesPage onOpenEnquiry={handleOpenEnquiry} />} />
-            <Route path="/bus-tour-packages" element={<BusPackagesPage onOpenEnquiry={handleOpenEnquiry} />} />
-            <Route path="/bus-trips" element={<BusPackagesPage onOpenEnquiry={handleOpenEnquiry} />} />
-            <Route path="/bus-tours-from-bangalore" element={<BusPackagesPage onOpenEnquiry={handleOpenEnquiry} />} />
 
             <Route path="/shirdi-packages" element={<ShirdiPackagesPage />} />
             <Route path="/shirdi-tour-packages" element={<ShirdiPackagesPage />} />
@@ -171,12 +173,6 @@ export function App() {
             <Route path="/dubai-tour-package-from-bangalore" element={<Navigate to="/package/dubai-tour-package-from-bangalore" replace />} />
             <Route path="/chardham-yatra-from-bangalore" element={<Navigate to="/destinations/chardham" replace />} />
             <Route path="/tirupati-tour-package-from-bangalore" element={<Navigate to="/destinations/tirupati" replace />} />
-            <Route path="/panch-bootha-tour-package-from-bangalore" element={<Navigate to="/package/panch-bootha-yatra-tirumala-balaji-bus-tour-from-bangalore" replace />} />
-            <Route path="/panch-bootha-yatra" element={<Navigate to="/package/panch-bootha-yatra-tirumala-balaji-bus-tour-from-bangalore" replace />} />
-            <Route path="/shirdi-saptha-shrungi-kolhapur-bus-tour-from-bangalore" element={<Navigate to="/package/shirdi-saptha-shrungi-kolhapur-bus-tour-from-bangalore" replace />} />
-            <Route path="/shirdi-kolhapur-bus-tour" element={<Navigate to="/package/shirdi-saptha-shrungi-kolhapur-bus-tour-from-bangalore" replace />} />
-            <Route path="/south-india-yatra-bus-tour-from-bangalore" element={<Navigate to="/package/south-india-yatra-bus-tour-from-bangalore" replace />} />
-            <Route path="/south-india-yatra" element={<Navigate to="/package/south-india-yatra-bus-tour-from-bangalore" replace />} />
 
             {/* Destination Landing Pages */}
             <Route path="/destinations/:slug" element={<DestinationPage onOpenEnquiry={handleOpenEnquiry} />} />
@@ -216,6 +212,17 @@ export function App() {
               isOpen={isEnquiryOpen}
               initialPackageTitle={enquiryPackageTitle}
               onClose={() => setIsEnquiryOpen(false)}
+            />
+          </Suspense>
+        )}
+
+        {/* 2N/3D Indore-Ujjain ₹31,999/- Promo Popup (Opens 2s after EnquiryModal closes) */}
+        {isUjjainPromoOpen && (
+          <Suspense fallback={null}>
+            <UjjainPromoModal
+              isOpen={isUjjainPromoOpen}
+              onClose={() => setIsUjjainPromoOpen(false)}
+              onSubmitted={() => setHasSubmittedUjjainPromo(true)}
             />
           </Suspense>
         )}

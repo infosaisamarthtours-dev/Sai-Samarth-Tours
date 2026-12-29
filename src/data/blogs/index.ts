@@ -1,4 +1,6 @@
 import { BlogPost } from './types';
+import { indoreAirportToUjjainTaxiFareCabGuidePost } from './indore-airport-to-ujjain-taxi-fare-cab-booking-distance-guide';
+import { indoreToUjjainBusAictslSkybusTrainGuidePost } from './indore-to-ujjain-bus-aictsl-skybus-chartered-local-train-timetable-guide';
 import { kashiVishwanathDarshanGangaAartiShoppingGuidePost } from './kashi-vishwanath-darshan-ganga-aarti-shopping-kashi-ayodhya-yatra-guide';
 import { prayagrajTriveniSangamAyodhyaRamayanaGuidePost } from './prayagraj-triveni-sangam-ayodhya-ramayana-heritage-travel-guide';
 import { gayaPindDaanShradhPrayagrajAsthiVisarjanGuidePost } from './gaya-pind-daan-shradh-prayagraj-asthi-visarjan-kashi-yatra-guide';
@@ -49,6 +51,8 @@ import { jagannathPuriAccommodationStayGuidePost } from './jagannath-puri-accomm
 import { puriJagannathMandirDarshanTimingsKonarkTourGuidePost } from './puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide';
 
 export * from './types';
+export { indoreAirportToUjjainTaxiFareCabGuidePost } from './indore-airport-to-ujjain-taxi-fare-cab-booking-distance-guide';
+export { indoreToUjjainBusAictslSkybusTrainGuidePost } from './indore-to-ujjain-bus-aictsl-skybus-chartered-local-train-timetable-guide';
 export { kashiVishwanathDarshanGangaAartiShoppingGuidePost } from './kashi-vishwanath-darshan-ganga-aarti-shopping-kashi-ayodhya-yatra-guide';
 export { prayagrajTriveniSangamAyodhyaRamayanaGuidePost } from './prayagraj-triveni-sangam-ayodhya-ramayana-heritage-travel-guide';
 export { gayaPindDaanShradhPrayagrajAsthiVisarjanGuidePost } from './gaya-pind-daan-shradh-prayagraj-asthi-visarjan-kashi-yatra-guide';
@@ -99,6 +103,8 @@ export { kashmirParadiseSeasonsGuidePost } from './kashmir-paradise-seasons-guid
 export { templePrasadamRitualsGuidePost } from './temple-prasadam-rituals-guide';
 
 export const BLOG_POSTS: BlogPost[] = [
+  indoreAirportToUjjainTaxiFareCabGuidePost,
+  indoreToUjjainBusAictslSkybusTrainGuidePost,
   kashiVishwanathDarshanGangaAartiShoppingGuidePost,
   prayagrajTriveniSangamAyodhyaRamayanaGuidePost,
   gayaPindDaanShradhPrayagrajAsthiVisarjanGuidePost,

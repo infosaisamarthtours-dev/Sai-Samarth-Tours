@@ -18,7 +18,6 @@ export function isValidInternalUrl(path: string): boolean {
     '/tour-packages',
     '/pilgrimage-packages',
     '/pilgrimage-tour-packages',
-    '/bus-packages',
     '/shirdi-packages',
     '/shirdi-tour-packages',
     '/domestic-packages',

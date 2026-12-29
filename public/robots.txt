@@ -34,7 +34,6 @@ Allow: /pilgrimage-tour-packages
 Allow: /shirdi-tour-packages
 Allow: /domestic-tour-packages
 Allow: /international-tour-packages
-Allow: /bus-packages
 Allow: /senior-citizen-tour-packages
 Allow: /family-tour-packages-from-bangalore
 Allow: /group-tour-packages-from-bangalore

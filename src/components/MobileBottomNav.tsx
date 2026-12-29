@@ -1,5 +1,4 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import { siteConfig } from '../data/config';
 import { getWhatsAppUrl } from '../utils/whatsapp';
 import { trackContact } from '../utils/pixel';
@@ -30,15 +29,6 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({ onOpenEnquiry 
         <span className="material-symbols-outlined text-lg text-emerald-600">chat</span>
         <span className="text-[9px] uppercase font-bold tracking-wider">WhatsApp</span>
       </a>
-
-      <Link
-        to="/bus-packages"
-        className="flex flex-col items-center justify-center text-[#EA580C] hover:text-[#C2410C] py-1 px-2 transition-colors relative"
-      >
-        <span className="material-symbols-outlined text-lg">directions_bus</span>
-        <span className="text-[9px] uppercase font-black tracking-wider">Bus Tours</span>
-        <span className="absolute -top-1 right-0 w-2 h-2 bg-[#EA580C] rounded-full animate-ping"></span>
-      </Link>
 
       <button
         onClick={onOpenEnquiry}

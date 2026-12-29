@@ -3,7 +3,7 @@ import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { ALL_PACKAGES } from '../data/packages';
 import { siteConfig } from '../data/config';
 import { PACKAGE_SLUG_MAP } from '../utils/slugs';
-import { Phone, Menu, X, Search, ChevronDown, UserCheck, MapPin, Clock, ArrowRight, Tag, Bus, Sparkles } from 'lucide-react';
+import { Phone, Menu, X, Search, ChevronDown, UserCheck, MapPin, Clock, ArrowRight, Tag, Sparkles } from 'lucide-react';
 
 interface HeaderProps {
   onOpenEnquiry: (packageTitle?: string) => void;
@@ -479,55 +479,6 @@ export const Header: React.FC<HeaderProps> = ({ onOpenEnquiry }) => {
               </div>
             </li>
 
-            {/* Bus Tours Dropdown */}
-            <li className="relative group flex items-center h-full">
-              <Link to="/bus-packages" className="text-white text-sm font-semibold hover:text-[#F59E0B] transition-colors flex items-center h-full gap-1.5">
-                <Bus className="w-4 h-4 text-[#F59E0B]" />
-                <span>Bus Tours</span>
-                <span className="text-[9px] bg-gradient-to-r from-[#F97316] to-[#EA580C] text-white px-1.5 py-0.5 rounded-full font-bold uppercase tracking-wider">New</span>
-                <ChevronDown className="w-4 h-4 ml-0.5 opacity-70 group-hover:opacity-100 transition-transform group-hover:rotate-180" />
-              </Link>
-              <div className="absolute left-0 top-full w-96 bg-white shadow-xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 rounded-b-lg overflow-hidden">
-                <div className="px-4 py-3 bg-gradient-to-r from-amber-50 to-blue-50 border-b border-gray-100">
-                  <div className="flex items-center justify-between">
-                    <span className="text-[10px] font-extrabold text-[#114088] uppercase tracking-wider">A/C Pushback Bus Yatras</span>
-                    <span className="text-[10px] bg-green-100 text-green-800 font-bold px-1.5 py-0.5 rounded">All Meals Included</span>
-                  </div>
-                  <p className="text-[11px] text-gray-500 mt-0.5">Deluxe 2+2 sanitized pushback coaches with Tour Manager</p>
-                </div>
-                <div className="flex flex-col divide-y divide-gray-100">
-                  <Link to="/package/south-india-yatra-bus-tour-from-bangalore" className="px-5 py-3.5 text-sm text-gray-800 hover:text-[#2563EB] hover:bg-orange-50/40 transition-colors block group/item">
-                    <div className="flex items-center justify-between">
-                      <span className="font-bold text-[#114088] group-hover/item:text-[#EA580C] transition-colors">South India Yatra</span>
-                      <span className="text-xs font-black text-[#EA580C]">₹25,999/-</span>
-                    </div>
-                    <p className="text-[11px] text-gray-500 mt-0.5">5N/6D • Madurai, Rameshwaram, Kanyakumari, Alleppey & Guruvayoor</p>
-                  </Link>
-
-                  <Link to="/package/shirdi-saptha-shrungi-kolhapur-bus-tour-from-bangalore" className="px-5 py-3.5 text-sm text-gray-800 hover:text-[#2563EB] hover:bg-amber-50/40 transition-colors block group/item">
-                    <div className="flex items-center justify-between">
-                      <span className="font-bold text-[#114088] group-hover/item:text-[#EA580C] transition-colors">Shirdi – Saptha Shrungi – Triyambhakeshwar</span>
-                      <span className="text-xs font-black text-[#EA580C]">₹15,999/-</span>
-                    </div>
-                    <p className="text-[11px] text-gray-500 mt-0.5">4N/5D • Ganagapur, Pandharpur, Mumbai, Pune & Savadatti</p>
-                  </Link>
-
-                  <Link to="/package/panch-bootha-yatra-tirumala-balaji-bus-tour-from-bangalore" className="px-5 py-3.5 text-sm text-gray-800 hover:text-[#2563EB] hover:bg-blue-50/50 transition-colors block group/item">
-                    <div className="flex items-center justify-between">
-                      <span className="font-bold text-[#114088] group-hover/item:text-[#EA580C] transition-colors">Panch Bootha & Balaji Yatra</span>
-                      <span className="text-xs font-black text-[#EA580C]">₹16,999/-</span>
-                    </div>
-                    <p className="text-[11px] text-gray-500 mt-0.5">2N/3D • All 5 Shiva Elements + Tirumala Balaji</p>
-                  </Link>
-
-                  <Link to="/bus-packages" className="px-5 py-3 text-xs font-bold text-[#114088] hover:text-[#2563EB] hover:bg-gray-50 transition-colors flex items-center justify-between">
-                    <span>Explore All Bus Trips & Group Charters</span>
-                    <ArrowRight className="w-3.5 h-3.5 text-[#EA580C]" />
-                  </Link>
-                </div>
-              </div>
-            </li>
-
             {/* Domestic Dropdown */}
             <li className="relative group flex items-center h-full">
               <Link to="/domestic-packages" className="text-white text-sm font-semibold hover:text-[#F59E0B] transition-colors flex items-center h-full">
@@ -783,84 +734,6 @@ export const Header: React.FC<HeaderProps> = ({ onOpenEnquiry }) => {
                   <Link to="/package/vaishnodevi-golden-temple-tour-package-from-bangalore" onClick={closeMobileMenu} className="block px-3 py-2 text-sm text-gray-700 hover:text-[#2563EB] hover:bg-white rounded-lg transition-colors font-medium">Vaishnodevi</Link>
                   <Link to="/package/rameshwaram-madurai-kanyakumari-tour-package-from-bangalore" onClick={closeMobileMenu} className="block px-3 py-2 text-sm text-gray-700 hover:text-[#2563EB] hover:bg-white rounded-lg transition-colors font-medium">Rameshwaram</Link>
                   <Link to="/package/grand-gujarat-somnath-dwarka-tour-package-from-bangalore" onClick={closeMobileMenu} className="block px-3 py-2 text-sm text-gray-700 hover:text-[#2563EB] hover:bg-white rounded-lg transition-colors font-medium">Gujarat</Link>
-                </div>
-              )}
-            </div>
-
-            {/* Bus Tours Dropdown (Unique & Highlights Panch Bootha) */}
-            <div className="border-b border-gray-100">
-              <button
-                type="button"
-                onClick={() => toggleMobileDropdown('bus')}
-                className="w-full flex items-center justify-between py-3 text-[#114088] font-bold text-base hover:text-[#2563EB] transition-colors cursor-pointer text-left"
-              >
-                <div className="flex items-center gap-2">
-                  <Bus className="w-5 h-5 text-[#EA580C]" />
-                  <span>Bus Tours</span>
-                  <span className="text-[10px] bg-gradient-to-r from-[#F97316] to-[#EA580C] text-white px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">New</span>
-                </div>
-                <ChevronDown 
-                  className={`w-5 h-5 transition-transform duration-200 ${
-                    openMobileDropdown === 'bus' ? 'rotate-180 text-[#F59E0B]' : 'text-gray-400'
-                  }`} 
-                />
-              </button>
-
-              {openMobileDropdown === 'bus' && (
-                <div className="bg-gradient-to-br from-amber-50/70 to-blue-50/60 rounded-xl p-3 mb-2 space-y-2 border border-amber-200/60 animate-fadeIn">
-                  <Link
-                    to="/bus-packages"
-                    onClick={closeMobileMenu}
-                    className="block px-3 py-2 text-xs font-extrabold uppercase tracking-wider text-[#114088] bg-white rounded-lg hover:bg-blue-50 transition-colors flex items-center justify-between shadow-xs border border-blue-100"
-                  >
-                    <span>Explore All Bus Trips & Charters</span>
-                    <ArrowRight className="w-3.5 h-3.5 text-[#EA580C]" />
-                  </Link>
-
-                  {/* South India Yatra Bus Tour Card */}
-                  <Link 
-                    to="/package/south-india-yatra-bus-tour-from-bangalore" 
-                    onClick={closeMobileMenu} 
-                    className="block p-3 bg-white rounded-xl hover:bg-orange-50/50 transition-colors border border-orange-200 shadow-xs"
-                  >
-                    <div className="flex items-center justify-between mb-1">
-                      <span className="text-xs font-black text-[#114088]">South India Yatra</span>
-                      <span className="text-xs font-black text-[#EA580C] bg-orange-50 px-2 py-0.5 rounded">₹25,999/-</span>
-                    </div>
-                    <p className="text-[11px] text-gray-500 leading-tight">
-                      5N/6D • A/C Pushback Bus • Madurai, Rameshwaram, Kanyakumari, Alleppey & Guruvayoor
-                    </p>
-                  </Link>
-
-                  {/* Shirdi - Kolhapur Bus Tour Card */}
-                  <Link 
-                    to="/package/shirdi-saptha-shrungi-kolhapur-bus-tour-from-bangalore" 
-                    onClick={closeMobileMenu} 
-                    className="block p-3 bg-white rounded-xl hover:bg-amber-50/50 transition-colors border border-amber-200 shadow-xs"
-                  >
-                    <div className="flex items-center justify-between mb-1">
-                      <span className="text-xs font-black text-[#114088]">Shirdi – Saptha Shrungi – Triyambhakeshwar</span>
-                      <span className="text-xs font-black text-[#EA580C] bg-amber-50 px-2 py-0.5 rounded">₹15,999/-</span>
-                    </div>
-                    <p className="text-[11px] text-gray-500 leading-tight">
-                      4N/5D • A/C Pushback Bus • Ganagapur, Pandharpur, Mumbai & Savadatti
-                    </p>
-                  </Link>
-
-                  {/* Flagship Panch Bootha Tour Highlight Card */}
-                  <Link 
-                    to="/package/panch-bootha-yatra-tirumala-balaji-bus-tour-from-bangalore" 
-                    onClick={closeMobileMenu} 
-                    className="block p-3 bg-white rounded-xl hover:bg-amber-50/50 transition-colors border border-amber-200 shadow-xs"
-                  >
-                    <div className="flex items-center justify-between mb-1">
-                      <span className="text-xs font-black text-[#114088]">Panch Bootha & Balaji Yatra</span>
-                      <span className="text-xs font-black text-[#EA580C] bg-amber-50 px-2 py-0.5 rounded">₹16,999/-</span>
-                    </div>
-                    <p className="text-[11px] text-gray-500 leading-tight">
-                      2N/3D • A/C Pushback Bus • 5 Shiva Elements + Tirumala (All Meals Included)
-                    </p>
-                  </Link>
                 </div>
               )}
             </div>

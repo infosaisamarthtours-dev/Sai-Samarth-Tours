@@ -18,14 +18,13 @@ interface AllPackagesPageProps {
 
 export function AllPackagesPage({ onOpenEnquiry }: AllPackagesPageProps) {
   const navigate = useNavigate();
-  const [selectedCategory, setSelectedCategory] = useState<'all' | 'bus' | 'pilgrimage' | 'domestic' | 'international'>('all');
+  const [selectedCategory, setSelectedCategory] = useState<'all' | 'pilgrimage' | 'domestic' | 'international'>('all');
   const [searchQuery, setSearchQuery] = useState('');
 
   const filteredPackages = ALL_PACKAGES.filter((pkg) => {
     const matchesCategory = 
       selectedCategory === 'all' || 
-      pkg.category === selectedCategory || 
-      (selectedCategory === 'bus' && (pkg.category === 'bus' || pkg.id.includes('bus')));
+      pkg.category === selectedCategory;
     const matchesSearch = 
       pkg.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
       pkg.destination.toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -35,7 +34,6 @@ export function AllPackagesPage({ onOpenEnquiry }: AllPackagesPageProps) {
 
   const categories = [
     { id: 'all', label: 'All Packages', count: ALL_PACKAGES.length },
-    { id: 'bus', label: 'Bus Tours', count: ALL_PACKAGES.filter(p => p.category === 'bus' || p.id.includes('bus')).length },
     { id: 'pilgrimage', label: 'Pilgrimage Yatras', count: ALL_PACKAGES.filter(p => p.category === 'pilgrimage').length },
     { id: 'domestic', label: 'Domestic Holidays', count: ALL_PACKAGES.filter(p => p.category === 'domestic').length },
     { id: 'international', label: 'International Tours', count: ALL_PACKAGES.filter(p => p.category === 'international').length }
