@@ -19,7 +19,6 @@ import {
 } from '../utils/internalLinking';
 import { getSEOForBlog } from '../data/seoConfig';
 import { InternalLinkHub } from '../components/InternalLinkHub';
-import { recordBlogView } from '../utils/blogViews';
 
 interface BlogDetailPageProps {
   onOpenEnquiry?: (packageTitle?: string) => void;
@@ -43,13 +42,6 @@ export function BlogDetailPage({ onOpenEnquiry }: BlogDetailPageProps) {
   const post: BlogPost | undefined = useMemo(() => {
     return BLOG_POSTS.find(p => p.id === id || p.slug === id);
   }, [id]);
-
-  // Increment persistent view count once per session when article is opened
-  useEffect(() => {
-    if (post?.id) {
-      void recordBlogView(post.id);
-    }
-  }, [post?.id]);
 
   // Find related tour packages using intelligent contextual linking helper
   const relatedPackages = useMemo(() => {

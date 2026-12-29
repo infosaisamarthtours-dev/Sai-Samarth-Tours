@@ -34,7 +34,7 @@ const EnquiryModal = lazy(() => import('./components/EnquiryModal').then(m => ({
 const UjjainPromoModal = lazy(() => import('./components/UjjainPromoModal').then(m => ({ default: m.UjjainPromoModal })));
 
 import { useLocation } from 'react-router-dom';
-import { Sparkles } from 'lucide-react';
+import { BadgeIndianRupee } from 'lucide-react';
 import { getWhatsAppUrl } from './utils/whatsapp';
 import { trackContact } from './utils/pixel';
 
@@ -55,7 +55,7 @@ function FloatingButtons({ onOpenUjjainPromo }: { onOpenUjjainPromo: () => void 
           <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-200 opacity-80"></span>
           <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-amber-300"></span>
         </span>
-        <Sparkles className="w-4 h-4 text-amber-200" />
+        <BadgeIndianRupee className="w-4 h-4 text-amber-200" />
         <span className="text-[11px] font-extrabold tracking-wide">Ujjain ₹31,999</span>
       </button>
 
@@ -73,7 +73,7 @@ function FloatingButtons({ onOpenUjjainPromo }: { onOpenUjjainPromo: () => void 
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-300 opacity-85"></span>
             <span className="relative inline-flex rounded-full h-3.5 w-3.5 bg-[#F59E0B] border border-white"></span>
           </span>
-          <Sparkles className="w-6 h-6 text-amber-200 group-hover:rotate-12 group-hover:scale-110 transition-transform" />
+          <BadgeIndianRupee className="w-6 h-6 text-amber-200 group-hover:scale-110 transition-transform" />
           <span className="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-300 ease-in-out font-extrabold text-xs pl-0 group-hover:pl-2 group-hover:pr-1">
             Ujjain 2N/3D • ₹31,999/-
           </span>
