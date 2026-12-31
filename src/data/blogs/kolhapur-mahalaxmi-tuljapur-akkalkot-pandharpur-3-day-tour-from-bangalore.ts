@@ -2,9 +2,9 @@ import { BlogPost } from './types';
 
 export const kolhapurPandharpurTuljapurAkkalkot3DayTourGuidePost: BlogPost = {
   id: 'kolhapur-mahalaxmi-tuljapur-akkalkot-pandharpur-3-day-tour-from-bangalore',
-  title: 'Kolhapur Pandharpur Tour Package from Bangalore: 3-Day Flight Itinerary, Tuljapur & Akkalkot Guide (2026)',
+  title: 'Kolhapur Pandharpur Tour Package from Bangalore: 3-Day Flight Itinerary, Tuljapur & Akkalkot Guide (2027)',
   slug: 'kolhapur-mahalaxmi-tuljapur-akkalkot-pandharpur-3-day-tour-from-bangalore',
-  seoTitle: 'Kolhapur Pandharpur Tour Package from Bangalore: 3-Day Itinerary (2026)',
+  seoTitle: 'Kolhapur Pandharpur Tour Package from Bangalore: 3-Day Itinerary (2027)',
   seoDescription: 'Plan your 2N/3D Kolhapur & Pandharpur tour package from Bangalore via Pune flight (₹23,999/-). Covers Mahalaxmi Ambabai, Jyotiba, Tulja Bhavani, Akkalkot Swami Samarth & Vitthal-Rukmini.',
   excerpt: 'Discover the complete 3-day Maharashtra Shakti Peeth & Saint pilgrimage circuit from Bangalore. Fly to Pune and visit Kolhapur Mahalakshmi (Ambabai), Jyotiba Temple, Tuljapur Tulja Bhavani, Akkalkot Swami Samarth Maharaj, and Pandharpur Vitthal-Rukmini Mandir with all meals and AC transport.',
   content: {
@@ -56,7 +56,7 @@ export const kolhapurPandharpurTuljapurAkkalkot3DayTourGuidePost: BlogPost = {
       'Flying via Pune eliminates 24+ hours of road/rail transit, keeping senior citizens fresh for early morning darshan.'
     ],
     summaryTable: {
-      title: '3-Day Kolhapur & Pandharpur Tour Package from Bangalore – Route & Schedule (2026)',
+      title: '3-Day Kolhapur & Pandharpur Tour Package from Bangalore – Route & Schedule (2027)',
       headers: ['Tour Day', 'Temples & Sightseeing Covered', 'Meals Included', 'Overnight Stay'],
       rows: [
         ['Day 1 (BLR → PNQ → Kolhapur)', 'Chhatrapati Shahu Palace, Jyotiba Temple, Shri Mahalakshmi (Ambabai) Temple', 'Dinner', 'Kolhapur'],

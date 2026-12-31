@@ -139,7 +139,7 @@ function renderSharedFooter() {
         </div>
       </div>
       <div style="max-width:1200px;margin:24px auto 0 auto;padding-top:16px;border-top:1px solid rgba(255,255,255,0.15);text-align:center;color:#9ca3af;font-size:0.75rem;">
-        &copy; 2026 Sai Samarth Tours. All Rights Reserved. Bangalore's Preferred Tour Operator.
+        &copy; 2027 Sai Samarth Tours. All Rights Reserved. Bangalore's Preferred Tour Operator.
       </div>
     </footer>
   `;

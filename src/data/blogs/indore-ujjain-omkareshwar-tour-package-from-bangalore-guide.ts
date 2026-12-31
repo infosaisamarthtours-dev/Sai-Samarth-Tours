@@ -4,7 +4,7 @@ export const indoreUjjainOmkareshwarTourPackageFromBangalorePost: BlogPost = {
   id: 'indore-ujjain-omkareshwar-tour-package-from-bangalore',
   title: 'Indore Ujjain Omkareshwar Tour Package from Bangalore: 3 & 4-Day Flight, Distance, Itinerary & Cost Guide',
   slug: 'indore-ujjain-omkareshwar-tour-package-from-bangalore',
-  seoTitle: 'Indore Ujjain Omkareshwar Tour Package from Bangalore (2026)',
+  seoTitle: 'Indore Ujjain Omkareshwar Tour Package from Bangalore (2027)',
   seoDescription: 'Book 3-Day Indore Ujjain Omkareshwar tour package from Bangalore with flights. Covers Mahakaleshwar Bhasma Aarti, Omkareshwar Jyotirlinga, distance & taxi guide.',
   excerpt: 'A comprehensive, pilgrim-tested guide to booking the best Indore Ujjain Omkareshwar tour package from Bangalore by flight. Explore the sacred twin Jyotirlingas of Madhya Pradesh—Shri Mahakaleshwar in Ujjain and Shri Omkareshwar on the holy Narmada River—with direct flights from Kempegowda Airport (BLR), 3-star AC hotels, pure veg satvik dining, Bhasma Aarti assistance, and complete distance, taxi fare, and 3 to 4-day itinerary breakdowns.',
   image: '/indore-ujjain-omkareshwar-tour-package-from-bangalore-1.webp',

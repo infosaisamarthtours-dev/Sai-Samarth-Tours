@@ -2,9 +2,9 @@ import { BlogPost } from './types';
 
 export const mahakalLokKaalBhairavHarsiddhiUjjainSeniorGuidePost: BlogPost = {
   id: 'mahakal-lok-corridor-kaal-bhairav-harsiddhi-ujjain-senior-citizen-guide',
-  title: 'Mahakal Lok Corridor, Kaal Bhairav, Harsiddhi Mata & Pitreshwar Hanuman: Ujjain–Indore Temple Guide (2026)',
+  title: 'Mahakal Lok Corridor, Kaal Bhairav, Harsiddhi Mata & Pitreshwar Hanuman: Ujjain–Indore Temple Guide (2027)',
   slug: 'mahakal-lok-corridor-kaal-bhairav-harsiddhi-ujjain-senior-citizen-guide',
-  seoTitle: 'Mahakal Lok Corridor, Kaal Bhairav & Harsiddhi Ujjain Guide (2026)',
+  seoTitle: 'Mahakal Lok Corridor, Kaal Bhairav & Harsiddhi Ujjain Guide (2027)',
   seoDescription: 'Explore Shri Mahakal Lok Corridor timings, e-cart access for seniors, Kaal Bhairav, Harsiddhi Shakti Peeth, Sandipani Ashram & Pitreshwar Hanuman on our Bangalore Ujjain tour.',
   excerpt: 'Beyond Mahakaleshwar Jyotirlinga, Ujjain and Indore are home to extraordinary Vedic shrines. Discover Shri Mahakal Lok Corridor evening illumination timings, battery cart access for senior citizens, Kaal Bhairav, Harsiddhi Mata Shakti Peeth, Sandipani Ashram, and Pitreshwar Hanuman Mandir.',
   content: {

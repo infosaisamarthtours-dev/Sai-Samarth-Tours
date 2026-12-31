@@ -2,17 +2,17 @@ import { BlogPost } from './types';
 
 export const shirdiSaiBabaTempleTimingsKakadAartiShaniShingnapurGuidePost: BlogPost = {
   id: 'shirdi-sai-baba-temple-timings-kakad-aarti-shani-shingnapur-yatra-guide',
-  title: 'Shirdi Sai Baba Temple Timings, 5 AM Kakad Aarti, Dwarakamai & Shani Shingnapur 2-Day Yatra Guide (2026)',
+  title: 'Shirdi Sai Baba Temple Timings, 5 AM Kakad Aarti, Dwarakamai & Shani Shingnapur 2-Day Yatra Guide (2027)',
   slug: 'shirdi-sai-baba-temple-timings-kakad-aarti-shani-shingnapur-yatra-guide',
-  seoTitle: 'Shirdi Sai Baba Temple Timings, Kakad Aarti & Shani Shingnapur Guide (2026)',
-  seoDescription: 'Complete 2026 Shirdi Sai Baba Samadhi Mandir timings, 5:00 AM Kakad Aarti protocol, Dwarakamai, Chavadi, Gurusthan & Shani Shingnapur 2-day yatra from Bangalore.',
+  seoTitle: 'Shirdi Sai Baba Temple Timings, Kakad Aarti & Shani Shingnapur Guide (2027)',
+  seoDescription: 'Complete 2027 Shirdi Sai Baba Samadhi Mandir timings, 5:00 AM Kakad Aarti protocol, Dwarakamai, Chavadi, Gurusthan & Shani Shingnapur 2-day yatra from Bangalore.',
   excerpt: 'Everything devotees from Bangalore need to know before entering Shri Sai Baba Samadhi Mandir in Shirdi. Explore daily aarti timings, 5:00 AM Kakad Aarti rules, must-visit shrines (Dwarakamai, Chavadi, Gurusthan), Shani Shingnapur dress code, and senior citizen facilities.',
   content: {
-    intro: 'Every year, millions of devotees travel from Bangalore and across Karnataka to seek the blessings of Shri Sai Baba at **Shirdi Samadhi Mandir**. While reaching Shirdi has become effortless thanks to direct flights from Kempegowda International Airport (BLR), experiencing a truly serene darshan—especially witnessing the sacred **early morning Kakad Aarti** and covering **Dwarakamai, Chavadi, Gurusthan, and Shani Shingnapur** within a compact 2-day weekend—requires accurate knowledge of temple timings and local protocols. Whether you are traveling with elderly parents or visiting Shirdi for the very first time, this complete 2026 pilgrim handbook walks you through every ritual, aarti slot, locker rule, and travel tip. To enjoy confirmed return flights, 3-star AC accommodation near the temple, pure vegetarian meals, VIP Darshan, and Kakad Aarti coordination in one seamless package, explore our [Shirdi Tour Package from Bangalore](/package/shirdi-tour-package-from-bangalore).',
+    intro: 'Every year, millions of devotees travel from Bangalore and across Karnataka to seek the blessings of Shri Sai Baba at **Shirdi Samadhi Mandir**. While reaching Shirdi has become effortless thanks to direct flights from Kempegowda International Airport (BLR), experiencing a truly serene darshan—especially witnessing the sacred **early morning Kakad Aarti** and covering **Dwarakamai, Chavadi, Gurusthan, and Shani Shingnapur** within a compact 2-day weekend—requires accurate knowledge of temple timings and local protocols. Whether you are traveling with elderly parents or visiting Shirdi for the very first time, this complete 2027 pilgrim handbook walks you through every ritual, aarti slot, locker rule, and travel tip. To enjoy confirmed return flights, 3-star AC accommodation near the temple, pure vegetarian meals, VIP Darshan, and Kakad Aarti coordination in one seamless package, explore our [Shirdi Tour Package from Bangalore](/package/shirdi-tour-package-from-bangalore).',
     sections: [
       {
         heading: '1. Shirdi Sai Baba Samadhi Mandir Daily Timings & Four Sacred Aartis',
-        subheading: 'Complete 2026 Temple Schedule from 4:30 AM Opening to 10:30 PM Shej Aarti',
+        subheading: 'Complete 2027 Temple Schedule from 4:30 AM Opening to 10:30 PM Shej Aarti',
         body: 'Managed by the Shri Saibaba Sansthan Trust (SSST), the Samadhi Mandir follows a disciplined daily rhythm centered around four traditional aartis:',
         image: '/shirdi-flight-tour-package-from-bangalore-3.webp',
         imageCaption: 'Devotees gather peacefully for sacred darshan and daily aarti at Shri Sai Baba Samadhi Mandir in Shirdi',
@@ -81,7 +81,7 @@ export const shirdiSaiBabaTempleTimingsKakadAartiShaniShingnapurGuidePost: BlogP
       'Sai Samarth Tours’ 1N/2D flight package includes direct BLR–SAG airfare, 3-star hotel, pure veg meals, VIP Darshan, and Kakad Aarti assistance.'
     ],
     summaryTable: {
-      title: 'Shirdi Samadhi Mandir Aarti & Darshan Timings Quick Reference (2026)',
+      title: 'Shirdi Samadhi Mandir Aarti & Darshan Timings Quick Reference (2027)',
       headers: ['Ritual / Shrine', 'Daily Timings', 'Pass / Entry Type', 'Key Highlights for Devotees'],
       rows: [
         ['Kakad Aarti (Morning)', '05:00 AM – 05:45 AM', 'Advance Pass (Assisted in Tour Package)', 'Sacred morning awakening hymns inside Samadhi Mandir'],

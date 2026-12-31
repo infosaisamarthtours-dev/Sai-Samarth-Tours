@@ -4,14 +4,14 @@ export const baliTourFromBangaloreGuidePost: BlogPost = {
   id: 'bali-tour-from-bangalore-guide',
   title: 'Bali Tour from Bangalore: Best Places, Travel Budget, Visa & Itinerary',
   slug: 'bali-tour-from-bangalore-best-places-budget-visa-itinerary',
-  seoTitle: 'Bali Tour from Bangalore: Best Places, Budget, Visa & Itinerary (2026)',
-  seoDescription: 'Complete 2026 Bali travel guide from Bangalore: Visa on Arrival (e-VoA), flights from BLR, Ubud rice terraces, Nusa Penida island, travel budget & 6-day itinerary.',
-  excerpt: 'Dreaming of emerald rice terraces, cliffside sea temples, and turquoise island waters? Discover the ultimate 2026 Bali travel guide from Bangalore covering e-VoA visa rules, BLR flights, Ubud jungle swings, Nusa Penida day tours, Tanah Lot sunsets, and a realistic budget breakdown.',
+  seoTitle: 'Bali Tour from Bangalore: Best Places, Budget, Visa & Itinerary (2027)',
+  seoDescription: 'Complete 2027 Bali travel guide from Bangalore: Visa on Arrival (e-VoA), flights from BLR, Ubud rice terraces, Nusa Penida island, travel budget & 6-day itinerary.',
+  excerpt: 'Dreaming of emerald rice terraces, cliffside sea temples, and turquoise island waters? Discover the ultimate 2027 Bali travel guide from Bangalore covering e-VoA visa rules, BLR flights, Ubud jungle swings, Nusa Penida day tours, Tanah Lot sunsets, and a realistic budget breakdown.',
   content: {
     intro: 'Affectionately known as the "Island of the Gods", Bali is a mesmerizing Indonesian tropical haven that holds a deeply cherished spiritual and cultural bond with Indian travelers. Adorned with thousand-year-old Hindu sea temples, terraced emerald rice fields in Ubud, dramatic volcanic calderas in Kintamani, and world-class surf beaches in Kuta and Seminyak, Bali feels both enchantingly exotic and spiritually familiar. For families, honeymooners, and friend groups departing from Bangalore, Bali represents the perfect international tropical vacation. Booking our all-inclusive [Bali Tour Package from Bangalore](/package/bali-tour-package-from-bangalore) or exploring our complete [International Tour Packages](/international-packages) bundles international flights from Kempegowda Airport (BLR), 4-star luxury resort stays with daily breakfast, private speedboat excursions to Nusa Penida, Tanjung Benoa water sports, and dedicated private AC transport.',
     sections: [
       {
-        heading: '1. Bali Visa & Entry Guidelines for Indian Citizens in 2026',
+        heading: '1. Bali Visa & Entry Guidelines for Indian Citizens in 2027',
         subheading: 'Electronic Visa on Arrival (e-VoA), Bali Tourist Levy & Simple Formalities',
         body: 'Entering Indonesia as an Indian passport holder is straightforward and frictionless with the modern digital immigration system.',
         image: '/bali-tour-package-from-bangalore.webp',

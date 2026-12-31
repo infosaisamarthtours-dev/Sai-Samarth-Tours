@@ -4,7 +4,7 @@ export const bestTimeToVisitKedarnathGuidePost: BlogPost = {
   id: 'best-time-to-visit-kedarnath-weather-temperature-things-to-do-guide',
   title: 'Best Time to Visit Kedarnath - Weather, Temperature & Things to Do in Kedarnath',
   slug: 'best-time-to-visit-kedarnath-weather-temperature-things-to-do-guide',
-  seoTitle: 'Best Time to Visit Kedarnath: Weather, Temp & Travel Guide (2026)',
+  seoTitle: 'Best Time to Visit Kedarnath: Weather, Temp & Travel Guide (2027)',
   seoDescription: 'Plan your Kedarnath Yatra: Best time to visit month-by-month, temperature & weather guide, opening dates, helicopter booking & things to do from Bangalore.',
   excerpt: 'Complete guide to the best time to visit Kedarnath: monthly weather and temperature analysis, summer vs autumn seasons, opening & closing dates, helicopter booking, trekking tips, and yatra packages from Bangalore.',
   content: {

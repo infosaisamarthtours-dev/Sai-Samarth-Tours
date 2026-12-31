@@ -4,7 +4,7 @@ export const shirdiVipDarshanGuidePost: BlogPost = {
   id: 'shirdi-vip-darshan-guide-2026',
   title: 'Ultimate Guide to Shirdi Sai Baba VIP Darshan & 3 Jyotirlingas Yatra from Bangalore',
   slug: 'shirdi-vip-darshan-guide-2026',
-  seoTitle: 'Shirdi VIP Darshan Guide 2026 & 3 Jyotirlinga Tour from Bangalore',
+  seoTitle: 'Shirdi VIP Darshan Guide 2027 & 3 Jyotirlinga Tour from Bangalore',
   seoDescription: 'Comprehensive guide to Shirdi Sai Baba VIP darshan passes, Kakad Aarti booking, and 3 Jyotirlingas yatra (Trimbakeshwar, Bhimashankar, Grishneshwar) with direct flights from Bangalore.',
   excerpt: 'Planning your sacred yatra to Shirdi, Bhimashankar, Trimbakeshwar, and Grishneshwar? Discover insider secrets on VIP darshan passes, direct flights from Bangalore, Kakad Aarti timings, and senior-friendly travel tips.',
   content: {

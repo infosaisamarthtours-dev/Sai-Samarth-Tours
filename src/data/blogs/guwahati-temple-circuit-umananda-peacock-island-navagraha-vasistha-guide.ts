@@ -2,13 +2,13 @@ import { BlogPost } from './types';
 
 export const guwahatiTempleCircuitUmanandaNavagrahaVasisthaGuidePost: BlogPost = {
   id: 'guwahati-temple-circuit-umananda-peacock-island-navagraha-vasistha-guide',
-  title: 'Guwahati Sacred Temple Circuit: Umananda Peacock Island, Navagraha, Vasistha Ashram & Balaji Guide (2026)',
+  title: 'Guwahati Sacred Temple Circuit: Umananda Peacock Island, Navagraha, Vasistha Ashram & Balaji Guide (2027)',
   slug: 'guwahati-temple-circuit-umananda-peacock-island-navagraha-vasistha-guide',
-  seoTitle: 'Guwahati Temple Circuit: Umananda Island, Navagraha & Vasistha Guide (2026)',
+  seoTitle: 'Guwahati Temple Circuit: Umananda Island, Navagraha & Vasistha Guide (2027)',
   seoDescription: 'Explore Guwahati’s top temples beyond Kamakhya: Umananda Temple Peacock Island ferry timings, Navagraha Temple, Vasistha Ashram & Balaji Temple on our 2-day Bangalore flight tour.',
   excerpt: 'Visiting Maa Kamakhya Temple in Guwahati? Discover the four sacred shrines that complete the Assam pilgrimage circuit—Umananda Shiva Temple on Peacock Island in the Brahmaputra River, ancient Navagraha Temple, serene Vasistha Ashram, and Tirupati Balaji Temple.',
   content: {
-    intro: 'While **Maa Kamakhya Shakti Peeth** atop Nilachal Hill is the spiritual crown jewel of Assam, ancient tradition teaches that a Guwahati pilgrimage is truly fulfilled when devotees also worship the surrounding Shiva, Shakti, and Vedic shrines nestled along the Brahmaputra valley. Remarkably, all of Guwahati’s foremost sacred landmarks—**Umananda Temple on Peacock Island**, **Vasistha Ashram**, **Purva Tirupati Shri Balaji Temple**, and **Navagraha Temple**—can be covered comfortably alongside Maa Kamakhya in a single **1 Night / 2 Days direct flight itinerary from Bangalore**. This 2026 temple circuit guide details ferry schedules, temple significance, and transit logistics so your family experiences every blessing smoothly on our [Kamakhya Temple Tour Package from Bangalore](/package/kamakhya-temple-tour-package-from-bangalore).',
+    intro: 'While **Maa Kamakhya Shakti Peeth** atop Nilachal Hill is the spiritual crown jewel of Assam, ancient tradition teaches that a Guwahati pilgrimage is truly fulfilled when devotees also worship the surrounding Shiva, Shakti, and Vedic shrines nestled along the Brahmaputra valley. Remarkably, all of Guwahati’s foremost sacred landmarks—**Umananda Temple on Peacock Island**, **Vasistha Ashram**, **Purva Tirupati Shri Balaji Temple**, and **Navagraha Temple**—can be covered comfortably alongside Maa Kamakhya in a single **1 Night / 2 Days direct flight itinerary from Bangalore**. This 2027 temple circuit guide details ferry schedules, temple significance, and transit logistics so your family experiences every blessing smoothly on our [Kamakhya Temple Tour Package from Bangalore](/package/kamakhya-temple-tour-package-from-bangalore).',
     sections: [
       {
         heading: '1. Umananda Shiva Temple on Peacock Island (World’s Smallest Inhabited River Island)',

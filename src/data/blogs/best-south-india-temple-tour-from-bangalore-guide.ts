@@ -4,8 +4,8 @@ export const bestSouthIndiaTempleTourFromBangaloreGuidePost: BlogPost = {
   id: 'best-south-india-temple-tour-from-bangalore-guide',
   title: 'Best South India Temple Tour from Bangalore: Rameshwaram, Madurai & Kanyakumari',
   slug: 'best-south-india-temple-tour-from-bangalore-guide',
-  seoTitle: 'South India Temple Tour from Bangalore (2026) | Sai Samarth Tours',
-  seoDescription: 'Complete 2026 travel guide for the best South India temple tour from Bangalore covering Madurai Meenakshi, Rameshwaram 22 Theerthams, and Kanyakumari. Itinerary, flights, trains, and VIP darshan.',
+  seoTitle: 'South India Temple Tour from Bangalore (2027) | Sai Samarth Tours',
+  seoDescription: 'Complete 2027 travel guide for the best South India temple tour from Bangalore covering Madurai Meenakshi, Rameshwaram 22 Theerthams, and Kanyakumari. Itinerary, flights, trains, and VIP darshan.',
   excerpt: 'A comprehensive pilgrimage guide to South India’s most revered spiritual circuit: Madurai Meenakshi Amman, Rameshwaram Ramanathaswamy Jyotirlinga with 22 Theertham bathing, and Kanyakumari sunrise. Includes flight connectivity, 5-day itinerary, dress codes, and pure veg dining.',
   content: {
     intro: 'The sacred southern triangle of Tamil Nadu—**Madurai, Rameshwaram, and Kanyakumari**—represents the spiritual soul of South India. Connecting the celestial grace of Goddess Meenakshi, the purifying Char Dham Jyotirlinga of Lord Shiva at Rameshwaram, and the divine land’s end at Kanyakumari where three oceans converge, this sacred circuit is the gold standard of temple pilgrimages for devotees departing from Karnataka. Booking an all-inclusive [Rameshwaram Madurai Kanyakumari Tour Package from Bangalore](/package/rameshwaram-madurai-kanyakumari-tour-package-from-bangalore) or our flagship [South India Yatra Bus Tour](/package/south-india-yatra-bus-tour-from-bangalore) ensures comfortable transit, pre-arranged temple darshans, verified 3-star AC hotels, and pure vegetarian meals throughout your journey.',

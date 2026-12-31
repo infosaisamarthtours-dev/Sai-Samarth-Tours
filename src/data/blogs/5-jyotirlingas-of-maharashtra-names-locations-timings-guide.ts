@@ -4,7 +4,7 @@ export const fiveJyotirlingasOfMaharashtraGuidePost: BlogPost = {
   id: '5-jyotirlingas-of-maharashtra-names-locations-timings-guide',
   title: '5 Jyotirlingas of Maharashtra - Jyotirlingas Names, Places, Locations & Timings',
   slug: '5-jyotirlingas-of-maharashtra-names-locations-timings-guide',
-  seoTitle: '5 Jyotirlingas of Maharashtra: Names, Locations & Timings (2026)',
+  seoTitle: '5 Jyotirlingas of Maharashtra: Names, Locations & Timings (2027)',
   seoDescription: 'Complete guide to the 5 Jyotirlingas of Maharashtra: Trimbakeshwar, Bhimashankar, Grishneshwar, Parli Vaijnath & Aundha Nagnath with timings, routes & tours from Bangalore.',
   excerpt: 'Discover the 5 sacred Jyotirlingas of Maharashtra: Trimbakeshwar, Bhimashankar, Grishneshwar, Parli Vaijnath, and Aundha Nagnath. Complete guide with names, exact locations, temple timings, dress codes, circuit itineraries, and flight packages from Bangalore.',
   content: {

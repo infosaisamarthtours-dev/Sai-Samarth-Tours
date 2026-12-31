@@ -4,8 +4,8 @@ export const kamakhyaTempleGuwahatiTravelGuidePost: BlogPost = {
   id: 'kamakhya-temple-guwahati-travel-guide',
   title: 'Kamakhya Temple Guwahati Travel Guide: Darshan, Best Time to Visit & Trip Planning',
   slug: 'kamakhya-temple-guwahati-travel-guide-darshan-tips',
-  seoTitle: 'Kamakhya Temple Guwahati Travel Guide: Darshan, Best Time & Planning (2026)',
-  seoDescription: 'Complete 2026 travel guide for Maa Kamakhya Temple in Guwahati, Assam: VIP darshan passes, Garbhagriha spring water rituals, best season, Ambubachi Mela, and trip planning from Bangalore.',
+  seoTitle: 'Kamakhya Temple Guwahati Travel Guide: Darshan, Best Time & Planning (2027)',
+  seoDescription: 'Complete 2027 travel guide for Maa Kamakhya Temple in Guwahati, Assam: VIP darshan passes, Garbhagriha spring water rituals, best season, Ambubachi Mela, and trip planning from Bangalore.',
   excerpt: 'A comprehensive pilgrim’s handbook for visiting Maa Kamakhya Temple on Nilachal Hill in Guwahati. Discover official VIP darshan ticket rules, Garbhagriha rituals, dress code, best months to visit, Ambubachi Mela insights, and complete flight itinerary planning from Bangalore.',
   content: {
     intro: 'Perched high atop Nilachal Hill overlooking the mighty Brahmaputra River in Guwahati, Assam, **Maa Kamakhya Temple** is the supreme epicenter of Tantric Shakti worship in Sanatana Dharma. As the legendary crown jewel among the 51 sacred Shakti Peethas, it enshrines the sacred Yoni Peeth of Goddess Sati, embodying the primordial source of cosmic creation, fertility, and divine feminine energy. Devotees from across India—especially pilgrims travelling from Bangalore—undertake this auspicious yatra seeking spiritual rejuvenation, relief from persistent life obstacles, and divine blessings. Booking our all-inclusive [Kamakhya Temple Tour Package from Bangalore](/package/kamakhya-temple-tour-package-from-bangalore) or exploring broader [Pilgrimage Tour Packages from Bangalore](/pilgrimage-tour-packages) guarantees priority darshan coordination, direct flight connectivity from Kempegowda Airport, verified 3-star AC hotel stays, and pure vegetarian meals.',

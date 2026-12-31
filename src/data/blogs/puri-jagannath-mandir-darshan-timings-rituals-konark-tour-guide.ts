@@ -2,9 +2,9 @@ import { BlogPost } from './types';
 
 export const puriJagannathMandirDarshanTimingsKonarkTourGuidePost: BlogPost = {
   id: 'puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide',
-  title: 'Puri Jagannath Mandir Darshan, Temple Timings, Daily Rituals & Konark Tour Guide (2026)',
+  title: 'Puri Jagannath Mandir Darshan, Temple Timings, Daily Rituals & Konark Tour Guide (2027)',
   slug: 'puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide',
-  seoTitle: 'Puri Jagannath Mandir Darshan Guide: Timings, Rituals & Konark Tour (2026)',
+  seoTitle: 'Puri Jagannath Mandir Darshan Guide: Timings, Rituals & Konark Tour (2027)',
   seoDescription: 'Plan your divine darshan at Puri Jagannath Mandir. Daily temple timings, Mangala Alati, Mahaprasad Ananda Bazar rules, dress code, stay near Puri temple & Konark day trip.',
   excerpt: 'A complete spiritual guide to visiting the sacred Shree Jagannath Mandir in Puri. Discover daily temple opening hours, morning Mangala Alati and Sandhya Alati rituals, strict devotee dress codes, Mahaprasad tasting, and how to combine your pilgrimage with the UNESCO Konark Sun Temple.',
   content: {

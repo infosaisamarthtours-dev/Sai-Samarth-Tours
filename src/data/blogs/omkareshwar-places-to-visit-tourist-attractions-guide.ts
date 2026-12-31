@@ -4,7 +4,7 @@ export const omkareshwarPlacesToVisitGuidePost: BlogPost = {
   id: 'places-to-visit-in-omkareshwar-jyotirlinga-temple-attractions-guide',
   title: 'Places to Visit In Omkareshwar Jyotirlinga Temple - Tourist Attractions and Things to Do',
   slug: 'places-to-visit-in-omkareshwar-jyotirlinga-temple-attractions-guide',
-  seoTitle: 'Places to Visit in Omkareshwar Jyotirlinga: Attractions & Things to Do (2026)',
+  seoTitle: 'Places to Visit in Omkareshwar Jyotirlinga: Attractions & Things to Do (2027)',
   seoDescription: 'Complete travel guide to places to visit in Omkareshwar Jyotirlinga: Mandhata Island, Mamleshwar temple, Narmada Ghats, Parikrama, boating & tours from Bangalore.',
   excerpt: 'Explore top places to visit in Omkareshwar Jyotirlinga and top things to do: sacred Mandhata Island, Mamleshwar temple, Jhula Pul, Narmada boating, holy Parikrama, and flight packages from Bangalore.',
   content: {

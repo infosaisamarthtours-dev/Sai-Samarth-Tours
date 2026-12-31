@@ -4,7 +4,7 @@ export const puriJagannathTourPackageFromBangalorePost: BlogPost = {
   id: 'puri-jagannath-tour-package-from-bangalore',
   title: 'Puri Jagannath Tour Package from Bangalore: 3-Day Flight, Darshan, Konark & Cost Guide',
   slug: 'puri-jagannath-tour-package-from-bangalore',
-  seoTitle: 'Puri Jagannath Tour Package from Bangalore: 3-Day Flight Guide (2026)',
+  seoTitle: 'Puri Jagannath Tour Package from Bangalore: 3-Day Flight Guide (2027)',
   seoDescription: 'Book 3-Day Puri Jagannath tour package from Bangalore by flight. Complete Puri temple darshan, Konark Sun Temple, Bhubaneswar, 3-star AC hotel & all meals.',
   excerpt: 'A comprehensive guide to booking the best Puri Jagannath tour package from Bangalore by flight. Explore the sacred Char Dham abode of Lord Jagannath in Puri, UNESCO World Heritage Konark Sun Temple, and ancient Bhubaneswar with direct flights from Kempegowda Airport (BLR), verified 3-star AC hotels, pure veg buffet meals, and priority darshan coordination.',
   content: {

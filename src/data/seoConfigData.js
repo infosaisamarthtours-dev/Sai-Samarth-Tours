@@ -1234,10 +1234,10 @@ export const BLOG_PAGES_SEO = {
       'mahashivratri ujjain tour from bangalore',
       'what to wear in mahakaleshwar temple ujjain'
     ],
-    title: 'Best Time to Visit Ujjain & Omkareshwar: Weather & Season Guide (2026)',
+    title: 'Best Time to Visit Ujjain & Omkareshwar: Weather & Season Guide (2027)',
     description: 'Planning Ujjain Mahakaleshwar & Omkareshwar from Bangalore? Discover the best season (Oct–Mar), Shravan & Mahashivratri crowd tips, monthly weather & 2N/3D flight package (₹32,999/-).',
     canonical: 'https://saisamarthtours.com/blog/best-time-to-visit-ujjain-omkareshwar-weather-shravan-mahashivratri-guide',
-    ogTitle: 'Best Time to Visit Ujjain & Omkareshwar: Weather & Season Guide (2026)',
+    ogTitle: 'Best Time to Visit Ujjain & Omkareshwar: Weather & Season Guide (2027)',
     ogDescription: 'Month-by-month weather, Shravan & Mahashivratri crowd advice, and packing checklist for your Ujjain Omkareshwar flight tour from Bangalore.',
     ogImage: '/omkareshwar-jyotirlinga-temple-narmada-river.webp',
     ogType: 'article',
@@ -1247,15 +1247,15 @@ export const BLOG_PAGES_SEO = {
     path: '/blog/kamakhya-temple-vip-darshan-pass-timings-bangalore-flight-guide',
     primaryKeyword: 'kamakhya temple vip darshan pass and timings',
     secondaryKeywords: [
-      'kamakhya temple timings 2026',
+      'kamakhya temple timings 2027',
       'bangalore to guwahati kamakhya flight',
       'kamakhya temple tour package from bangalore',
       'nilachal hill kamakhya darshan queue'
     ],
-    title: 'Kamakhya Temple VIP Darshan Pass, Timings & Bangalore Flight Guide (2026)',
-    description: 'Complete 2026 guide to Maa Kamakhya Temple VIP darshan pass, daily opening timings, Nilachal Hill dress code, and 1N/2D Kamakhya tour package from Bangalore (₹32,999/-).',
+    title: 'Kamakhya Temple VIP Darshan Pass, Timings & Bangalore Flight Guide (2027)',
+    description: 'Complete 2027 guide to Maa Kamakhya Temple VIP darshan pass, daily opening timings, Nilachal Hill dress code, and 1N/2D Kamakhya tour package from Bangalore (₹32,999/-).',
     canonical: 'https://saisamarthtours.com/blog/kamakhya-temple-vip-darshan-pass-timings-bangalore-flight-guide',
-    ogTitle: 'Kamakhya Temple VIP Darshan Pass, Timings & Bangalore Flight Guide (2026)',
+    ogTitle: 'Kamakhya Temple VIP Darshan Pass, Timings & Bangalore Flight Guide (2027)',
     ogDescription: 'Plan a serene pilgrimage to Maa Kamakhya Shakti Peeth in Guwahati from Bangalore with official darshan hours and direct flight package tips.',
     ogImage: '/kamakhya-temple-guwahati-nilachal-hill.webp',
     ogType: 'article',
@@ -1270,10 +1270,10 @@ export const BLOG_PAGES_SEO = {
       'purva tirupati balaji temple guwahati',
       '2 day kamakhya guwahati itinerary from bangalore'
     ],
-    title: 'Guwahati Temple Circuit: Umananda Island, Navagraha & Vasistha Guide (2026)',
+    title: 'Guwahati Temple Circuit: Umananda Island, Navagraha & Vasistha Guide (2027)',
     description: 'Explore Guwahati’s top temples beyond Kamakhya: Umananda Temple Peacock Island ferry timings, Navagraha Temple, Vasistha Ashram & Balaji Temple on our 2-day Bangalore flight tour.',
     canonical: 'https://saisamarthtours.com/blog/guwahati-temple-circuit-umananda-peacock-island-navagraha-vasistha-guide',
-    ogTitle: 'Guwahati Temple Circuit: Umananda Island, Navagraha & Vasistha Guide (2026)',
+    ogTitle: 'Guwahati Temple Circuit: Umananda Island, Navagraha & Vasistha Guide (2027)',
     ogDescription: 'Complete Brahmaputra Peacock Island ferry and temple circuit guide for Bangalore pilgrims visiting Maa Kamakhya Temple.',
     ogImage: '/guwahati-umananda-temple-peacock-island.webp',
     ogType: 'article',
@@ -1288,11 +1288,11 @@ export const BLOG_PAGES_SEO = {
       'ujjain omkareshwar 3 day tour cost from bangalore',
       'indore ujjain omkareshwar tour package from bangalore'
     ],
-    title: 'Bangalore to Ujjain Omkareshwar: Flight vs Train Cost & Guide (2026)',
+    title: 'Bangalore to Ujjain Omkareshwar: Flight vs Train Cost & Guide (2027)',
     description: 'Compare Bangalore to Ujjain & Omkareshwar direct flights via Indore (IDR) vs trains. Check travel duration, cab fares, and our all-inclusive 2N/3D package at ₹32,999/-.',
     canonical: 'https://saisamarthtours.com/blog/bangalore-to-ujjain-omkareshwar-flight-vs-train-cost-itinerary-guide',
-    ogTitle: 'Bangalore to Ujjain Omkareshwar: Flight vs Train Cost & Guide (2026)',
-    ogDescription: 'Transparent 2026 comparison of direct BLR-IDR flights vs trains for visiting Mahakaleshwar and Omkareshwar Jyotirlingas.',
+    ogTitle: 'Bangalore to Ujjain Omkareshwar: Flight vs Train Cost & Guide (2027)',
+    ogDescription: 'Transparent 2027 comparison of direct BLR-IDR flights vs trains for visiting Mahakaleshwar and Omkareshwar Jyotirlingas.',
     ogImage: '/indore-ujjain-omkareshwar-tour-package-from-bangalore-3.webp',
     ogType: 'article',
     h1: 'Bangalore to Ujjain & Omkareshwar Flight vs Train: Travel Time, Cost & 3-Day Tour Guide'
@@ -1306,10 +1306,10 @@ export const BLOG_PAGES_SEO = {
       'pitreshwar hanuman mandir indore',
       'khajrana ganesh temple indore'
     ],
-    title: 'Mahakal Lok Corridor, Kaal Bhairav & Harsiddhi Ujjain Guide (2026)',
+    title: 'Mahakal Lok Corridor, Kaal Bhairav & Harsiddhi Ujjain Guide (2027)',
     description: 'Explore Shri Mahakal Lok Corridor timings, e-cart access for seniors, Kaal Bhairav, Harsiddhi Shakti Peeth, Sandipani Ashram & Pitreshwar Hanuman on our Bangalore Ujjain tour.',
     canonical: 'https://saisamarthtours.com/blog/mahakal-lok-corridor-kaal-bhairav-harsiddhi-ujjain-senior-citizen-guide',
-    ogTitle: 'Mahakal Lok Corridor, Kaal Bhairav & Harsiddhi Ujjain Guide (2026)',
+    ogTitle: 'Mahakal Lok Corridor, Kaal Bhairav & Harsiddhi Ujjain Guide (2027)',
     ogDescription: 'Senior-friendly temple sightseeing guide across Ujjain and Indore beyond Mahakaleshwar Jyotirlinga.',
     ogImage: '/mahakal-lok-corridor-ujjain-night.webp',
     ogType: 'article',
@@ -1324,10 +1324,10 @@ export const BLOG_PAGES_SEO = {
       'mahalaxmi ambabai temple kolhapur tour',
       'pandharpur vitthal rukmini tour from bangalore'
     ],
-    title: 'Kolhapur Pandharpur Tour Package from Bangalore: 3-Day Itinerary (2026)',
+    title: 'Kolhapur Pandharpur Tour Package from Bangalore: 3-Day Itinerary (2027)',
     description: 'Plan your 2N/3D Kolhapur & Pandharpur tour package from Bangalore via Pune flight (₹23,999/-). Covers Mahalaxmi Ambabai, Jyotiba, Tulja Bhavani, Akkalkot Swami Samarth & Vitthal-Rukmini.',
     canonical: 'https://saisamarthtours.com/blog/kolhapur-mahalaxmi-tuljapur-akkalkot-pandharpur-3-day-tour-from-bangalore',
-    ogTitle: 'Kolhapur Pandharpur Tour Package from Bangalore: 3-Day Itinerary (2026)',
+    ogTitle: 'Kolhapur Pandharpur Tour Package from Bangalore: 3-Day Itinerary (2027)',
     ogDescription: 'Complete 3-day Maharashtra Shakti Peeth & Saint pilgrimage circuit from Bangalore via Pune Airport.',
     ogImage: '/kolhapur-pandharpur-tour-package-from-bangalore-1.webp',
     ogType: 'article',
@@ -1342,10 +1342,10 @@ export const BLOG_PAGES_SEO = {
       'akkalkot swami samarth temple timings',
       'tulja bhavani temple tuljapur timings'
     ],
-    title: 'Kolhapur Mahalaxmi & Pandharpur Vitthal Temple Timings & Dress Code (2026)',
-    description: 'Updated 2026 darshan timings, aarti schedule, dress code & senior citizen tips for Kolhapur Mahalaxmi, Tulja Bhavani, Akkalkot Swami Samarth & Pandharpur Vitthal-Rukmini Mandir.',
+    title: 'Kolhapur Mahalaxmi & Pandharpur Vitthal Temple Timings & Dress Code (2027)',
+    description: 'Updated 2027 darshan timings, aarti schedule, dress code & senior citizen tips for Kolhapur Mahalaxmi, Tulja Bhavani, Akkalkot Swami Samarth & Pandharpur Vitthal-Rukmini Mandir.',
     canonical: 'https://saisamarthtours.com/blog/kolhapur-mahalaxmi-pandharpur-vitthal-rukmini-temple-timings-darshan-guide',
-    ogTitle: 'Kolhapur Mahalaxmi & Pandharpur Vitthal Temple Timings & Dress Code (2026)',
+    ogTitle: 'Kolhapur Mahalaxmi & Pandharpur Vitthal Temple Timings & Dress Code (2027)',
     ogDescription: 'Essential temple timings, aarti schedules, and darshan protocols for your Kolhapur, Tuljapur, Akkalkot, and Pandharpur pilgrimage.',
     ogImage: '/kolhapur-pandharpur-tour-package-from-bangalore-3.webp',
     ogType: 'article',
@@ -1361,11 +1361,11 @@ export const BLOG_PAGES_SEO = {
       'shirdi kakad aarti tour package from bangalore',
       'shirdi tour package from bangalore cost'
     ],
-    title: 'Bangalore to Shirdi Flight vs Train vs Bus: Cost & Package Guide (2026)',
+    title: 'Bangalore to Shirdi Flight vs Train vs Bus: Cost & Package Guide (2027)',
     description: 'Compare Bangalore to Shirdi direct flight, train & bus travel time, ticket cost, and 1N/2D all-inclusive Shirdi tour package price (₹19,999/-) with Kakad Aarti & VIP Darshan.',
     canonical: 'https://saisamarthtours.com/blog/bangalore-to-shirdi-flight-vs-train-bus-cost-kakad-aarti-guide',
-    ogTitle: 'Bangalore to Shirdi Flight vs Train vs Bus: Cost & Package Guide (2026)',
-    ogDescription: 'Full 2026 cost and travel time comparison between direct BLR-SAG flights, trains, and sleeper buses for your Shirdi Sai Baba pilgrimage.',
+    ogTitle: 'Bangalore to Shirdi Flight vs Train vs Bus: Cost & Package Guide (2027)',
+    ogDescription: 'Full 2027 cost and travel time comparison between direct BLR-SAG flights, trains, and sleeper buses for your Shirdi Sai Baba pilgrimage.',
     ogImage: '/shirdi-flight-tour-package-from-bangalore-2.webp',
     ogType: 'article',
     h1: 'Bangalore to Shirdi Flight vs Train vs Bus: Complete Cost, Travel Time & Kakad Aarti Package Guide'
@@ -1378,12 +1378,12 @@ export const BLOG_PAGES_SEO = {
       'shirdi to shani shingnapur distance and cab',
       'dwarakamai chavadi gurusthan shirdi guide',
       'shirdi senior citizen tour package from bangalore',
-      'shirdi sai baba samadhi mandir timings 2026'
+      'shirdi sai baba samadhi mandir timings 2027'
     ],
-    title: 'Shirdi Sai Baba Temple Timings, Kakad Aarti & Shani Shingnapur Guide (2026)',
-    description: 'Complete 2026 Shirdi Sai Baba Samadhi Mandir timings, 5:00 AM Kakad Aarti protocol, Dwarakamai, Chavadi, Gurusthan & Shani Shingnapur 2-day yatra from Bangalore.',
+    title: 'Shirdi Sai Baba Temple Timings, Kakad Aarti & Shani Shingnapur Guide (2027)',
+    description: 'Complete 2027 Shirdi Sai Baba Samadhi Mandir timings, 5:00 AM Kakad Aarti protocol, Dwarakamai, Chavadi, Gurusthan & Shani Shingnapur 2-day yatra from Bangalore.',
     canonical: 'https://saisamarthtours.com/blog/shirdi-sai-baba-temple-timings-kakad-aarti-shani-shingnapur-yatra-guide',
-    ogTitle: 'Shirdi Sai Baba Temple Timings, Kakad Aarti & Shani Shingnapur Guide (2026)',
+    ogTitle: 'Shirdi Sai Baba Temple Timings, Kakad Aarti & Shani Shingnapur Guide (2027)',
     ogDescription: 'Plan your 2-day Shirdi yatra from Bangalore with daily Samadhi Mandir aarti timings, Shani Shingnapur distance, and senior citizen darshan tips.',
     ogImage: '/shirdi-flight-tour-package-from-bangalore-3.webp',
     ogType: 'article',
@@ -1402,10 +1402,10 @@ export const BLOG_PAGES_SEO = {
       'mahakaleshwar ujjain to omkareshwar',
       'ujjain omkareshwar mahakaleshwar'
     ],
-    title: 'Ujjain Mahakaleshwar to Omkareshwar: Distance, Route & Cab Guide (2026)',
+    title: 'Ujjain Mahakaleshwar to Omkareshwar: Distance, Route & Cab Guide (2027)',
     description: 'Planning travel from Mahakaleshwar Ujjain to Omkareshwar? Exact distance (140 km), travel time, cab fare, road route via Indore, bus options & 3-day MP Jyotirlinga itinerary.',
     canonical: 'https://saisamarthtours.com/blog/ujjain-mahakaleshwar-to-omkareshwar-distance-route-travel-guide',
-    ogTitle: 'Ujjain Mahakaleshwar to Omkareshwar: Distance, Route & Cab Guide (2026)',
+    ogTitle: 'Ujjain Mahakaleshwar to Omkareshwar: Distance, Route & Cab Guide (2027)',
     ogDescription: 'Complete road transit guide between Mahakaleshwar Temple Ujjain and Omkareshwar Jyotirlinga with cab fares, highway routes via Indore, and 3-day MP package itinerary.',
     ogImage: '/indore-ujjain-omkareshwar-tour-package-from-bangalore-1.webp',
     ogType: 'article',
@@ -1423,10 +1423,10 @@ export const BLOG_PAGES_SEO = {
       'ujjain mahakaleshwar omkareshwar tour package',
       'ujjain mahakaleshwar to omkareshwar distance'
     ],
-    title: 'Mahakaleshwar Temple Ujjain: Timings, Darshan & Omkareshwar Yatra (2026)',
-    description: 'Plan your Mahakaleshwar temple Ujjain darshan with latest 2026 temple timings, Bhasma Aarti booking rules, VIP entry, Mahakal Lok & Omkareshwar tour package from Bangalore.',
+    title: 'Mahakaleshwar Temple Ujjain: Timings, Darshan & Omkareshwar Yatra (2027)',
+    description: 'Plan your Mahakaleshwar temple Ujjain darshan with latest 2027 temple timings, Bhasma Aarti booking rules, VIP entry, Mahakal Lok & Omkareshwar tour package from Bangalore.',
     canonical: 'https://saisamarthtours.com/blog/mahakaleshwar-temple-ujjain-darshan-timings-omkareshwar-yatra-guide',
-    ogTitle: 'Mahakaleshwar Temple Ujjain: Timings, Darshan & Omkareshwar Yatra (2026)',
+    ogTitle: 'Mahakaleshwar Temple Ujjain: Timings, Darshan & Omkareshwar Yatra (2027)',
     ogDescription: 'Complete devotee guide for Mahakaleshwar Temple Ujjain timings, VIP darshan passes, Bhasma Aarti protocol, and Omkareshwar Jyotirlinga tour package from Bangalore.',
     ogImage: '/indore-ujjain-omkareshwar-tour-package-from-bangalore-2.webp',
     ogType: 'article',
@@ -1444,7 +1444,7 @@ export const BLOG_PAGES_SEO = {
       'stay at puri jagannath',
       'puri jagannath mandir'
     ],
-    title: 'Jagannath Puri Accommodation Guide: Bhakta Niwas & Stay Near Puri Temple (2026)',
+    title: 'Jagannath Puri Accommodation Guide: Bhakta Niwas & Stay Near Puri Temple (2027)',
     description: 'Looking for accommodation near Jagannath Puri Temple? Complete guide to Puri Jagannath Bhakta Niwas booking, rooms near Puri Jagannath Mandir, 3-star AC hotels & Bangalore package stays.',
     canonical: 'https://saisamarthtours.com/blog/jagannath-puri-accommodation-rooms-stay-near-temple-guide',
     ogTitle: 'Jagannath Puri Accommodation Guide: Bhakta Niwas & Stay Near Puri Temple',
@@ -1465,14 +1465,14 @@ export const BLOG_PAGES_SEO = {
       'stay near puri jagannath temple',
       'rooms near puri jagannath temple'
     ],
-    title: 'Puri Jagannath Mandir Darshan Guide: Timings, Rituals & Konark Tour (2026)',
+    title: 'Puri Jagannath Mandir Darshan Guide: Timings, Rituals & Konark Tour (2027)',
     description: 'Plan your divine darshan at Puri Jagannath Mandir. Daily temple timings, Mangala Alati, Mahaprasad Ananda Bazar rules, dress code, stay near Puri temple & Konark day trip.',
     canonical: 'https://saisamarthtours.com/blog/puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide',
-    ogTitle: 'Puri Jagannath Mandir Darshan Guide: Timings, Rituals & Konark Tour (2026)',
+    ogTitle: 'Puri Jagannath Mandir Darshan Guide: Timings, Rituals & Konark Tour (2027)',
     ogDescription: 'A complete spiritual guide to visiting the sacred Shree Jagannath Mandir in Puri. Daily opening hours, aarti rituals, dress code, and UNESCO Konark Sun Temple excursion.',
     ogImage: '/puri-jagannath-konark-tour-package-from-bangalore-2.webp',
     ogType: 'article',
-    h1: 'Puri Jagannath Mandir Darshan, Temple Timings, Daily Rituals & Konark Tour Guide (2026)'
+    h1: 'Puri Jagannath Mandir Darshan, Temple Timings, Daily Rituals & Konark Tour Guide (2027)'
   },
   'puri-jagannath-tour-package-from-bangalore': {
     path: '/blog/puri-jagannath-tour-package-from-bangalore',
@@ -1554,7 +1554,7 @@ export const BLOG_PAGES_SEO = {
     primaryKeyword: 'best time to visit kedarnath',
     secondaryKeywords: [
       'kedarnath weather and temperature',
-      'kedarnath opening dates 2026',
+      'kedarnath opening dates 2027',
       'kedarnath helicopter booking tips',
       'worst time to visit kedarnath'
     ],
@@ -1879,7 +1879,7 @@ export const BLOG_PAGES_SEO = {
     secondaryKeywords: [
       'bangalore to thailand flight cost',
       'bangkok pattaya 5 days itinerary',
-      'thailand visa for indian citizens 2026',
+      'thailand visa for indian citizens 2027',
       'coral island speedboat tour advice'
     ],
     title: 'Thailand Tour Package from Bangalore: Budget, Visa, Flights & 5-Day Guide',
@@ -2118,6 +2118,26 @@ export const BLOG_PAGES_SEO = {
     ogImage: '/kashi-ayodhya-prayagraj-tour-package-from-bangalore.webp',
     ogType: 'article',
     h1: 'Prayagraj Triveni Sangam & Ayodhya Ramayana Heritage: Route, Rituals & Travel Guide'
+  },
+  'ujjain-omkareshwar-3-day-itinerary-hotels-dress-code-food-guide-bangalore': {
+    path: '/blog/ujjain-omkareshwar-3-day-itinerary-hotels-dress-code-food-guide-bangalore',
+    primaryKeyword: 'ujjain omkareshwar 3 day itinerary from bangalore',
+    secondaryKeywords: [
+      'indore ujjain omkareshwar 3 day itinerary',
+      'mahakaleshwar temple dress code bhasma aarti',
+      'best hotels near mahakaleshwar temple ujjain',
+      'pure veg food in ujjain and indore',
+      'ujjain omkareshwar tour package from bangalore',
+      'packing list for ujjain omkareshwar yatra'
+    ],
+    title: 'Ujjain Omkareshwar 3-Day Itinerary from Bangalore | Hotels, Dress Code & Food',
+    description: 'Plan a smooth 2N/3D Indore–Ujjain–Omkareshwar trip from Bangalore. Day-by-day itinerary covering Mahakaleshwar, Mahakal Lok & Omkareshwar, dress code, best stay areas, pure veg food & packing tips.',
+    canonical: 'https://saisamarthtours.com/blog/ujjain-omkareshwar-3-day-itinerary-hotels-dress-code-food-guide-bangalore',
+    ogTitle: 'Ujjain Omkareshwar 3-Day Itinerary from Bangalore | Hotels, Dress Code & Food',
+    ogDescription: 'Complete 2N/3D Indore–Ujjain–Omkareshwar itinerary from Bangalore with dress code, hotel areas, pure veg/Jain food tips, packing checklist & our ₹32,999/- flight package.',
+    ogImage: '/indore-ujjain-omkareshwar-tour-package-from-bangalore-1.webp',
+    ogType: 'article',
+    h1: 'Ujjain Omkareshwar 3-Day Itinerary from Bangalore: Hotels, Pure Veg Food, Dress Code & Packing Guide'
   },
   'indore-airport-to-ujjain-taxi-fare-cab-booking-distance-guide': {
     path: '/blog/indore-airport-to-ujjain-taxi-fare-cab-booking-distance-guide',

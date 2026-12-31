@@ -1,4 +1,5 @@
 import { BlogPost } from './types';
+import { ujjainOmkareshwar3DayItineraryHotelsFoodGuidePost } from './ujjain-omkareshwar-3-day-itinerary-hotels-dress-code-food-guide-bangalore';
 import { indoreAirportToUjjainTaxiFareCabGuidePost } from './indore-airport-to-ujjain-taxi-fare-cab-booking-distance-guide';
 import { indoreToUjjainBusAictslSkybusTrainGuidePost } from './indore-to-ujjain-bus-aictsl-skybus-chartered-local-train-timetable-guide';
 import { kashiVishwanathDarshanGangaAartiShoppingGuidePost } from './kashi-vishwanath-darshan-ganga-aarti-shopping-kashi-ayodhya-yatra-guide';
@@ -51,6 +52,7 @@ import { jagannathPuriAccommodationStayGuidePost } from './jagannath-puri-accomm
 import { puriJagannathMandirDarshanTimingsKonarkTourGuidePost } from './puri-jagannath-mandir-darshan-timings-rituals-konark-tour-guide';
 
 export * from './types';
+export { ujjainOmkareshwar3DayItineraryHotelsFoodGuidePost } from './ujjain-omkareshwar-3-day-itinerary-hotels-dress-code-food-guide-bangalore';
 export { indoreAirportToUjjainTaxiFareCabGuidePost } from './indore-airport-to-ujjain-taxi-fare-cab-booking-distance-guide';
 export { indoreToUjjainBusAictslSkybusTrainGuidePost } from './indore-to-ujjain-bus-aictsl-skybus-chartered-local-train-timetable-guide';
 export { kashiVishwanathDarshanGangaAartiShoppingGuidePost } from './kashi-vishwanath-darshan-ganga-aarti-shopping-kashi-ayodhya-yatra-guide';
@@ -103,6 +105,7 @@ export { kashmirParadiseSeasonsGuidePost } from './kashmir-paradise-seasons-guid
 export { templePrasadamRitualsGuidePost } from './temple-prasadam-rituals-guide';
 
 export const BLOG_POSTS: BlogPost[] = [
+  ujjainOmkareshwar3DayItineraryHotelsFoodGuidePost,
   indoreAirportToUjjainTaxiFareCabGuidePost,
   indoreToUjjainBusAictslSkybusTrainGuidePost,
   kashiVishwanathDarshanGangaAartiShoppingGuidePost,

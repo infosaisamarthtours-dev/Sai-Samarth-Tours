@@ -4,14 +4,14 @@ export const thailandTourPackageFromBangaloreGuidePost: BlogPost = {
   id: 'thailand-tour-package-from-bangalore-guide',
   title: 'Thailand Tour Package from Bangalore: Budget, Visa, Flights & 5-Day Itinerary',
   slug: 'thailand-tour-package-from-bangalore-budget-visa-itinerary',
-  seoTitle: 'Thailand Tour Package from Bangalore: Budget, Visa, Flights & Itinerary (2026)',
-  seoDescription: 'Complete 2026 guide for Thailand tour from Bangalore: Visa-free entry for Indians, direct flights from BLR, Bangkok & Pattaya budget, Coral Island & 5-day itinerary.',
-  excerpt: 'Planning your first international holiday from Bangalore? Discover our complete 2026 Thailand travel guide covering direct BLR to Bangkok flights, permanent visa-free rules for Indians, Pattaya beaches, Coral Island speedboats, Bangkok temples, shopping secrets, and a realistic budget breakdown.',
+  seoTitle: 'Thailand Tour Package from Bangalore: Budget, Visa, Flights & Itinerary (2027)',
+  seoDescription: 'Complete 2027 guide for Thailand tour from Bangalore: Visa-free entry for Indians, direct flights from BLR, Bangkok & Pattaya budget, Coral Island & 5-day itinerary.',
+  excerpt: 'Planning your first international holiday from Bangalore? Discover our complete 2027 Thailand travel guide covering direct BLR to Bangkok flights, permanent visa-free rules for Indians, Pattaya beaches, Coral Island speedboats, Bangkok temples, shopping secrets, and a realistic budget breakdown.',
   content: {
     intro: 'Renowned globally as the "Land of Smiles", Thailand remains the undisputed #1 international vacation destination for travelers from Bangalore. Offering a thrilling fusion of turquoise tropical beaches, glittering golden Buddhist temples, pulsating night markets, vibrant cabaret spectacles, and world-class shopping malls, Thailand delivers unmatched holiday luxury at unbeatable value. Thanks to direct non-stop flights from Kempegowda International Airport (BLR) and Thailand’s permanent **Visa-Free entry for Indian passport holders**, planning an overseas getaway has never been simpler or more cost-effective. Booking our all-inclusive [Thailand Tour Package from Bangalore](/package/thailand-tour-package-from-bangalore) or exploring our [International Tour Packages](/international-packages) guarantees premium 3-star resort stays in Pattaya, city-centre Bangkok hotels, Coral Island speedboat excursions with Indian lunches, Alcazar Show passes, and seamless private airport transfers.',
     sections: [
       {
-        heading: '1. Thailand Visa for Indian Citizens in 2026: 100% Visa-Free Entry',
+        heading: '1. Thailand Visa for Indian Citizens in 2027: 100% Visa-Free Entry',
         subheading: 'No Visa Fees, No Counter Queues & Up to 60 Days of Hassle-Free Stay',
         body: 'The single biggest advantage for Bangalore travelers flying to Thailand today is the official **Visa Exemption policy** established by the Royal Thai Government.',
         image: '/thailand-tour-package-from-bangalore.webp',
@@ -93,7 +93,7 @@ export const thailandTourPackageFromBangaloreGuidePost: BlogPost = {
     ],
     faqs: [
       {
-        question: 'Do Indians need a visa to travel to Thailand in 2026?',
+        question: 'Do Indians need a visa to travel to Thailand in 2027?',
         answer: 'No! Thailand has permanently extended its Visa Exemption scheme for Indian passport holders. You can enter Thailand for tourism purposes for up to 60 days without applying for any visa or paying any visa fee. You only need a passport with at least 6 months validity and confirmed return flight tickets.'
       },
       {

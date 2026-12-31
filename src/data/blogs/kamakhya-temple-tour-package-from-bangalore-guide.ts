@@ -4,7 +4,7 @@ export const kamakhyaTempleTourPackageFromBangalorePost: BlogPost = {
   id: 'kamakhya-temple-guwahati-tour-package-from-bangalore',
   title: 'Kamakhya Temple Guwahati Tour Package from Bangalore: Direct Flight, VIP Darshan & 2-Day Itinerary',
   slug: 'kamakhya-temple-guwahati-tour-package-from-bangalore',
-  seoTitle: 'Kamakhya Temple Tour from Bangalore: 2D/1N Flight & VIP Darshan (2026)',
+  seoTitle: 'Kamakhya Temple Tour from Bangalore: 2D/1N Flight & VIP Darshan (2027)',
   seoDescription: 'Book 2-Day Kamakhya Temple tour package from Bangalore with direct flights, VIP Darshan, Umananda Peacock Island, 3-star AC hotel & pure veg meals.',
   excerpt: 'Complete travel guide for the 2-Day / 1-Night Kamakhya Temple Guwahati flight tour package from Bangalore. Experience divine blessings at Maa Kamakhya Shakti Peeth on Nilachal Hill, Umananda Shiva Temple on Peacock Island, Vasistha Ashram, and Balaji Temple with direct round-trip flights, VIP darshan assistance, 3-star AC hotel, and unlimited buffet meals.',
   content: {

@@ -2,9 +2,9 @@ import { BlogPost } from './types';
 
 export const chardhamYatraGuidePost: BlogPost = {
   id: 'chardham-yatra-preparation-guide',
-  title: 'Char Dham Yatra 2026: Comprehensive Preparation, Medical & Flight Guide from Bangalore',
+  title: 'Char Dham Yatra 2027: Comprehensive Preparation, Medical & Flight Guide from Bangalore',
   slug: 'chardham-yatra-preparation-guide',
-  seoTitle: 'Char Dham Yatra 2026 Preparation & Flight Guide from Bangalore',
+  seoTitle: 'Char Dham Yatra 2027 Preparation & Flight Guide from Bangalore',
   seoDescription: 'Complete preparation guide for Char Dham Yatra (Yamunotri, Gangotri, Kedarnath, Badrinath) from Bangalore. Includes biometric pass, helicopter booking, fitness tips, and packing list.',
   excerpt: 'Planning your sacred Himalayan yatra to Kedarnath, Badrinath, Gangotri, and Yamunotri? Review essential fitness preparation, biometric registration rules, helicopter booking secrets, and flight routes from Bangalore.',
   content: {

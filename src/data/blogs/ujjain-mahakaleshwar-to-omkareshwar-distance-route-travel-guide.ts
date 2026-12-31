@@ -2,9 +2,9 @@ import { BlogPost } from './types';
 
 export const ujjainMahakaleshwarToOmkareshwarDistanceGuidePost: BlogPost = {
   id: 'ujjain-mahakaleshwar-to-omkareshwar-distance-route-travel-guide',
-  title: 'Ujjain Mahakaleshwar to Omkareshwar Distance, Route & Travel Guide: Cab Fare, Timing & Itinerary (2026)',
+  title: 'Ujjain Mahakaleshwar to Omkareshwar Distance, Route & Travel Guide: Cab Fare, Timing & Itinerary (2027)',
   slug: 'ujjain-mahakaleshwar-to-omkareshwar-distance-route-travel-guide',
-  seoTitle: 'Ujjain Mahakaleshwar to Omkareshwar: Distance, Route & Cab Guide (2026)',
+  seoTitle: 'Ujjain Mahakaleshwar to Omkareshwar: Distance, Route & Cab Guide (2027)',
   seoDescription: 'Planning travel from Mahakaleshwar Ujjain to Omkareshwar? Exact distance (140 km), travel time, cab fare, road route via Indore, bus options & 3-day MP Jyotirlinga itinerary.',
   excerpt: 'A comprehensive travel logistics guide for pilgrims traveling between the two sacred Jyotirlingas of Madhya Pradesh. Discover exact road distances, driving routes via Indore, taxi and cab fares, road conditions, ghat transit tips, and how an all-inclusive Bangalore flight tour provides the safest travel.',
   content: {

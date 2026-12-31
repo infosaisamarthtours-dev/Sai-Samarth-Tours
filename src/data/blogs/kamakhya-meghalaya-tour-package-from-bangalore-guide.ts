@@ -4,7 +4,7 @@ export const kamakhyaMeghalayaTourPackageFromBangalorePost: BlogPost = {
   id: 'kamakhya-with-meghalaya-tour-package-from-bangalore',
   title: 'Kamakhya Meghalaya Tour Package from Bangalore: Complete 5-Day Itinerary, VIP Darshan & Cost',
   slug: 'kamakhya-with-meghalaya-tour-package-from-bangalore',
-  seoTitle: 'Kamakhya Meghalaya Tour Package from Bangalore (2026 Guide)',
+  seoTitle: 'Kamakhya Meghalaya Tour Package from Bangalore (2027 Guide)',
   seoDescription: 'Book 5D/4N Kamakhya Meghalaya tour package from Bangalore with flights. Guwahati, Shillong, Cherrapunji, Dawki, VIP Darshan, 3-star AC hotel & all meals.',
   excerpt: 'The ultimate guide to the 5-Day / 4-Night Kamakhya Meghalaya tour package from Bangalore by flight. Explore Maa Kamakhya Shakti Peeth on Nilachal Hill, Umananda Peacock Island, Shillong Peak, Cherrapunji waterfalls (Nohkalikai & Seven Sisters), Mawsmai Cave, crystal-clear Dawki Umngot river boating, and Mawlynnong Living Root Bridge with VIP darshan passes, verified 3-star AC hotels, pure veg buffet meals, and Bangalore flight connectivity.',
   content: {

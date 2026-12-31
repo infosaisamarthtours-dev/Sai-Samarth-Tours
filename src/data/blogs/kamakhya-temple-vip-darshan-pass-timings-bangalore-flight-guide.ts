@@ -2,16 +2,16 @@ import { BlogPost } from './types';
 
 export const kamakhyaTempleVipDarshanPassTimingsBangaloreFlightGuidePost: BlogPost = {
   id: 'kamakhya-temple-vip-darshan-pass-timings-bangalore-flight-guide',
-  title: 'Kamakhya Temple VIP Darshan Pass, Timings & Bangalore Direct Flight Guide (2026)',
+  title: 'Kamakhya Temple VIP Darshan Pass, Timings & Bangalore Direct Flight Guide (2027)',
   slug: 'kamakhya-temple-vip-darshan-pass-timings-bangalore-flight-guide',
-  seoTitle: 'Kamakhya Temple VIP Darshan Pass, Timings & Bangalore Flight Guide (2026)',
-  seoDescription: 'Complete 2026 guide to Maa Kamakhya Temple VIP darshan pass, daily opening timings, Nilachal Hill dress code, and 1N/2D Kamakhya tour package from Bangalore (₹32,999/-).',
+  seoTitle: 'Kamakhya Temple VIP Darshan Pass, Timings & Bangalore Flight Guide (2027)',
+  seoDescription: 'Complete 2027 guide to Maa Kamakhya Temple VIP darshan pass, daily opening timings, Nilachal Hill dress code, and 1N/2D Kamakhya tour package from Bangalore (₹32,999/-).',
   excerpt: 'Plan a serene pilgrimage to Maa Kamakhya Shakti Peeth in Guwahati from Bangalore. Learn official temple opening hours, midday closure rules, VIP & special darshan pass procedures, Nilachal Hill transfer tips, and how a 2-day direct flight package saves hours of waiting.',
   content: {
-    intro: 'Perched atop the sacred Nilachal Hill overlooking the mighty Brahmaputra River in Guwahati, **Maa Kamakhya Temple** is one of the oldest and most powerful among the 51 Shakti Peethas in India. For devotees flying from Bangalore, completing a peaceful darshan inside the *Garbhagriha* requires careful timing—not only because flights from Kempegowda International Airport (BLR) to Lokpriya Gopinath Bordoloi International Airport (GAU) take nearly 3 hours, but also because Kamakhya Temple closes its sanctum for midday rituals and sees intense devotee queues throughout the year. In this practical 2026 guide, we cover **Kamakhya Temple timings, VIP darshan pass procedures, Nilachal Hill cab access, dress code, and seasonal weather** so your yatra is spiritually fulfilling. For an all-inclusive weekend pilgrimage with return Bangalore flights, 3-star AC hotel, pure vegetarian meals, guided Kamakhya darshan, and Umananda Peacock Island, explore our [Kamakhya Temple Tour Package from Bangalore](/package/kamakhya-temple-tour-package-from-bangalore).',
+    intro: 'Perched atop the sacred Nilachal Hill overlooking the mighty Brahmaputra River in Guwahati, **Maa Kamakhya Temple** is one of the oldest and most powerful among the 51 Shakti Peethas in India. For devotees flying from Bangalore, completing a peaceful darshan inside the *Garbhagriha* requires careful timing—not only because flights from Kempegowda International Airport (BLR) to Lokpriya Gopinath Bordoloi International Airport (GAU) take nearly 3 hours, but also because Kamakhya Temple closes its sanctum for midday rituals and sees intense devotee queues throughout the year. In this practical 2027 guide, we cover **Kamakhya Temple timings, VIP darshan pass procedures, Nilachal Hill cab access, dress code, and seasonal weather** so your yatra is spiritually fulfilling. For an all-inclusive weekend pilgrimage with return Bangalore flights, 3-star AC hotel, pure vegetarian meals, guided Kamakhya darshan, and Umananda Peacock Island, explore our [Kamakhya Temple Tour Package from Bangalore](/package/kamakhya-temple-tour-package-from-bangalore).',
     sections: [
       {
-        heading: '1. Maa Kamakhya Temple Daily Darshan Timings & Midday Break (2026)',
+        heading: '1. Maa Kamakhya Temple Daily Darshan Timings & Midday Break (2027)',
         subheading: 'Know When the Sanctum Opens, Closes for Bhog & Reopens for Evening Prayers',
         body: 'Unlike many South Indian temples that remain open continuously, Maa Kamakhya Temple follows strict Tantric and Vedic daily rituals:',
         image: '/kamakhya-temple-guwahati-nilachal-hill.webp',
@@ -68,7 +68,7 @@ export const kamakhyaTempleVipDarshanPassTimingsBangaloreFlightGuidePost: BlogPo
       'Sai Samarth Tours’ ₹32,999/- 1N/2D package covers return flights, 3-star AC hotel, all veg meals, AC coach, Kamakhya, Umananda, Vasistha, Balaji, and Navagraha temples.'
     ],
     summaryTable: {
-      title: 'Maa Kamakhya Temple Darshan & Bangalore Flight Quick Reference (2026)',
+      title: 'Maa Kamakhya Temple Darshan & Bangalore Flight Quick Reference (2027)',
       headers: ['Detail / Session', 'Timing / Metric', 'Important Pilgrim Note'],
       rows: [
         ['Morning Snana & Nitya Puja', '5:30 AM – 8:00 AM', 'Sanctum closed for priests’ morning rituals'],
@@ -109,7 +109,7 @@ export const kamakhyaTempleVipDarshanPassTimingsBangaloreFlightGuidePost: BlogPo
   tags: [
     'Kamakhya Temple Tour Package from Bangalore',
     'Kamakhya Temple VIP Darshan',
-    'Kamakhya Temple Timings 2026',
+    'Kamakhya Temple Timings 2027',
     'Bangalore to Guwahati Flight',
     'Nilachal Hill Shakti Peeth'
   ],

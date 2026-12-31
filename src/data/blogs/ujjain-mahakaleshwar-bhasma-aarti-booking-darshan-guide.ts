@@ -4,7 +4,7 @@ export const ujjainMahakaleshwarBhasmaAartiGuidePost: BlogPost = {
   id: 'ujjain-mahakaleshwar-bhasma-aarti-booking-darshan-guide',
   title: 'Ujjain Mahakaleshwar Bhasma Aarti: Booking, Darshan Rules & Travel Guide',
   slug: 'ujjain-mahakaleshwar-bhasma-aarti-booking-darshan-guide',
-  seoTitle: 'Ujjain Mahakaleshwar Bhasma Aarti: Booking, Rules & Travel Guide (2026)',
+  seoTitle: 'Ujjain Mahakaleshwar Bhasma Aarti: Booking, Rules & Travel Guide (2027)',
   seoDescription: 'Definitive guide to Ujjain Mahakaleshwar Bhasma Aarti: Step-by-step online booking procedure, dress code, VIP darshan rules, Mahakal Lok corridor, and flights from Bangalore.',
   excerpt: 'Everything you must know to attend the divine 4:00 AM Bhasma Aarti at Mahakaleshwar Jyotirlinga in Ujjain. Complete online registration steps on the official portal, strict dress codes (unstitched Dhoti and Saree), offline quota tips, and flight itineraries from Bangalore.',
   content: {

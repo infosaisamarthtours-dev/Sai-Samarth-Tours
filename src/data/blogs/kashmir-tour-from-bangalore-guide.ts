@@ -4,9 +4,9 @@ export const kashmirTourFromBangaloreGuidePost: BlogPost = {
   id: 'kashmir-tour-from-bangalore-guide',
   title: 'Kashmir Tour from Bangalore: Best Time to Visit, Budget & 6-Day Itinerary',
   slug: 'kashmir-tour-from-bangalore-best-time-budget-itinerary',
-  seoTitle: 'Kashmir Tour from Bangalore: Best Time, Budget & 6-Day Itinerary (2026)',
-  seoDescription: 'Complete 2026 guide for Kashmir tour from Bangalore: Best seasons, travel budget, flights from BLR, luxury Dal Lake houseboat, Gulmarg Gondola booking & 6-day itinerary.',
-  excerpt: 'Planning a trip from Bangalore to the Paradise on Earth? Explore our comprehensive 2026 guide covering direct flights from Kempegowda Airport, seasonal weather (snow vs spring tulips), Gulmarg Gondola tickets, Dal Lake houseboats, budget breakdown, and a complete 6-day family itinerary.',
+  seoTitle: 'Kashmir Tour from Bangalore: Best Time, Budget & 6-Day Itinerary (2027)',
+  seoDescription: 'Complete 2027 guide for Kashmir tour from Bangalore: Best seasons, travel budget, flights from BLR, luxury Dal Lake houseboat, Gulmarg Gondola booking & 6-day itinerary.',
+  excerpt: 'Planning a trip from Bangalore to the Paradise on Earth? Explore our comprehensive 2027 guide covering direct flights from Kempegowda Airport, seasonal weather (snow vs spring tulips), Gulmarg Gondola tickets, Dal Lake houseboats, budget breakdown, and a complete 6-day family itinerary.',
   content: {
     intro: 'Revered across centuries as *Jannat-e-Firdous* (Paradise on Earth), Kashmir is one of the most breathtaking holiday destinations for travelers from Bangalore. From gliding across the shimmering waters of Dal Lake on a traditional wooden Shikara to standing beneath the towering snow-clad peaks of Apharwat in Gulmarg, Kashmir offers an unforgettable sensory retreat. For travelers departing from Bangalore, seamless flight connectivity, well-paced mountain acclimatization, and trustworthy ground arrangements make all the difference. Booking our all-inclusive [Kashmir Tour Package from Bangalore](/package/kashmir-tour-package-from-bangalore) or browsing our complete [Domestic Tour Packages from Bangalore](/domestic-packages) guarantees round-trip flights from Kempegowda Airport (BLR), handpicked 3-star AC luxury hotels, a night in a premium Dal Lake carved houseboat, dedicated private vehicle transport, and wholesome meals.',
     sections: [

@@ -2,13 +2,13 @@ import { BlogPost } from './types';
 
 export const kolhapurMahalaxmiPandharpurVitthalTimingsDarshanGuidePost: BlogPost = {
   id: 'kolhapur-mahalaxmi-pandharpur-vitthal-rukmini-temple-timings-darshan-guide',
-  title: 'Kolhapur Mahalaxmi, Tuljapur, Akkalkot & Pandharpur Vitthal Temple Timings, Dress Code & Darshan Guide (2026)',
+  title: 'Kolhapur Mahalaxmi, Tuljapur, Akkalkot & Pandharpur Vitthal Temple Timings, Dress Code & Darshan Guide (2027)',
   slug: 'kolhapur-mahalaxmi-pandharpur-vitthal-rukmini-temple-timings-darshan-guide',
-  seoTitle: 'Kolhapur Mahalaxmi & Pandharpur Vitthal Temple Timings & Dress Code (2026)',
-  seoDescription: 'Updated 2026 darshan timings, aarti schedule, dress code & senior citizen tips for Kolhapur Mahalaxmi, Tulja Bhavani, Akkalkot Swami Samarth & Pandharpur Vitthal-Rukmini Mandir.',
+  seoTitle: 'Kolhapur Mahalaxmi & Pandharpur Vitthal Temple Timings & Dress Code (2027)',
+  seoDescription: 'Updated 2027 darshan timings, aarti schedule, dress code & senior citizen tips for Kolhapur Mahalaxmi, Tulja Bhavani, Akkalkot Swami Samarth & Pandharpur Vitthal-Rukmini Mandir.',
   excerpt: 'Prepare smoothly for your Maharashtra temple yatra from Bangalore. Check daily darshan hours, Kakad & Shej Aarti timings, dress code rules, photography policies, and queue tips for Kolhapur Ambabai, Tulja Bhavani, Akkalkot, and Pandharpur Vitthal-Rukmini temples.',
   content: {
-    intro: 'When traveling across four revered pilgrimage towns—**Kolhapur, Tuljapur, Akkalkot, and Pandharpur**—knowing each temple’s opening hours, midday *Naivedya* breaks, and queue etiquettes makes the difference between a hurried rush and a deeply peaceful darshan. Unlike single-city trips, this multi-shrine yatra covers Goddess Shakti Peethas (**Shri Mahalakshmi** and **Tulja Bhavani**), **Shri Swami Samarth Maharaj** at Akkalkot, and **Lord Vitthal–Rukmini** at Pandharpur—each with its own historic traditions. Use this 2026 temple reference handbook before departing on our [Kolhapur & Pandharpur Tour Package from Bangalore](/package/kolhapur-pandharpur-tour-package-from-bangalore).',
+    intro: 'When traveling across four revered pilgrimage towns—**Kolhapur, Tuljapur, Akkalkot, and Pandharpur**—knowing each temple’s opening hours, midday *Naivedya* breaks, and queue etiquettes makes the difference between a hurried rush and a deeply peaceful darshan. Unlike single-city trips, this multi-shrine yatra covers Goddess Shakti Peethas (**Shri Mahalakshmi** and **Tulja Bhavani**), **Shri Swami Samarth Maharaj** at Akkalkot, and **Lord Vitthal–Rukmini** at Pandharpur—each with its own historic traditions. Use this 2027 temple reference handbook before departing on our [Kolhapur & Pandharpur Tour Package from Bangalore](/package/kolhapur-pandharpur-tour-package-from-bangalore).',
     sections: [
       {
         heading: '1. Shri Mahalakshmi (Ambabai) Temple, Kolhapur: Timings & Kiranotsav Tradition',
@@ -53,7 +53,7 @@ export const kolhapurMahalaxmiPandharpurVitthalTimingsDarshanGuidePost: BlogPost
       'Modest traditional Indian attire and keeping electronics inside your coach/hotel ensure hassle-free temple entry.'
     ],
     summaryTable: {
-      title: 'Maharashtra 4-Temple Darshan Timings & Protocol Reference (2026)',
+      title: 'Maharashtra 4-Temple Darshan Timings & Protocol Reference (2027)',
       headers: ['Temple Name', 'Daily Darshan Hours', 'Key Aarti / Rituals', 'Recommended Dress & Tip'],
       rows: [
         ['Shri Mahalakshmi (Kolhapur)', '4:30 AM – 10:00 PM', 'Kakad (5 AM), Noon Puja, Evening Aarti (7:30 PM)', 'Modest attire; Mukh Darshan available for elders'],

@@ -4,8 +4,8 @@ export const keralaTourPackageFromBangaloreGuidePost: BlogPost = {
   id: 'kerala-tour-package-from-bangalore-guide',
   title: 'Kerala Tour Package from Bangalore: Munnar, Alleppey & Best Places to Visit',
   slug: 'kerala-tour-package-from-bangalore-munnar-alleppey-guide',
-  seoTitle: 'Kerala Tour Package from Bangalore: Munnar, Alleppey & Top Places (2026)',
-  seoDescription: 'Complete 2026 Kerala travel guide from Bangalore: Munnar tea hills, Alleppey backwater houseboats, Thekkady wildlife, flight booking from BLR & 5-day itinerary.',
+  seoTitle: 'Kerala Tour Package from Bangalore: Munnar, Alleppey & Top Places (2027)',
+  seoDescription: 'Complete 2027 Kerala travel guide from Bangalore: Munnar tea hills, Alleppey backwater houseboats, Thekkady wildlife, flight booking from BLR & 5-day itinerary.',
   excerpt: 'Escape Bangalore’s hustle to God’s Own Country. Discover the ultimate 5-day travel guide covering Cochin flights, Munnar’s emerald tea gardens, Thekkady spice plantations, overnight luxury Alleppey houseboat cruises, travel costs, and expert packing tips.',
   content: {
     intro: 'Known worldwide as "God’s Own Country", Kerala is an idyllic paradise lying just a short 1-hour flight away from Bangalore. With mist-kissed tea estates rolling endlessly across the Western Ghats of Munnar, aromatic cardamom hills in Thekkady, and peaceful palm-fringed backwaters gently lapping against luxury houseboats in Alleppey, Kerala offers the ultimate rejuvenation for southern travelers. Whether you are planning a romantic honeymoon, a multi-generational family holiday, or a serene weekend getaway, our curated [Kerala Tour Package from Bangalore](/package/kerala-tour-package-from-bangalore) and comprehensive [Domestic Holiday Packages](/domestic-packages) provide direct flights to Cochin (COK), private AC chauffeur-driven vehicles, verified 3-star hill resorts, and a private overnight cruise on a traditional thatched *Kettuvallam* houseboat.',
