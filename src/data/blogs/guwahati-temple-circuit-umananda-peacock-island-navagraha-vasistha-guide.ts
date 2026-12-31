@@ -46,7 +46,7 @@ export const guwahatiTempleCircuitUmanandaNavagrahaVasisthaGuidePost: BlogPost =
         tips: '✨ Smart Routing: Visiting Vasistha Ashram and Balaji Temple right after landing at Guwahati Airport (GAU) keeps Day 1 relaxed, followed by lunch and afternoon Maa Kamakhya darshan.'
       },
       {
-        heading: '4. Complete 2-Day Bangalore to Guwahati Temple Itinerary (₹31,999/- All-Inclusive)',
+        heading: '4. Complete 2-Day Bangalore to Guwahati Temple Itinerary (₹32,999/- All-Inclusive)',
         subheading: 'Flights, 3-Star Hotel, All Meals & Guided Transport Included',
         body: 'Everything in this sacred circuit is bundled cleanly into Sai Samarth Tours’ [Kamakhya Temple Tour Package from Bangalore](/package/kamakhya-temple-tour-package-from-bangalore):',
         bulletPoints: [
@@ -55,12 +55,12 @@ export const guwahatiTempleCircuitUmanandaNavagrahaVasisthaGuidePost: BlogPost =
         ]
       }
     ],
-    conclusion: 'Combining **Maa Kamakhya Shakti Peeth** with **Umananda Peacock Island, Navagraha Temple, Vasistha Ashram, and Shri Balaji Temple** turns a short weekend flight from Bangalore into a complete, deeply fulfilling Assam pilgrimage. With return flights, 3-star accommodation, pure vegetarian meals, AC coach sightseeing, and local guide support all arranged at ₹31,999/- per person, you can travel stress-free. Explore our [Kamakhya Temple Tour Package from Bangalore](/package/kamakhya-temple-tour-package-from-bangalore) or upgrade to include Shillong, Cherrapunji, and Dawki in our [Kamakhya with Meghalaya 5-Day Package](/package/kamakhya-with-meghalaya-tour-package-from-bangalore).',
+    conclusion: 'Combining **Maa Kamakhya Shakti Peeth** with **Umananda Peacock Island, Navagraha Temple, Vasistha Ashram, and Shri Balaji Temple** turns a short weekend flight from Bangalore into a complete, deeply fulfilling Assam pilgrimage. With return flights, 3-star accommodation, pure vegetarian meals, AC coach sightseeing, and local guide support all arranged at ₹32,999/- per person, you can travel stress-free. Explore our [Kamakhya Temple Tour Package from Bangalore](/package/kamakhya-temple-tour-package-from-bangalore) or upgrade to include Shillong, Cherrapunji, and Dawki in our [Kamakhya with Meghalaya 5-Day Package](/package/kamakhya-with-meghalaya-tour-package-from-bangalore).',
     keyTakeaways: [
       'Umananda Shiva Temple sits on Peacock Island in the Brahmaputra River and is reached via a 10–15 minute ferry from Kachari Ghat (7:00 AM–4:30 PM).',
       'Navagraha Temple on Chitrachal Hill enshrines nine Shivalingas representing the nine Vedic planets.',
       'Vasistha Ashram and South-Indian style Purva Tirupati Balaji Temple make ideal Day 1 arrival stops after landing at Guwahati Airport.',
-      'Sai Samarth Tours covers all five Guwahati temples plus return Bangalore flights, 3-star hotel, and all meals in 1N/2D for ₹31,999/-.'
+      'Sai Samarth Tours covers all five Guwahati temples plus return Bangalore flights, 3-star hotel, and all meals in 1N/2D for ₹32,999/-.'
     ],
     summaryTable: {
       title: 'Guwahati Sacred Temple Circuit Overview (2-Day Bangalore Flight Tour)',

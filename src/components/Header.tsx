@@ -335,7 +335,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenEnquiry }) => {
                     <p className="text-[11px] text-gray-500">1N/2D • Sacred Shaktipeeth & Brahmaputra</p>
                   </div>
                   <span className="text-xs font-black text-[#EA580C] bg-orange-50 px-2 py-0.5 rounded-md shrink-0">
-                    ₹31,999
+                    ₹32,999
                   </span>
                 </Link>
 

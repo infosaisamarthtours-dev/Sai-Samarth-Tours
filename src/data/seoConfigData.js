@@ -1253,7 +1253,7 @@ export const BLOG_PAGES_SEO = {
       'nilachal hill kamakhya darshan queue'
     ],
     title: 'Kamakhya Temple VIP Darshan Pass, Timings & Bangalore Flight Guide (2026)',
-    description: 'Complete 2026 guide to Maa Kamakhya Temple VIP darshan pass, daily opening timings, Nilachal Hill dress code, and 1N/2D Kamakhya tour package from Bangalore (₹31,999/-).',
+    description: 'Complete 2026 guide to Maa Kamakhya Temple VIP darshan pass, daily opening timings, Nilachal Hill dress code, and 1N/2D Kamakhya tour package from Bangalore (₹32,999/-).',
     canonical: 'https://saisamarthtours.com/blog/kamakhya-temple-vip-darshan-pass-timings-bangalore-flight-guide',
     ogTitle: 'Kamakhya Temple VIP Darshan Pass, Timings & Bangalore Flight Guide (2026)',
     ogDescription: 'Plan a serene pilgrimage to Maa Kamakhya Shakti Peeth in Guwahati from Bangalore with official darshan hours and direct flight package tips.',
